@@ -23,68 +23,367 @@ MeWebLink,meweblink.com,https://meweblink.com/submit/,saas_startup,SaaS & Startu
 Noise Nav,noisework.cn,https://www.noisework.cn/home,chinese_dirs,Chinese Directories,中文导航站,DR 29,free,false,2,ugc,verified,https://submitbench.com/directories/noisework
 Zearches,zearches.com,https://zearches.com/submit-website-free.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,false,3,ugc,verified,https://submitbench.com/directories/zearches
 Twelve Tools,twelve.tools,https://twelve.tools/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 83,freemium,false,3,follow,testing,https://submitbench.com/directories/twelve-tools
-Viesearch,viesearch.com,https://viesearch.com,ai_tools,AI Directories,AI 工具导航,DR 73,free,false,2,follow,testing,https://submitbench.com/directories/viesearch-com
+AlternativeTo,alternativeto.net,https://alternativeto.net/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 82,free,true,4,follow,testing,https://submitbench.com/directories/alternativeto-net
+Nick Launches,nicklaunches.com,https://nicklaunches.com/submit/,launch_platforms,Launch Platforms,产品首发打榜,DR 78,free,false,4,follow,testing,https://submitbench.com/directories/nicklaunches-com
+ScrollLaunch,scrolllaunch.com,https://www.scrolllaunch.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 76,free,false,4,follow,testing,https://submitbench.com/directories/scrolllaunch-com
+BetaList,betalist.com,https://betalist.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 76,freemium,true,5,follow,testing,https://submitbench.com/directories/betalist
+DeepLaunch,deeplaunch.io,https://deeplaunch.io/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 74,free,false,2,follow,testing,https://submitbench.com/directories/deeplaunch-io
+Launchstag,launchstag.com,https://launchstag.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 74,free,false,4,follow,testing,https://submitbench.com/directories/launchstag-com
+Viesearch,viesearch.com,https://viesearch.com/submit,ai_tools,AI Directories,AI 工具导航,DR 73,free,false,2,follow,testing,https://submitbench.com/directories/viesearch-com
+The SaaS Dir,thesaasdir.com,https://thesaasdir.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 73,free,false,4,follow,testing,https://submitbench.com/directories/thesaasdir-com
+ToolDirs,tooldirs.com,https://tooldirs.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 73,free,false,4,follow,testing,https://submitbench.com/directories/tooldirs-com
+tools.cafe,tools.cafe,https://tools.cafe/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 72,free,false,4,follow,testing,https://submitbench.com/directories/tools-cafe
+AI Toolz Dir,aitoolzdir.com,https://www.aitoolzdir.com/new,dev_opensource,Dev & Open Source,开发者与开源,DR 71,free,false,4,follow,testing,https://submitbench.com/directories/aitoolzdir-com
+DailyPings,dailypings.com,https://dailypings.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,false,4,follow,testing,https://submitbench.com/directories/dailypings-com
+LaunchIt,launchit.fast,https://launchit.fast/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 71,free,false,4,follow,testing,https://submitbench.com/directories/launchit-fast
+Tool Index,toolindex.net,https://toolindex.net/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 71,free,false,4,follow,testing,https://submitbench.com/directories/toolindex-net
+Xinquji,xinquji.com,https://xinquji.com/launch,chinese_dirs,Chinese Directories,中文导航站,DR 71,free,false,4,follow,testing,https://submitbench.com/directories/xinquji-com
 SideProjectors Showcase,sideprojectors.com,https://www.sideprojectors.com/,ai_tools,AI Directories,AI 工具导航,DR 71,free,true,5,follow,testing,https://submitbench.com/directories/sideprojectors
+Similar Labs,similarlabs.com,https://similarlabs.com/submit,ai_tools,AI Directories,AI 工具导航,DR 70,free,false,4,follow,testing,https://submitbench.com/directories/similarlabs-com
+StartupTrusted,startuptrusted.com,https://startuptrusted.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 70,free,false,4,follow,testing,https://submitbench.com/directories/startuptrusted-com
+SumoDir,sumodir.com,https://sumodir.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 69,free,false,4,follow,testing,https://submitbench.com/directories/sumodir-com
+DodoDirectory,dododirectory.com,https://dododirectory.com/submit,ai_tools,AI Directories,AI 工具导航,DR 68,free,false,4,follow,testing,https://submitbench.com/directories/dododirectory-com
+Postmake,postmake.io,https://postmake.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 68,free,false,4,follow,testing,https://submitbench.com/directories/postmake-io
+EasyDoFollow,easydofollow.dev,https://www.easydofollow.dev/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 67,free,false,4,follow,testing,https://submitbench.com/directories/easydofollow-dev
+launched.tools,launched.tools,https://launched.tools/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 67,free,false,4,follow,testing,https://submitbench.com/directories/launched-tools
+SaaSBison,saasbison.com,https://saasbison.com/submit,ai_tools,AI Directories,AI 工具导航,DR 67,free,false,4,follow,testing,https://submitbench.com/directories/saasbison-com
+SaaSGrow,saasgrow.app,https://saasgrow.app/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 67,free,false,4,follow,testing,https://submitbench.com/directories/saasgrow-app
+AI Tool Trek,aitooltrek.com,https://aitooltrek.com/submit,ai_tools,AI Directories,AI 工具导航,DR 66,free,false,2,follow,testing,https://submitbench.com/directories/aitooltrek-com
+SaaSPirate,saaspirate.com,https://saaspirate.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 66,free,false,2,follow,testing,https://submitbench.com/directories/saaspirate-com
+EasyLaunch,easylaunch.dev,https://www.easylaunch.dev/,launch_platforms,Launch Platforms,产品首发打榜,DR 66,free,false,4,follow,testing,https://submitbench.com/directories/easylaunch-dev
+Indie Lineup,indielineup.com,https://indielineup.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 66,free,false,4,follow,testing,https://submitbench.com/directories/indielineup-com
+Launch Vault,launchvault.dev,https://www.launchvault.dev/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 66,free,false,4,follow,testing,https://submitbench.com/directories/launchvault-dev
+MicroLaunch,microlaunch.net,https://microlaunch.net/,launch_platforms,Launch Platforms,产品首发打榜,DR 65,free,false,2,follow,testing,https://submitbench.com/directories/microlaunch-net
+LaunchKiwi,launchkiwi.com,https://launchkiwi.com/launch,launch_platforms,Launch Platforms,产品首发打榜,DR 65,free,false,4,follow,testing,https://submitbench.com/directories/launchkiwi-com
+The AI Tools Dir,theaitoolsdir.com,https://theaitoolsdir.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 65,free,false,4,follow,testing,https://submitbench.com/directories/theaitoolsdir-com
+PublishYourSaaS,publishyoursaas.com,https://publishyoursaas.com/dashboard/listings/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 64,free,false,4,follow,testing,https://submitbench.com/directories/publishyoursaas-com
+CurlShip,curlship.com,https://curlship.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 63,free,false,2,follow,testing,https://submitbench.com/directories/curlship-com
+SeeWhatNewAI,seewhatnewai.com,https://www.seewhatnewai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 63,free,false,2,follow,testing,https://submitbench.com/directories/seewhatnewai-com
+Super Launch,superlaun.ch,https://www.superlaun.ch/,launch_platforms,Launch Platforms,产品首发打榜,DR 63,free,false,2,follow,testing,https://submitbench.com/directories/superlaun-ch
+LaunchBuck,launchbuck.com,https://launchbuck.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 63,free,false,4,follow,testing,https://submitbench.com/directories/launchbuck-com
+SaaS Cubes,saascubes.com,https://saascubes.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 63,free,false,4,follow,testing,https://submitbench.com/directories/saascubes-com
+Startup Benchmarks,startupbenchmarks.com,https://startupbenchmarks.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 63,free,false,4,follow,testing,https://submitbench.com/directories/startupbenchmarks-com
+Toolfio,toolfio.com,https://toolfio.com/submit,ai_tools,AI Directories,AI 工具导航,DR 63,free,false,4,follow,testing,https://submitbench.com/directories/toolfio-com
+Startup Inspire,startupinspire.com,https://www.startupinspire.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 62,free,false,2,follow,testing,https://submitbench.com/directories/startupinspire-com
+BestskyTools,bestsky.tools,https://bestsky.tools/dashboard/tools/submit,ai_tools,AI Directories,AI 工具导航,DR 62,free,false,4,follow,testing,https://submitbench.com/directories/bestsky-tools
+JustSimple Tools,justsimple.tools,https://www.justsimple.tools/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 62,free,false,4,follow,testing,https://submitbench.com/directories/justsimple-tools
+LemonLaunch,lemonlaunch.dev,https://lemonlaunch.dev/,launch_platforms,Launch Platforms,产品首发打榜,DR 62,free,false,4,follow,testing,https://submitbench.com/directories/lemonlaunch-dev
+SubmitMySaas,submitmysaas.com,https://submitmysaas.com/projects/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 62,free,false,4,follow,testing,https://submitbench.com/directories/submitmysaas-com
+LaunchZone,launchzone.co,https://launchzone.co/,launch_platforms,Launch Platforms,产品首发打榜,DR 61,free,false,4,follow,testing,https://submitbench.com/directories/launchzone-co
+AI Finder Plus,aifinderplus.com,https://aifinderplus.com/,ai_tools,AI Directories,AI 工具导航,DR 60,free,false,4,follow,testing,https://submitbench.com/directories/aifinderplus-com
+Launch List,launch-list.org,https://www.launch-list.org/,launch_platforms,Launch Platforms,产品首发打榜,DR 59,free,false,2,follow,testing,https://submitbench.com/directories/launch-list-org
+LiftOff,lift-off.sh,https://lift-off.sh/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 59,free,false,2,follow,testing,https://submitbench.com/directories/lift-off-sh
+AI Jet,aijet.cc,https://aijet.cc/submit,ai_tools,AI Directories,AI 工具导航,DR 59,free,false,4,follow,testing,https://submitbench.com/directories/aijet-cc
 TOOOLS.design,toools.design,https://www.toools.design/submission,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 58,free,false,2,follow,testing,https://submitbench.com/directories/toools-design
 Dodo Index,index.dodopayments.com,https://index.dodopayments.com/submit,ai_tools,AI Directories,AI 工具导航,DR 58,free,false,3,follow,testing,https://submitbench.com/directories/dodo-index
+Shipstry,shipstry.com,https://shipstry.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 58,free,false,4,follow,testing,https://submitbench.com/directories/shipstry-com
+The Dev Tools Dir,thedevtoolsdir.com,https://thedevtoolsdir.com/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 58,free,false,4,follow,testing,https://submitbench.com/directories/thedevtoolsdir-com
+The Micro SaaS Dir,themicrosaasdir.com,https://themicrosaasdir.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 58,free,false,4,follow,testing,https://submitbench.com/directories/themicrosaasdir-com
+AgentWork.Tools,agentwork.tools,https://agentwork.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 57,free,false,4,follow,testing,https://submitbench.com/directories/agentwork-tools
+AIBoom.Tools,aiboom.tools,https://aiboom.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 57,free,false,4,follow,testing,https://submitbench.com/directories/aiboom-tools
+IndieLaunch,indielaunch.dev,https://indielaunch.dev/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 57,free,false,4,follow,testing,https://submitbench.com/directories/indielaunch-dev
+Softgin,softgin.com,https://softgin.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 57,free,false,4,follow,testing,https://submitbench.com/directories/softgin-com
+Direct2App,direct2app.com,https://www.direct2app.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 56,free,false,4,follow,testing,https://submitbench.com/directories/direct2app-com
+Make It Last,makeitla.st,https://www.makeitla.st/submit,ai_tools,AI Directories,AI 工具导航,DR 56,free,false,4,follow,testing,https://submitbench.com/directories/makeitla-st
+SaaSearch,saasearch.io,https://saasearch.io/submit,ai_tools,AI Directories,AI 工具导航,DR 56,free,false,4,follow,testing,https://submitbench.com/directories/saasearch-io
+Brick Launch,bricklaun.ch,https://bricklaun.ch/,launch_platforms,Launch Platforms,产品首发打榜,DR 55,free,false,4,follow,testing,https://submitbench.com/directories/bricklaun-ch
+LaunchPact,launchpact.io,https://www.launchpact.io/,launch_platforms,Launch Platforms,产品首发打榜,DR 55,free,false,4,follow,testing,https://submitbench.com/directories/launchpact-io
+AlterBase,alterbase.co,https://alterbase.co/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 54,free,false,2,follow,testing,https://submitbench.com/directories/alterbase-co
+Launchboard,launchboard.dev,https://www.launchboard.dev/launch/gazecue-video-teleprompter-1505,launch_platforms,Launch Platforms,产品首发打榜,DR 54,free,false,4,follow,testing,https://submitbench.com/directories/launchboard-dev
+MegaLaunch,megalaun.ch,https://megalaun.ch/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 54,free,false,4,follow,testing,https://submitbench.com/directories/megalaun-ch
+aiwizard,aiwizard.ai,https://www.aiwizard.ai/submit-new,ai_tools,AI Directories,AI 工具导航,DR 53,free,false,4,follow,testing,https://submitbench.com/directories/aiwizard-ai
+LetsLaunch,letslaunch.today,https://letslaunch.today/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 53,free,false,4,follow,testing,https://submitbench.com/directories/letslaunch-today
 Active Search Results,activesearchresults.com,https://www.activesearchresults.com/addwebsite.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 52,free,false,1,follow,testing,https://submitbench.com/directories/active-search-results
+AIBlog.Tools,aiblog.tools,https://aiblog.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 52,free,false,4,follow,testing,https://submitbench.com/directories/aiblog-tools
+BusinessGrape,businessgrape.com,https://businessgrape.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 51,free,false,2,follow,testing,https://submitbench.com/directories/businessgrape-com
+AI Hustle,aihustle.tools,https://aihustle.tools/submit/,ai_tools,AI Directories,AI 工具导航,DR 51,free,false,4,follow,testing,https://submitbench.com/directories/aihustle-tools
+Spot Startups,spotstartups.com,https://spotstartups.com/submit.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 51,free,false,4,follow,testing,https://submitbench.com/directories/spotstartups-com
+SuperLaunch List,superlaunchlist.com,https://superlaunchlist.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 51,free,false,4,follow,testing,https://submitbench.com/directories/superlaunchlist-com
+SwipeToLaunch,swipetolaunch.com,https://swipetolaunch.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 51,free,false,4,follow,testing,https://submitbench.com/directories/swipetolaunch-com
+LaunchFree,launchfree.io,https://launchfree.io/submit.html,launch_platforms,Launch Platforms,产品首发打榜,DR 50,free,false,2,follow,testing,https://submitbench.com/directories/launchfree-io
+HoTools,hotools.com,https://hotools.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 50,free,false,4,follow,testing,https://submitbench.com/directories/hotools-com
+Sky Launch,skylaun.ch,https://skylaun.ch/,launch_platforms,Launch Platforms,产品首发打榜,DR 50,free,false,4,follow,testing,https://submitbench.com/directories/skylaun-ch
+The Dev Tools Index,thedevtoolsindex.com,https://thedevtoolsindex.com/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 50,free,false,4,follow,testing,https://submitbench.com/directories/thedevtoolsindex-com
+The Dev Tools List,thedevtoolslist.com,https://thedevtoolslist.com/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 50,free,false,4,follow,testing,https://submitbench.com/directories/thedevtoolslist-com
+Wall of Tools,wallof.tools,https://wallof.tools/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 50,free,false,4,follow,testing,https://submitbench.com/directories/wallof-tools
 llms.txt Directory,llmstxt.site,https://llmstxt.site/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 49,free,false,1,follow,testing,https://submitbench.com/directories/llmstxt-site
 A1 Gallery,a1.gallery,https://www.a1.gallery/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 49,freemium,true,2,follow,testing,https://submitbench.com/directories/a1-gallery
+Phygital+ Library,library.phygital.plus,https://library.phygital.plus/,ai_tools,AI Directories,AI 工具导航,DR 49,free,false,2,follow,testing,https://submitbench.com/directories/library-phygital-plus
+PromoteProject,promoteproject.com,https://www.promoteproject.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 49,free,false,2,follow,testing,https://submitbench.com/directories/promoteproject-com
+Zoipi,zoipi.com,https://zoipi.com/submit,ai_tools,AI Directories,AI 工具导航,DR 49,free,false,2,follow,testing,https://submitbench.com/directories/zoipi-com
+IndexOf.AI,indexof.ai,https://indexof.ai/submit,ai_tools,AI Directories,AI 工具导航,DR 49,free,false,4,follow,testing,https://submitbench.com/directories/indexof-ai
 DealMyApp,dealmyapp.com,https://dealmyapp.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 48,free,true,4,follow,testing,https://submitbench.com/directories/dealmyapp-com
+LaunchScaler,launchscaler.com,https://www.launchscaler.com/new,launch_platforms,Launch Platforms,产品首发打榜,DR 48,free,false,4,follow,testing,https://submitbench.com/directories/launchscaler-com
+SaaSRow,saasrow.pwa.pit.world,https://saasrow.pwa.pit.world/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 48,free,false,4,follow,testing,https://submitbench.com/directories/saasrow-pwa-pit-world
+ShipOrSleep,shiporsleep.com,https://shiporsleep.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 48,free,false,4,follow,testing,https://submitbench.com/directories/shiporsleep-com
+Web Review,web-review.com,https://web-review.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 47,free,false,4,follow,testing,https://submitbench.com/directories/web-review-com
+AITrove,aitrove.ai,https://www.aitrove.ai/submit,ai_tools,AI Directories,AI 工具导航,DR 46,free,false,4,follow,testing,https://submitbench.com/directories/aitrove-ai
+Stremit,stremit.io,https://stremit.io/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 45,free,false,2,follow,testing,https://submitbench.com/directories/stremit-io
+Startup To Startup,startuptostartup.com,https://startuptostartup.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 45,free,false,4,follow,testing,https://submitbench.com/directories/startuptostartup-com
+Agentic.ai,agentic.ai,https://agentic.ai/,ai_tools,AI Directories,AI 工具导航,DR 44,free,false,2,follow,testing,https://submitbench.com/directories/agentic-ai
+AI Directory,ai-directory.com,https://ai-directory.com/,ai_tools,AI Directories,AI 工具导航,DR 44,free,false,2,follow,testing,https://submitbench.com/directories/ai-directory-com
+dropyoururl,dropyoururl.app,https://dropyoururl.app/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,free,false,2,follow,testing,https://submitbench.com/directories/dropyoururl-app
+FindYourSaaS,findyoursaas.com,https://findyoursaas.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,free,false,2,follow,testing,https://submitbench.com/directories/findyoursaas-com
+ToolsForHumans,toolsforhumans.ai,https://www.toolsforhumans.ai/,ai_tools,AI Directories,AI 工具导航,DR 44,free,false,2,follow,testing,https://submitbench.com/directories/toolsforhumans-ai
 GenAI Works,genai.works,https://genai.works,ai_tools,AI Directories,AI 工具导航,DR 44,free,true,4,follow,testing,https://submitbench.com/directories/genai-works
+AI Findr,ai-findr.com,https://ai-findr.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 44,free,false,4,follow,testing,https://submitbench.com/directories/ai-findr-com
+mozolist,mozolist.com,https://mozolist.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 44,free,false,4,follow,testing,https://submitbench.com/directories/mozolist-com
+WonderLaunch,wonderlaunch.app,https://wonderlaunch.app/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 44,free,false,4,follow,testing,https://submitbench.com/directories/wonderlaunch-app
+BusinessSeek,businessseek.biz,https://www.businessseek.biz/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 43,free,false,2,follow,testing,https://submitbench.com/directories/businessseek-biz
+Product Launchify,productlaunchify.com,https://www.productlaunchify.com/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 43,free,false,4,follow,testing,https://submitbench.com/directories/productlaunchify-com
+FeaturedTool,featuredtool.com,https://featuredtool.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 42,free,false,2,follow,testing,https://submitbench.com/directories/featuredtool-com
+Productivity Directory,productivity.directory,https://productivity.directory/s/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 42,free,false,2,follow,testing,https://submitbench.com/directories/productivity-directory
+Launchator,launchator.com,https://launchator.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 42,free,false,4,follow,testing,https://submitbench.com/directories/launchator-com
+Toolcurio,toolcurio.com,https://toolcurio.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 42,free,false,4,follow,testing,https://submitbench.com/directories/toolcurio-com
+Made with React.js,madewithreactjs.com,https://madewithreactjs.com/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 41,free,false,2,follow,testing,https://submitbench.com/directories/madewithreactjs-com
+amaze.directory,amaze.directory,https://amaze.directory/submit,ai_tools,AI Directories,AI 工具导航,DR 41,free,false,4,follow,testing,https://submitbench.com/directories/amaze-directory
+OutDR lol,outdr.lol,https://www.outdr.lol/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 41,free,false,4,follow,testing,https://submitbench.com/directories/outdr-lol
+Make.rs,make.rs,https://make.rs/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 40,free,false,2,follow,testing,https://submitbench.com/directories/make-rs
+Fazier,fazier.com,https://fazier.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 40+,freemium,true,4,follow,testing,https://submitbench.com/directories/fazier
+PeerBear,peerbear.io,https://peerbear.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 40,free,false,4,follow,testing,https://submitbench.com/directories/peerbear-io
 Human or Not AI Directory,humanornot.co,https://www.humanornot.co/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 39,free,false,1,follow,testing,https://submitbench.com/directories/human-or-not
 Once Tools,once.tools,https://once.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 39,free,false,2,follow,testing,https://submitbench.com/directories/once-tools
+Tactic Links,tacticlinks.com,https://tacticlinks.com/en/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 39,free,false,2,follow,testing,https://submitbench.com/directories/tacticlinks-com
+App Stack Builder,appstackbuilder.com,https://appstackbuilder.com/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 39,free,false,4,follow,testing,https://submitbench.com/directories/appstackbuilder-com
+CollectAI,collectai.tools,https://collectai.tools/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 39,free,true,4,follow,testing,https://submitbench.com/directories/collectai-tools
+IndieHustles,indiehustles.com,https://indiehustles.com/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 39,free,false,4,follow,testing,https://submitbench.com/directories/indiehustles-com
+Startup OG,startupog.com,https://startupog.com/submit-your-product,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 39,free,false,4,follow,testing,https://submitbench.com/directories/startupog-com
 ListedAI,listedai.co,https://www.listedai.co/submit,ai_tools,AI Directories,AI 工具导航,DR 38,free,false,2,follow,testing,https://submitbench.com/directories/listedai
+CtrlAlt.CC,ctrlalt.cc,https://ctrlalt.cc/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 38,free,false,2,follow,testing,https://submitbench.com/directories/ctrlalt-cc
+Startup Listing,startuplist.ing,https://startuplist.ing/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 38,free,false,2,follow,testing,https://submitbench.com/directories/startuplist-ing
 nologin.tools,nologin.tools,https://nologin.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 37,freemium,false,2,follow,testing,https://submitbench.com/directories/nologin-tools
 Startup Collections,startupcollections.com,https://startupcollections.com/submit-product/,ai_tools,AI Directories,AI 工具导航,DR 37,freemium,false,2,follow,testing,https://submitbench.com/directories/startup-collections
+HUNT0,hunt0.com,https://hunt0.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 37,free,false,2,follow,testing,https://submitbench.com/directories/hunt0-com
+shippibility,shippibility.com,https://shippibility.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 37,free,false,2,follow,testing,https://submitbench.com/directories/shippibility-com
+Hokai,hokai.io,https://hokai.io/,ai_tools,AI Directories,AI 工具导航,DR 37,free,false,4,follow,testing,https://submitbench.com/directories/hokai-io
+LaunchKudos,launchkudos.com,https://launchkudos.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 37,free,false,4,follow,testing,https://submitbench.com/directories/launchkudos-com
+TopAITools4U,topaitools4u.site,https://www.topaitools4u.site/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 37,free,false,4,follow,testing,https://submitbench.com/directories/topaitools4u-site
 Made With Astro,madewithastro.co,https://madewithastro.co/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 36,free,false,2,follow,testing,https://submitbench.com/directories/made-with-astro
 Powerful Websites,powerfulwebsites.io,https://powerfulwebsites.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 36,free,false,2,follow,testing,https://submitbench.com/directories/powerfulwebsites-io
+Barndoor Enterprise AI Tools Directory,barndoor.ai,https://barndoor.ai/,ai_tools,AI Directories,AI 工具导航,DR 36,free,false,2,follow,testing,https://submitbench.com/directories/barndoor-ai
 NextGenTools,nextgentools.me,https://nextgentools.me/submit-your-tool,ai_tools,AI Directories,AI 工具导航,DR 36,free,false,3,follow,testing,https://submitbench.com/directories/nextgentools
 FeedMyStartup,feedmystartup.com,https://feedmystartup.com/submit-your-startup/,ai_tools,AI Directories,AI 工具导航,DR 36,free,false,4,follow,testing,https://submitbench.com/directories/feedmystartup
 AIToolsUp,aitoolsup.com,https://aitoolsup.com/submit-tool/,ai_tools,AI Directories,AI 工具导航,DR 35,freemium,false,2,follow,testing,https://submitbench.com/directories/aitoolsup
 Unlimited AI Tools,unlimitedai.tools,https://unlimitedai.tools/submit-ai-tool/,ai_tools,AI Directories,AI 工具导航,DR 35,free,false,2,follow,testing,https://submitbench.com/directories/unlimited-ai-tools
+Findly.tools,findly.tools,https://findly.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 35+,freemium,true,3,follow,testing,https://submitbench.com/directories/findly-tools
+Startup Fame,startupfa.me,https://startupfa.me/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 35+,freemium,true,4,follow,testing,https://submitbench.com/directories/startup-fame
+AIToolex,aitoolex.com,https://aitoolex.com/submit-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 35,free,false,4,follow,testing,https://submitbench.com/directories/aitoolex-com
+Penguin Startup,penguinstartup.com,https://penguinstartup.com/submit,ai_tools,AI Directories,AI 工具导航,DR 35,free,false,4,follow,testing,https://submitbench.com/directories/penguinstartup-com
 Epirus VC AI Directory,epirus.vc,https://www.epirus.vc/ai-tools-directory/submit-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/epirus-vc-ai
 Inouts,inouts.com,https://www.inouts.com/add-service,ai_tools,AI Directories,AI 工具导航,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/inouts
 KI-Suche (DACH AI Directory),ki-suche.io,https://www.ki-suche.io/einreichen,ai_tools,AI Directories,AI 工具导航,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/ki-suche
 LandinTools,tools.landin.page,https://tools.landin.page/submittools,ai_tools,AI Directories,AI 工具导航,DR 34,freemium,false,2,follow,testing,https://submitbench.com/directories/landintools
 TinyTools Directory,tinytools.directory,https://forms.gle/AkoaGNDPo1uWgw338,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/tinytools-directory
+OpenLaunch AI,openlaunch.ai,https://openlaunch.ai/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/openlaunch-ai
+ToolTrove,tooltrove.net,https://tooltrove.net/submit,ai_tools,AI Directories,AI 工具导航,DR 34,free,false,2,follow,testing,https://submitbench.com/directories/tooltrove-net
+ShipScroll,shipscroll.com,https://shipscroll.com/dashboard/products/new,launch_platforms,Launch Platforms,产品首发打榜,DR 34,free,false,4,follow,testing,https://submitbench.com/directories/shipscroll-com
+WebsiteHunt,websitehunt.co,https://www.websitehunt.co/,launch_platforms,Launch Platforms,产品首发打榜,DR 33,free,false,2,follow,testing,https://submitbench.com/directories/websitehunt-co
 HyzenPro,hyzenpro.com,https://hyzenpro.com/submit-ai-tool/,ai_tools,AI Directories,AI 工具导航,DR 33,freemium,false,3,follow,testing,https://submitbench.com/directories/hyzenpro
+FindScove,findscove.com,https://findscove.com/projects/submit,ai_tools,AI Directories,AI 工具导航,DR 33,free,false,4,follow,testing,https://submitbench.com/directories/findscove-com
+Newproduct,newproduct.app,https://newproduct.app/submit,ai_tools,AI Directories,AI 工具导航,DR 33,free,false,4,follow,testing,https://submitbench.com/directories/newproduct-app
+Shipdirs,shipdirs.com,https://shipdirs.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 33,free,false,4,follow,testing,https://submitbench.com/directories/shipdirs-com
+Stackboo,stackboo.com,https://stackboo.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 33,free,false,4,follow,testing,https://submitbench.com/directories/stackboo-com
 AIToolboard,aitoolboard.com,https://aitoolboard.com/submit,ai_tools,AI Directories,AI 工具导航,DR 32,freemium,false,2,follow,testing,https://submitbench.com/directories/aitoolboard
 Free Top Rank Directory,freetoprankdirectory.com,https://www.freetoprankdirectory.com/submit.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,freemium,false,2,follow,testing,https://submitbench.com/directories/free-top-rank
 LinkWith,linkwith.us,https://linkwith.us/submit-website,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/linkwith
 Tools 8020,tools8020.com,https://tools8020.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/tools-8020
+Ai Atlas Dictionary,aiatlasdictionary.com,https://aiatlasdictionary.com/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/aiatlasdictionary-com
+Dynamite AI,dynamite-ai.com,https://dynamite-ai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/dynamite-ai-com
+SmartBizTools,smartbiztools.io,https://smartbiztools.io/submit-tool/,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/smartbiztools-io
+Vibe Apps,vibeapps.dev,https://vibeapps.dev/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,free,false,2,follow,testing,https://submitbench.com/directories/vibeapps-dev
 AI Marketing Directory,aimarketing.directory,https://www.aimarketing.directory/submit,ai_tools,AI Directories,AI 工具导航,DR 31,freemium,false,2,follow,testing,https://submitbench.com/directories/ai-marketing-directory
 Quality Internet Directory,qualityinternetdirectory.com,https://www.qualityinternetdirectory.com/submit.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 31,freemium,false,2,follow,testing,https://submitbench.com/directories/quality-internet-directory
 AI Indigo,aiindigo.com,https://aiindigo.com,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,2,follow,testing,https://submitbench.com/directories/aiindigo-com
+GPTBot,gptbot.io,https://gptbot.io/submit-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,2,follow,testing,https://submitbench.com/directories/gptbot-io
+Link Lowdown,linklowdown.com,https://www.linklowdown.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 31,free,false,2,follow,testing,https://submitbench.com/directories/linklowdown-com
+Wever Labs Agent Directory,weverlabs.com,https://weverlabs.com/directory/submit/,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,2,follow,testing,https://submitbench.com/directories/weverlabs-com
 DirVibe,dirvibe.com,https://www.dirvibe.com/products/submit,ai_tools,AI Directories,AI 工具导航,DR 31,freemium,true,3,follow,testing,https://submitbench.com/directories/dirvibe
 SaaSolution,saasolution.io,https://saasolution.io/submit/,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,3,follow,testing,https://submitbench.com/directories/saasolution
+AI Website Directory,aiwebsitedirectory.com,https://aiwebsitedirectory.com/submit,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,4,follow,testing,https://submitbench.com/directories/aiwebsitedirectory-com
+TasteDir,tastedir.com,https://tastedir.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 31,free,false,4,follow,testing,https://submitbench.com/directories/tastedir-com
 AI NavHub,ainavhub.com,https://ainavhub.com/submit,ai_tools,AI Directories,AI 工具导航,DR 30,free,false,2,follow,testing,https://submitbench.com/directories/ai-navhub
+Indie Dev Tools,indiedev.tools,https://indiedev.tools/add-tool,dev_opensource,Dev & Open Source,开发者与开源,DR 30,free,false,2,follow,testing,https://submitbench.com/directories/indiedev-tools
+LeanVibe,leanvibe.io,https://leanvibe.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,follow,testing,https://submitbench.com/directories/leanvibe-io
+SaaS.fyi,saas.fyi,https://www.saas.fyi/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,follow,testing,https://submitbench.com/directories/saas-fyi
+Traffic Directory,trafficdirectory.org,https://trafficdirectory.org/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,follow,testing,https://submitbench.com/directories/trafficdirectory-org
+Turbo0,turbo0.com,https://turbo0.com/submit,ai_tools,AI Directories,AI 工具导航,DR 30+,freemium,true,3,follow,testing,https://submitbench.com/directories/turbo0
+AlphaShot,alphashot.com,https://alphashot.com/products/submit,ai_tools,AI Directories,AI 工具导航,DR 30,free,false,4,follow,testing,https://submitbench.com/directories/alphashot-com
 SubmitYourAITool,submityouraitool.com,https://submityouraitool.com/#Submit-AI-Tool-Below,ai_tools,AI Directories,AI 工具导航,DR 29,free,false,2,follow,testing,https://submitbench.com/directories/submityouraitool
+AI Agent Tools,agenttool.sh,https://agenttool.sh/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 29,free,false,2,follow,testing,https://submitbench.com/directories/agenttool-sh
+OneMillionDirectory,onemilliondirectory.com,https://www.onemilliondirectory.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 29,free,false,2,follow,testing,https://submitbench.com/directories/onemilliondirectory-com
+Discoverly,discoverly.tech,https://discoverly.tech/submit,ai_tools,AI Directories,AI 工具导航,DR 29,free,false,4,follow,testing,https://submitbench.com/directories/discoverly-tech
 Zivra Index,index.zivraglobal.com,https://index.zivraglobal.com/submit?lang=en,ai_tools,AI Directories,AI 工具导航,DR 28,free,false,2,follow,testing,https://submitbench.com/directories/zivra-index
+ToolVault,toolvault.launchyard.app,https://toolvault.launchyard.app/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 28,free,false,2,follow,testing,https://submitbench.com/directories/toolvault-launchyard-app
+GetBannerBid Directory,getbannerbid.com,https://getbannerbid.com/directory/submit,ai_tools,AI Directories,AI 工具导航,DR 28,free,false,4,follow,testing,https://submitbench.com/directories/getbannerbid-com
+LaunchBear,launchbear.co,https://launchbear.co/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 28,free,false,4,follow,testing,https://submitbench.com/directories/launchbear-co
 JunkStartups,junkstartups.com,https://junkstartups.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,false,2,follow,testing,https://submitbench.com/directories/junkstartups-com
+101 AI Tools,101aitools.com,https://101aitools.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 27,free,false,2,follow,testing,https://submitbench.com/directories/101aitools-com
+Quota Engine,quotaengine.com,https://quotaengine.com/list-your-app/,ai_tools,AI Directories,AI 工具导航,DR 27,free,false,2,follow,testing,https://submitbench.com/directories/quotaengine-com
+WhatAreYouBuilding.AI,whatareyoubuilding.ai,https://whatareyoubuilding.ai/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 27,free,false,2,follow,testing,https://submitbench.com/directories/whatareyoubuilding-ai
+GetLaunchPod,getlaunchpod.com,https://getlaunchpod.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 27,free,false,4,follow,testing,https://submitbench.com/directories/getlaunchpod-com
 Toolfound,toolfound.com,https://toolfound.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,follow,testing,https://submitbench.com/directories/toolfound-com
+AI Agents Live,aiagentslive.com,https://aiagentslive.com/agents/submit/1?locale=en-US,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,2,follow,testing,https://submitbench.com/directories/aiagentslive-com
+Directory 9.biz,directory9.biz,https://directory9.biz/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,follow,testing,https://submitbench.com/directories/directory9-biz
+The Fresh Bake,thefreshbake.com,https://thefreshbake.com/submit,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,2,follow,testing,https://submitbench.com/directories/thefreshbake-com
+Tools AI Online,tools-ai.online,https://www.tools-ai.online/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,2,follow,testing,https://submitbench.com/directories/tools-ai-online
+All States USA Directory,allstatesusadirectory.com,https://www.allstatesusadirectory.com/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 25,free,false,2,follow,testing,https://submitbench.com/directories/allstatesusadirectory-com
 Yizhan Indie Directory,yizhan.club,https://yizhan.club/submit,chinese_dirs,Chinese Directories,中文导航站,DR 25,free,true,3,follow,testing,https://submitbench.com/directories/yizhan
+NewTool.site,newtool.site,https://newtool.site/submit,ai_tools,AI Directories,AI 工具导航,DR 25+,freemium,true,3,follow,testing,https://submitbench.com/directories/newtool-site
+Neeed Directory,neeed.directory,https://neeed.directory/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25+,freemium,true,3,follow,testing,https://submitbench.com/directories/neeed-directory
+Awiser,awiser.co,https://awiser.co/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,false,2,follow,testing,https://submitbench.com/directories/awiser-co
+Listicle,listicle.fulinlabs.com,https://listicle.fulinlabs.com/submit,ai_tools,AI Directories,AI 工具导航,DR 24,free,false,2,follow,testing,https://submitbench.com/directories/listicle-fulinlabs-com
+BestSites,bestsites.si,https://bestsites.si/en,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,false,4,follow,testing,https://submitbench.com/directories/bestsites-si
+SuperLaunch AI,superlaunchai.com,https://superlaunchai.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 24,free,false,4,follow,testing,https://submitbench.com/directories/superlaunchai-com
+sideprojects.net,sideprojects.net,https://sideprojects.net/projects/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 23,free,false,2,follow,testing,https://submitbench.com/directories/sideprojects-net
+Toolie,gotoolie.com,https://gotoolie.com/new,ai_tools,AI Directories,AI 工具导航,DR 23,free,false,2,follow,testing,https://submitbench.com/directories/gotoolie-com
+AppBoard,appboard.pro,https://appboard.pro/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 23,free,false,4,follow,testing,https://submitbench.com/directories/appboard-pro
+Best Million Startups,bestmillionstartups.com,https://www.bestmillionstartups.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 23,free,false,4,follow,testing,https://submitbench.com/directories/bestmillionstartups-com
 PWA Directory,pwa.directory,https://pwa.directory,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 22,free,false,2,follow,testing,https://submitbench.com/directories/pwa-directory
+IndieSignal,indiesignal.club,https://www.indiesignal.club/submit,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,2,follow,testing,https://submitbench.com/directories/indiesignal-club
+saasuji,saasuji.com,https://www.saasuji.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 22,free,false,2,follow,testing,https://submitbench.com/directories/saasuji-com
+VibeToYou,vibetoyou.com,https://vibetoyou.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,4,follow,testing,https://submitbench.com/directories/vibetoyou-com
+LaunchedInk,launchedink.com,https://launchedink.com/submit/?plan=free,launch_platforms,Launch Platforms,产品首发打榜,DR 21,free,false,4,follow,testing,https://submitbench.com/directories/launchedink-com
+minylist,minylist.com,https://minylist.com/submit,ai_tools,AI Directories,AI 工具导航,DR 21,free,false,4,follow,testing,https://submitbench.com/directories/minylist-com
+Post Your Build Ideas,postyourbuildideas.com,https://postyourbuildideas.com/launch,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 20,free,false,2,follow,testing,https://submitbench.com/directories/postyourbuildideas-com
+GoodListAI,goodlistai.com,https://goodlistai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 20,freemium,true,3,follow,testing,https://submitbench.com/directories/goodlistai
+Startup Alternatives,startupalternatives.com,https://www.startupalternatives.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,false,2,follow,testing,https://submitbench.com/directories/startupalternatives-com
+theuseful.website,theuseful.website,https://theuseful.website/add-your-page,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 18,free,false,2,follow,testing,https://submitbench.com/directories/theuseful-website
+YouMightNotNeed,youmightnotneed.co,https://youmightnotneed.co/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,false,2,follow,testing,https://submitbench.com/directories/youmightnotneed-co
+iThub Directory,ithub.directory,https://www.ithub.directory/submit,ai_tools,AI Directories,AI 工具导航,DR 17,free,false,2,follow,testing,https://submitbench.com/directories/ithub-directory
+ToolHunter,toolhunter.io,https://www.toolhunter.io/submit?plan=instant,launch_platforms,Launch Platforms,产品首发打榜,DR 17,free,false,2,follow,testing,https://submitbench.com/directories/toolhunter-io
+ToolSift,toolsift.ai,https://toolsift.ai/new/,dev_opensource,Dev & Open Source,开发者与开源,DR 17,free,false,2,follow,testing,https://submitbench.com/directories/toolsift-ai
+AI Tools List,aitoolslist.io,https://aitoolslist.io/,ai_tools,AI Directories,AI 工具导航,DR 16,free,false,2,follow,testing,https://submitbench.com/directories/aitoolslist-io
+LaunchMori,launchmori.com,https://launchmori.com/account/new,launch_platforms,Launch Platforms,产品首发打榜,DR 16,free,false,2,follow,testing,https://submitbench.com/directories/launchmori-com
 TechLogHub,techloghub.com,https://techloghub.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 15,free,true,4,follow,testing,https://submitbench.com/directories/techloghub-com
+AI To Grow,aitogrow.com,https://aitogrow.com/,ai_tools,AI Directories,AI 工具导航,DR 14,free,false,2,follow,testing,https://submitbench.com/directories/aitogrow-com
+Awesome Directories,awesome-directories.com,https://awesome-directories.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 14,free,false,2,follow,testing,https://submitbench.com/directories/awesome-directories-com
+Daily Zaps,hub.dailyzaps.com,https://hub.dailyzaps.com/submit,ai_tools,AI Directories,AI 工具导航,DR 14,free,false,2,follow,testing,https://submitbench.com/directories/hub-dailyzaps-com
+Unloc,unloc.tools,https://unloc.tools/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 14,free,false,2,follow,testing,https://submitbench.com/directories/unloc-tools
 Rocket,tryrocket.ai,https://tryrocket.ai,ai_tools,AI Directories,AI 工具导航,DR 14,free,true,4,follow,testing,https://submitbench.com/directories/tryrocket-ai
+Checked,checked.tools,https://checked.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 14,free,false,4,follow,testing,https://submitbench.com/directories/checked-tools
 Linkrena,linkrena.com,https://linkrena.com,ai_tools,AI Directories,AI 工具导航,DR 13,free,false,2,follow,testing,https://submitbench.com/directories/linkrena-com
+Ignitae,ignitae.com,https://ignitae.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,follow,testing,https://submitbench.com/directories/ignitae-com
+IndexAll,indexall.io,https://indexall.io/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,follow,testing,https://submitbench.com/directories/indexall-io
+LaunchUp Club,launchup.club,https://www.launchup.club/,launch_platforms,Launch Platforms,产品首发打榜,DR 13,free,false,2,follow,testing,https://submitbench.com/directories/launchup-club
+Open Makers,openmakers.io,https://openmakers.io/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,follow,testing,https://submitbench.com/directories/openmakers-io
+Agents.NET,agents.net,https://agents.net/submit-your-agent,ai_tools,AI Directories,AI 工具导航,DR 12,free,false,2,follow,testing,https://submitbench.com/directories/agents-net
+OpenUpvote,openupvote.com,https://openupvote.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,2,follow,testing,https://submitbench.com/directories/openupvote-com
+Web Apps Directory,webapps.directory,https://webapps.directory/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 12,free,false,2,follow,testing,https://submitbench.com/directories/webapps-directory
+Debvy,debvy.com,https://debvy.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,4,follow,testing,https://submitbench.com/directories/debvy-com
+GreatApps.net,greatapps.net,https://greatapps.net/submit.html,ai_tools,AI Directories,AI 工具导航,DR 12,free,false,4,follow,testing,https://submitbench.com/directories/greatapps-net
 AIBeat.dev,aibeat.dev,https://aibeat.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/aibeat-dev
+AI of The Day,aioftheday.com,https://aioftheday.com/,ai_tools,AI Directories,AI 工具导航,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/aioftheday-com
+Anavem,anavem.com,https://www.anavem.com/submit-a-tool,ai_tools,AI Directories,AI 工具导航,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/anavem-com
+Dujoor,dujoor.com,https://www.dujoor.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/dujoor-com
+EarlyHound,earlyhound.com,https://earlyhound.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/earlyhound-com
+Slocco,slocco.com,https://slocco.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 11,free,false,2,follow,testing,https://submitbench.com/directories/slocco-com
+WebTech Tools,webtech.tools,https://webtech.tools/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 11,free,false,4,follow,testing,https://submitbench.com/directories/webtech-tools
+Business Tool Vault,businesstoolvault.com,https://www.businesstoolvault.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 10,free,false,2,follow,testing,https://submitbench.com/directories/businesstoolvault-com
+Spiff.store,spiff.store,https://spiff.store/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 10,free,false,2,follow,testing,https://submitbench.com/directories/spiff-store
+Agent Search Engine,agentsearchengine.app,https://agentsearchengine.app/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/agentsearchengine-app
+AI Tools Finder Pro,aitoolsfinderpro.com,https://aitoolsfinderpro.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aitoolsfinderpro-com
+AI Tools Portal,aitoolsportal.org,https://aitoolsportal.org/submit-tool,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aitoolsportal-org
+AI ToolsPedia,aitoolspedia.com,https://aitoolspedia.com/submit-tool,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aitoolspedia-com
+AiPikr,aipikr.com,https://aipikr.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aipikr-com
+AIToolsFinder,aitoolsfinder.cloud,https://aitoolsfinder.cloud/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aitoolsfinder-cloud
+AIToolsNext,aitoolsnext.com,https://aitoolsnext.com/submit-tool.php,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/aitoolsnext-com
+ATNO,atno.io,https://atno.io/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/atno-io
+Boring Innovations,boringinnovations.com,https://boringinnovations.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/boringinnovations-com
+Discover the Tools,discoverthetools.com,https://discoverthetools.com/,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/discoverthetools-com
+FirstScrolls,firstscrolls.live,https://firstscrolls.live/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/firstscrolls-live
+Hau AI,hau.xyz,https://hau.xyz/directory/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/hau-xyz
+HList,hlist.cc,https://hlist.cc/submit/,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/hlist-cc
+IntelligenceForMe,intelligencefor.me,https://www.intelligencefor.me/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/intelligencefor-me
+LinksDM,linksdm.com,https://www.linksdm.com/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/linksdm-com
+Project Kickoff,projectkickoff.io,https://www.projectkickoff.io/submit-a-tool,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/projectkickoff-io
+RumbleStack,rumblestack.co,https://rumblestack.co/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/rumblestack-co
+SaaSDeals.io,saasdeals.io,https://saasdeals.io/submit-a-deal/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/saasdeals-io
+SaaStore,saastore.ai,https://saastore.ai/,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/saastore-ai
+SoMarkIt,somarkit.com,https://somarkit.com/en/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/somarkit-com
+Soraveo,soraveo.org,https://soraveo.org/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/soraveo-org
+TaskTools,tasktools.tech,https://tasktools.tech/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/tasktools-tech
+The AI Fact,theaifact.com,https://www.theaifact.com/submit-a-tool/,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/theaifact-com
+The AI ToolLab,theaitoolab.com,https://theaitoolab.com/,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/theaitoolab-com
+TiloBox,tilobox.com,https://www.tilobox.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/tilobox-com
+Tool Atlas,tooler.cyou,https://tooler.cyou/en/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/tooler-cyou
+Toolala,toolala.io,https://toolala.io/,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/toolala-io
+ToolmaticAI,toolmaticai.com,https://toolmaticai.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/toolmaticai-com
+Totally Free Tools,totallyfreetools.com,https://totallyfreetools.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/totallyfreetools-com
+UT7 AI Tools Index,utseven.com,https://utseven.com/submit-tool,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,follow,testing,https://submitbench.com/directories/utseven-com
+Cravelin,cravelin.com,https://cravelin.com/launch,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,4,follow,testing,https://submitbench.com/directories/cravelin-com
+AI Web Directory,aiwebdir.com,https://aiwebdir.com/submit,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,follow,testing,https://submitbench.com/directories/aiwebdir-com
+FreeAI,freeai.me,https://freeai.me/submit,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,follow,testing,https://submitbench.com/directories/freeai-me
+SEODataPulse,seodatapulse.com,https://seodatapulse.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,follow,testing,https://submitbench.com/directories/seodatapulse-com
 Grab AI Tool,grabaitool.com,https://grabaitool.com,ai_tools,AI Directories,AI 工具导航,DR 9,free,true,4,follow,testing,https://submitbench.com/directories/grabaitool-com
+AgentScout,agentscouthq.com,https://agentscouthq.com/submit.html,dev_opensource,Dev & Open Source,开发者与开源,DR 8,free,false,2,follow,testing,https://submitbench.com/directories/agentscouthq-com
+AI Listingo,ailistingo.com,https://ailistingo.com/,ai_tools,AI Directories,AI 工具导航,DR 8,free,false,2,follow,testing,https://submitbench.com/directories/ailistingo-com
+AppLensy,applensy.com,https://applensy.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 8,free,false,2,follow,testing,https://submitbench.com/directories/applensy-com
+DiscoverAI,discoverai.tools,https://discoverai.tools/submit-a-tool,ai_tools,AI Directories,AI 工具导航,DR 8,free,false,2,follow,testing,https://submitbench.com/directories/discoverai-tools
+Makeroo,makeroo.app,https://makeroo.app/submit,ai_tools,AI Directories,AI 工具导航,DR 8,free,false,2,follow,testing,https://submitbench.com/directories/makeroo-app
+AI Tool Index,aitoolindex.io,https://aitoolindex.io/submit,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,follow,testing,https://submitbench.com/directories/aitoolindex-io
+AsioLaunch,asiolaunch.com,https://asiolaunch.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 7,free,false,2,follow,testing,https://submitbench.com/directories/asiolaunch-com
+Product Inspire,productinspire.com,https://www.productinspire.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 7,free,false,2,follow,testing,https://submitbench.com/directories/productinspire-com
+TinyTools,tinytools.tools,https://tinytools.tools/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 7,free,false,2,follow,testing,https://submitbench.com/directories/tinytools-tools
+VibeCodersZone,vibecoderszone.com,https://vibecoderszone.com/promote/submit,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,follow,testing,https://submitbench.com/directories/vibecoderszone-com
+AITevon,aitevon.com,https://aitevon.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 7,free,false,4,follow,testing,https://submitbench.com/directories/aitevon-com
 ネオアプリ (NeoApp),neoapp.jp,https://neoapp.jp,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/neoapp-jp
 AIAppDrop,aiappdrop.com,https://aiappdrop.com,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/aiappdrop-com
+Daily AI Tools,dailyaitools.ai,https://dailyaitools.ai/get-listed/,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/dailyaitools-ai
+get-seen.live,get-seen.live,https://get-seen.live/submit,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/get-seen-live
+SEO Listing,seolisting.io,https://seolisting.io/add-listing,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/seolisting-io
+Weekly Launches,weeklylaunches.com,https://weeklylaunches.com/new/product,launch_platforms,Launch Platforms,产品首发打榜,DR 6,free,false,2,follow,testing,https://submitbench.com/directories/weeklylaunches-com
+AGMAN,agman.app,https://www.agman.app/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,2,follow,testing,https://submitbench.com/directories/agman-app
+ByTask AI,bytaskai.com,https://bytaskai.com/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 4,free,false,2,follow,testing,https://submitbench.com/directories/bytaskai-com
+EpicTools,epictools.dev,https://epictools.dev/submit,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,follow,testing,https://submitbench.com/directories/epictools-dev
+OkSaaS,oksaas.co,https://www.oksaas.co/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,2,follow,testing,https://submitbench.com/directories/oksaas-co
+RelayDataAI,relaydataai.com,https://relaydataai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,follow,testing,https://submitbench.com/directories/relaydataai-com
+The Company Index,thecompanyindex.com,https://thecompanyindex.com/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,4,follow,testing,https://submitbench.com/directories/thecompanyindex-com
+Delv,delv.tools,https://delv.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,follow,testing,https://submitbench.com/directories/delv-tools
+Future AI Toolbox,futureaitoolbox.com,https://futureaitoolbox.com/new-tool-form/,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,follow,testing,https://submitbench.com/directories/futureaitoolbox-com
+Vibecode It,vibecodedit.com,https://vibecodedit.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,false,2,follow,testing,https://submitbench.com/directories/vibecodedit-com
+MintedSaaS,mintedsaas.com,https://mintedsaas.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,false,4,follow,testing,https://submitbench.com/directories/mintedsaas-com
+AIBox100,aibox100.com,https://aibox100.com/submit,ai_tools,AI Directories,AI 工具导航,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/aibox100-com
+AiProductsHunt,aiproductshunt.com,https://aiproductshunt.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/aiproductshunt-com
+FindTools AI,findtools.ai,https://www.findtools.ai/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/findtools-ai
+Free Instead,freeinstead.app,https://freeinstead.app/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/freeinstead-app
+LiteWorker,liteworker.ai,https://liteworker.ai/,ai_tools,AI Directories,AI 工具导航,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/liteworker-ai
+StartupYar,startupyar.com,https://startupyar.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/startupyar-com
+The Free Tools Directory,thefreetoolsdirectory.com,https://thefreetoolsdirectory.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/thefreetoolsdirectory-com
+ThisTool,thistool.com,https://thistool.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/thistool-com
+Tool Presence,toolpresence.com,https://toolpresence.com/submit-items/,ai_tools,AI Directories,AI 工具导航,DR 2,free,false,2,follow,testing,https://submitbench.com/directories/toolpresence-com
 toolgrep,toolgrep.com,https://toolgrep.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/toolgrep-com
 AI BirdView,aibirdview.com,https://aibirdview.com,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/aibirdview-com
+AffirmOS Tools,affirmostools.com,https://affirmostools.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/affirmostools-com
+AI RightFit,airightfit.com,https://airightfit.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/airightfit-com
+AI Tool Hunt (aitoolhunt.best),aitoolhunt.best,https://aitoolhunt.best/new,launch_platforms,Launch Platforms,产品首发打榜,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/aitoolhunt-best
+AIToolMix,aitoolmix.com,https://aitoolmix.com/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/aitoolmix-com
+FindToolz,findtoolz.com,https://findtoolz.com/submit-tool/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/findtoolz-com
+IndieDebut,indiedebut.com,https://indiedebut.com/submit,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/indiedebut-com
+Knois,knois.com,https://knois.com/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/knois-com
+Pithmark,pithmark.com,https://pithmark.com/submit,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/pithmark-com
+TheLeaderboard,theleaderboard.co,https://theleaderboard.co/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/theleaderboard-co
+Tool Hunting,toolhunting.com,https://www.toolhunting.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 1,free,false,2,follow,testing,https://submitbench.com/directories/toolhunting-com
 2AI Tools,2ai.tools,https://2ai.tools,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 1,free,true,4,follow,testing,https://submitbench.com/directories/2ai-tools
 FairToolBoard,fairtoolboard.com,https://fairtoolboard.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR N/A,free,false,2,follow,testing,https://submitbench.com/directories/fairtoolboard-com
 IndApp,indapp.io,https://indapp.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR N/A,free,false,2,follow,testing,https://submitbench.com/directories/indapp-io
 pushmyproject.com,pushmyproject.com,https://pushmyproject.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR N/A,free,false,2,follow,testing,https://submitbench.com/directories/pushmyproject-com
 MadeLaunch,madelaunch.com,https://madelaunch.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR N/A,free,true,4,follow,testing,https://submitbench.com/directories/madelaunch-com
 SourceForge Software Directory,sourceforge.net,https://sourceforge.net/software/vendors/new,dev_opensource,Dev & Open Source,开发者与开源,DR 92,freemium,false,7,nofollow,testing,https://submitbench.com/directories/sourceforge
+Hacker News (Show HN),news.ycombinator.com,https://news.ycombinator.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 91,free,true,3,nofollow,testing,https://submitbench.com/directories/hacker-news-show-hn
+Crunchbase,crunchbase.com,https://www.crunchbase.com/add-new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 91,free,true,6,nofollow,testing,https://submitbench.com/directories/crunchbase
 Softonic Publishing Center,softonic.com,https://publishing-center.softonic.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 91,free,true,9,nofollow,testing,https://submitbench.com/directories/softonic
+G2,g2.com,https://sell.g2.com/create-a-profile,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 91,free,true,10,nofollow,testing,https://submitbench.com/directories/g2
+Capterra (Gartner),capterra.com,https://www.capterra.com/vendors/sign-up,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 91,free,true,10,nofollow,testing,https://submitbench.com/directories/capterra
 Product Hunt,producthunt.com,https://www.producthunt.com/posts/new,launch_platforms,Launch Platforms,产品首发打榜,DR 91,free,true,15,nofollow,testing,https://submitbench.com/directories/product-hunt
 Daum 검색등록,register.search.daum.net,https://register.search.daum.net,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 89,free,false,2,nofollow,testing,https://submitbench.com/directories/register-search-daum-net
+FinancesOnline,financesonline.com,https://financesonline.com/add-product/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 87,free,false,6,nofollow,testing,https://submitbench.com/directories/financesonline
+TrustRadius,trustradius.com,https://www.trustradius.com/vendor-portal,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 84,free,true,8,nofollow,testing,https://submitbench.com/directories/trustradius
+DangAI,dang.ai,https://dang.ai/,ai_tools,AI Directories,AI 工具导航,DR 83,free,false,2,unknown,testing,https://submitbench.com/directories/dang-ai
+F6S,f6s.com,https://www.f6s.com/company-deals,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 83,free,true,5,nofollow,testing,https://submitbench.com/directories/f6s
+AppSumo,appsumo.com,https://sell.appsumo.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 83,free,true,10,nofollow,testing,https://submitbench.com/directories/appsumo
 GoodFirms,goodfirms.co,https://www.goodfirms.co/get-listed,ai_tools,AI Directories,AI 工具导航,DR 82,freemium,true,12,nofollow,testing,https://submitbench.com/directories/goodfirms
 Maharashtra Industries Directory,maharashtradirectory.com,https://maharashtradirectory.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 80,free,false,2,nofollow,testing,https://submitbench.com/directories/maharashtradirectory-com
+PitchWall,pitchwall.co,https://pitchwall.co/submit,ai_tools,AI Directories,AI 工具导航,DR 80,free,true,4,nofollow,testing,https://submitbench.com/directories/pitchwall-co
 Integrately,integrately.com,https://integrately.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 79,free,false,2,nofollow,testing,https://submitbench.com/directories/integrately-com
 TechnologyAdvice,solutions.technologyadvice.com,https://solutions.technologyadvice.com,dev_opensource,Dev & Open Source,开发者与开源,DR 78,free,false,2,nofollow,testing,https://submitbench.com/directories/solutions-technologyadvice-com
 SaaSHub,saashub.com,https://www.saashub.com/services/submit,ai_tools,AI Directories,AI 工具导航,DR 78,freemium,false,5,nofollow,testing,https://submitbench.com/directories/saashub
@@ -94,18 +393,28 @@ Uneed,uneed.best,https://www.uneed.best/,launch_platforms,Launch Platforms,产�
 Starter Story,starterstory.com,https://starterstory.com,ai_tools,AI Directories,AI 工具导航,DR 76,free,true,4,nofollow,testing,https://submitbench.com/directories/starterstory-com
 Find-Us-Here,find-us-here.com,https://find-us-here.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 75,free,false,2,nofollow,testing,https://submitbench.com/directories/find-us-here-com
 Startup Stash,startupstash.com,https://startupstash.com/get-listed/,ai_tools,AI Directories,AI 工具导航,DR 75,freemium,false,4,nofollow,testing,https://submitbench.com/directories/startup-stash
+OpenHunts,openhunts.com,https://openhunts.com/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 75,free,true,4,unknown,testing,https://submitbench.com/directories/openhunts-com
 Free Web Submission,freewebsubmission.com,https://freewebsubmission.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 74,free,false,2,nofollow,testing,https://submitbench.com/directories/freewebsubmission-com
+Aura++,auraplusplus.com,https://auraplusplus.com/,dev_opensource,Dev & Open Source,开发者与开源,DR 74,free,false,2,unknown,testing,https://submitbench.com/directories/auraplusplus-com
 Alternative.me,alternative.me,https://alternative.me/how-to/submit-software/,ai_tools,AI Directories,AI 工具导航,DR 74,free,true,6,nofollow,testing,https://submitbench.com/directories/alternative-me
 Crozdesk / Revleads Vendor,crozdesk.com,https://vendor.revleads.com/,ai_tools,AI Directories,AI 工具导航,DR 74,free,true,10,nofollow,testing,https://submitbench.com/directories/crozdesk
 Future Tools,futuretools.io,https://futuretools.io/submit-a-tool,ai_tools,AI Directories,AI 工具导航,DR 73,free,false,2,nofollow,testing,https://submitbench.com/directories/future-tools
 Meilleur du Web,meilleurduweb.com,https://meilleurduweb.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 73,free,false,2,nofollow,testing,https://submitbench.com/directories/meilleurduweb-com
 Landbook,land-book.com,https://land-book.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 73,free,true,4,nofollow,testing,https://submitbench.com/directories/land-book-com
+Huzzler,huzzler.so,https://huzzler.so/submit-product,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 73,free,true,4,unknown,testing,https://submitbench.com/directories/huzzler-so
+Launchpadly,launchpadly.co,https://launchpadly.co/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 73,free,false,4,nofollow,testing,https://submitbench.com/directories/launchpadly-co
+SoftwareWorld,softwareworld.co,https://www.softwareworld.co/register/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 73,free,true,5,nofollow,testing,https://submitbench.com/directories/softwareworld
 AgroPages,agropages.com,https://agropages.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 72,free,false,2,nofollow,testing,https://submitbench.com/directories/agropages-com
 Webindia123 Yellow Pages,yellowpages.webindia123.com,https://yellowpages.webindia123.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 72,free,false,2,nofollow,testing,https://submitbench.com/directories/yellowpages-webindia123-com
+Place123,place123.net,https://www.place123.net/add,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 72,free,false,2,nofollow,testing,https://submitbench.com/directories/place123-net
 PeerPush,peerpush.com,https://peerpush.com/submit,ai_tools,AI Directories,AI 工具导航,DR 72,freemium,true,4,conditional_follow,testing,https://submitbench.com/directories/peerpush
+StartupBlink,startupblink.com,https://www.startupblink.com/add-startup,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 72,free,true,4,nofollow,testing,https://submitbench.com/directories/startupblink
 European Alternatives,european-alternatives.eu,https://european-alternatives.eu,dev_opensource,Dev & Open Source,开发者与开源,DR 72,free,true,4,nofollow,testing,https://submitbench.com/directories/european-alternatives-eu
 Startup Info,startup.info,https://startup.info,ai_tools,AI Directories,AI 工具导航,DR 72,free,true,4,nofollow,testing,https://submitbench.com/directories/startup-info
+Yo.directory,yo.directory,https://yo.directory/new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 72,free,false,4,nofollow,testing,https://submitbench.com/directories/yo-directory
 FinTech Weekly,fintechweekly.com,https://fintechweekly.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 71,free,false,2,nofollow,testing,https://submitbench.com/directories/fintechweekly-com
+Post Your Startup,postyourstartup.co,https://postyourstartup.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,false,2,nofollow,testing,https://submitbench.com/directories/postyourstartup-co
+Tiny Startups,tinystartups.com,https://www.tinystartups.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,false,2,unknown,testing,https://submitbench.com/directories/tinystartups-com
 Sidebar,sidebar.io,https://sidebar.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,true,4,nofollow,testing,https://submitbench.com/directories/sidebar-io
 LinkCentre,secure.linkcentre.com,https://secure.linkcentre.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,true,4,nofollow,testing,https://submitbench.com/directories/secure-linkcentre-com
 VerifiedDR,verifieddr.com,https://verifieddr.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 71,free,true,4,nofollow,testing,https://submitbench.com/directories/verifieddr-com
@@ -113,15 +422,26 @@ Maker Roundup,makerroundup.com,https://makerroundup.com,launch_platforms,Launch 
 WebCatalog App Directory,webcatalog.io,https://webcatalog.io/en/developers/app-listing,ai_tools,AI Directories,AI 工具导航,DR 71,free,true,7,nofollow,testing,https://submitbench.com/directories/webcatalog
 NxGn Tools,nxgntools.com,https://nxgntools.com,launch_platforms,Launch Platforms,产品首发打榜,DR 70,free,false,2,nofollow,testing,https://submitbench.com/directories/nxgntools-com
 ExportBureau,exportbureau.com,https://exportbureau.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 70,free,false,2,nofollow,testing,https://submitbench.com/directories/exportbureau-com
+Artificin,artificin.com,https://artificin.com/submit-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 70,free,false,2,nofollow,testing,https://submitbench.com/directories/artificin-com
+BetterBuys,betterbuys.com,https://www.betterbuys.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 70,free,false,2,nofollow,testing,https://submitbench.com/directories/betterbuys-com
+CostBench,costbench.com,https://costbench.com/vendors/submit/,ai_tools,AI Directories,AI 工具导航,DR 70,free,false,2,nofollow,testing,https://submitbench.com/directories/costbench-com
 ClassifiedAds.com,classifiedads.com,https://classifiedads.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 69,free,false,2,nofollow,testing,https://submitbench.com/directories/classifiedads-com
+llms.txt Directory,directory.llmstxt.cloud,https://directory.llmstxt.cloud/submit,ai_tools,AI Directories,AI 工具导航,DR 69,free,false,2,nofollow,testing,https://submitbench.com/directories/directory-llmstxt-cloud
+Partnero List,list.partnero.com,https://list.partnero.com/list-your-program,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 69,free,false,2,unknown,testing,https://submitbench.com/directories/list-partnero-com
 Entireweb,entireweb.com,https://entireweb.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 69,free,true,4,nofollow,testing,https://submitbench.com/directories/entireweb-com
+AITop10,aitop10.tools,https://aitop10.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 68,free,false,4,nofollow,testing,https://submitbench.com/directories/aitop10-tools
 Trendshift,trendshift.io,https://trendshift.io,dev_opensource,Dev & Open Source,开发者与开源,DR 67,free,false,2,nofollow,testing,https://submitbench.com/directories/trendshift-io
 ChemIndustry,chemindustry.com,https://chemindustry.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 66,free,false,2,nofollow,testing,https://submitbench.com/directories/chemindustry-com
 AI Tools Inc,aitools.inc,https://aitools.inc/submit,ai_tools,AI Directories,AI 工具导航,DR 66,freemium,false,3,nofollow,testing,https://submitbench.com/directories/aitools-inc
+All in AI Tools,allinai.tools,https://allinai.tools/ai-tool-submit,ai_tools,AI Directories,AI 工具导航,DR 66,free,false,4,nofollow,testing,https://submitbench.com/directories/allinai-tools
 Recent,recent.design,https://recent.design,ai_tools,AI Directories,AI 工具导航,DR 65,free,false,2,nofollow,testing,https://submitbench.com/directories/recent-design
 TradeWheel,tradewheel.com,https://tradewheel.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 64,free,false,2,nofollow,testing,https://submitbench.com/directories/tradewheel-com
 AI工具网,ai138.com,https://ai138.com,chinese_dirs,Chinese Directories,中文导航站,DR 64,free,false,2,nofollow,testing,https://submitbench.com/directories/ai138-com
+SaaS Hunt Best,saashunt.best,https://saashunt.best/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 64,free,false,2,unknown,testing,https://submitbench.com/directories/saashunt-best
+SiteLike,sitelike.org,https://www.sitelike.org/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 64,free,true,4,nofollow,testing,https://submitbench.com/directories/sitelike-org
 Pointless Sites,pointlesssites.com,https://pointlesssites.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 62,free,false,2,nofollow,testing,https://submitbench.com/directories/pointlesssites-com
+NextBigWhat,submit.nextbigwhat.com,https://submit.nextbigwhat.com/submit-pr,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 62,free,false,2,unknown,testing,https://submitbench.com/directories/submit-nextbigwhat-com
+Startup Ranking,startupranking.com,https://www.startupranking.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 62,free,true,4,unknown,testing,https://submitbench.com/directories/startupranking-com
 Submission Web Directory,submissionwebdirectory.com,https://submissionwebdirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 61,free,false,2,nofollow,testing,https://submitbench.com/directories/submissionwebdirectory-com
 Sprout24,sprout24.com,https://sprout24.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 61,free,false,2,nofollow,testing,https://submitbench.com/directories/sprout24-com
 Addonbiz,addonbiz.com,https://addonbiz.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 61,free,true,4,nofollow,testing,https://submitbench.com/directories/addonbiz-com
@@ -129,19 +449,33 @@ Rakazo,rakazo.com,https://rakazo.com,dev_opensource,Dev & Open Source,开发者�
 Sites Web Directory,siteswebdirectory.com,https://siteswebdirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 60,free,false,2,nofollow,testing,https://submitbench.com/directories/siteswebdirectory-com
 外贸百科,waimao21.com,https://waimao21.com,chinese_dirs,Chinese Directories,中文导航站,DR 60,free,false,2,nofollow,testing,https://submitbench.com/directories/waimao21-com
 Playlin,playlin.io,https://playlin.io,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 59,free,false,2,nofollow,testing,https://submitbench.com/directories/playlin-io
+Verified Tools,verifiedtools.info,https://www.verifiedtools.info/submit,ai_tools,AI Directories,AI 工具导航,DR 59,free,false,2,nofollow,testing,https://submitbench.com/directories/verifiedtools-info
+VibeCodingList,vibecodinglist.com,https://vibecodinglist.com/,dev_opensource,Dev & Open Source,开发者与开源,DR 59,free,false,2,nofollow,testing,https://submitbench.com/directories/vibecodinglist-com
+Buildlist,buildlist.io,https://buildlist.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 59,free,false,4,nofollow,testing,https://submitbench.com/directories/buildlist-io
 老北鼻AI工具箱,lbbai.com,https://lbbai.com,chinese_dirs,Chinese Directories,中文导航站,DR 58,free,false,2,nofollow,testing,https://submitbench.com/directories/lbbai-com
 Today Launches,todaylaunches.com,https://todaylaunches.com,launch_platforms,Launch Platforms,产品首发打榜,DR 58,free,false,2,nofollow,testing,https://submitbench.com/directories/todaylaunches-com
+AffyList,affylist.com,https://affylist.com/submit-new,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 58,free,false,2,unknown,testing,https://submitbench.com/directories/affylist-com
+Firsto,firsto.co,https://firsto.co/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 58,free,false,2,unknown,testing,https://submitbench.com/directories/firsto-co
+RealRank,realrank.lol,https://www.realrank.lol/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 57,free,false,2,nofollow,testing,https://submitbench.com/directories/realrank-lol
+TinyHunt,tinyhunt.dev,https://tinyhunt.dev/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 57,free,false,2,unknown,testing,https://submitbench.com/directories/tinyhunt-dev
 TechPluto Startup Directory,techpluto.com,https://www.techpluto.com/submit-a-startup/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 57,freemium,false,3,nofollow,testing,https://submitbench.com/directories/techpluto
 Launching Next,launchingnext.com,https://www.launchingnext.com/,launch_platforms,Launch Platforms,产品首发打榜,DR 56,freemium,false,2,nofollow,testing,https://submitbench.com/directories/launching-next
 Anoox,anoox.com,https://anoox.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 56,free,false,2,nofollow,testing,https://submitbench.com/directories/anoox-com
+HiCyou,hicyou.com,https://hicyou.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 56,free,false,2,nofollow,testing,https://submitbench.com/directories/hicyou-com
 AI Tools Directory,aitoolsdirectory.com,https://aitool.paperform.co/,ai_tools,AI Directories,AI 工具导航,DR 56,freemium,false,3,nofollow,testing,https://submitbench.com/directories/aitoolsdirectory
 Saaspo,saaspo.com,https://saaspo.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 56,free,true,4,nofollow,testing,https://submitbench.com/directories/saaspo-com
 Welcome.AI,welcome.ai,https://welcome.ai,ai_tools,AI Directories,AI 工具导航,DR 56,free,true,4,nofollow,testing,https://submitbench.com/directories/welcome-ai
 TryLaunch,trylaunch.ai,https://trylaunch.ai,launch_platforms,Launch Platforms,产品首发打榜,DR 56,free,true,4,nofollow,testing,https://submitbench.com/directories/trylaunch-ai
+DoForAI,doforai.tools,https://doforai.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 56,free,false,4,nofollow,testing,https://submitbench.com/directories/doforai-tools
 AI导航网,ainav.cn,https://ainav.cn,chinese_dirs,Chinese Directories,中文导航站,DR 55,free,false,2,nofollow,testing,https://submitbench.com/directories/ainav-cn
+Startups Lab,startupslab.site,https://startupslab.site/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 55,free,false,2,unknown,testing,https://submitbench.com/directories/startupslab-site
 Best AI Tools,bestaitools.com,https://www.bestaitools.com/tool-suggestion-form/,ai_tools,AI Directories,AI 工具导航,DR 54,free,false,2,nofollow,testing,https://submitbench.com/directories/best-ai-tools
 GMA Web Directory,gmawebdirectory.com,https://gmawebdirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 54,free,false,2,nofollow,testing,https://submitbench.com/directories/gmawebdirectory-com
 GPTs Hunter,gptshunter.com,https://gptshunter.com,ai_tools,AI Directories,AI 工具导航,DR 54,free,false,2,nofollow,testing,https://submitbench.com/directories/gptshunter-com
+ConfettiSaaS,confettisaas.com,https://confettisaas.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 54,free,false,2,unknown,testing,https://submitbench.com/directories/confettisaas-com
+FindAIForMe,findaifor.me,https://findaifor.me/submit,ai_tools,AI Directories,AI 工具导航,DR 54,free,false,2,nofollow,testing,https://submitbench.com/directories/findaifor-me
+ideakiln,ideakiln.com,https://ideakiln.com/dashboard/submit-idea,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 54,free,false,2,unknown,testing,https://submitbench.com/directories/ideakiln-com
+Startups.gallery,startups.gallery,https://startups.gallery/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 54,free,false,2,nofollow,testing,https://submitbench.com/directories/startups-gallery
 BuildHop,buildhop.io,https://buildhop.io,launch_platforms,Launch Platforms,产品首发打榜,DR 54,free,true,4,nofollow,testing,https://submitbench.com/directories/buildhop-io
 SamurAI,thesamur.ai,https://thesamur.ai,ai_tools,AI Directories,AI 工具导航,DR 53,free,false,2,nofollow,testing,https://submitbench.com/directories/thesamur-ai
 RankInPublic,rankinpublic.xyz,https://rankinpublic.xyz,launch_platforms,Launch Platforms,产品首发打榜,DR 53,free,false,2,nofollow,testing,https://submitbench.com/directories/rankinpublic-xyz
@@ -151,14 +485,18 @@ Affiliate.Watch,affiliate.watch,https://affiliate.watch,ai_tools,AI Directories,
 Denicher.com,denicher.com,https://denicher.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 52,free,false,2,nofollow,testing,https://submitbench.com/directories/denicher-com
 AI123,ai123.com,https://ai123.com,ai_tools,AI Directories,AI 工具导航,DR 52,free,false,2,nofollow,testing,https://submitbench.com/directories/ai123-com
 France Web Directory,francewebdirectory.net,https://francewebdirectory.net,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 52,free,false,2,nofollow,testing,https://submitbench.com/directories/francewebdirectory-net
+ProductFame,productfame.com,https://productfame.com/products/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 52,free,false,4,nofollow,testing,https://submitbench.com/directories/productfame-com
 WD Awards,wdawards.com,https://wdawards.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/wdawards-com
 Annuaire LudiKreation,annuaire.ludikreation.com,https://annuaire.ludikreation.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/annuaire-ludikreation-com
 Maker Jury,makerjury.com,https://makerjury.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/makerjury-com
 Medical Health Directory,medicalhealthdirectory.net,https://medicalhealthdirectory.net,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/medicalhealthdirectory-net
+aat.ee,aat.ee,https://www.aat.ee/projects/submit,ai_tools,AI Directories,AI 工具导航,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/aat-ee
+Jayde,jayde.com,https://www.jayde.com/submit.html,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 51,free,false,2,nofollow,testing,https://submitbench.com/directories/jayde-com
 SaaSLocator,saaslocator.net,https://saaslocator.net,launch_platforms,Launch Platforms,产品首发打榜,DR 51,free,true,4,nofollow,testing,https://submitbench.com/directories/saaslocator-net
 ShipGrowth,shipgrowth.dev,https://shipgrowth.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 51,free,true,4,nofollow,testing,https://submitbench.com/directories/shipgrowth-dev
 NextBigProduct,nextbigproduct.com,https://nextbigproduct.com,launch_platforms,Launch Platforms,产品首发打榜,DR 51,free,true,4,nofollow,testing,https://submitbench.com/directories/nextbigproduct-com
 MAQTOOB,maqtoob.com,https://maqtoob.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 51,free,true,4,nofollow,testing,https://submitbench.com/directories/maqtoob-com
+Next Launch,nextlaunch.io,https://nextlaunch.io/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 51,free,false,4,nofollow,testing,https://submitbench.com/directories/nextlaunch-io
 Bizpages,bizpages.org,https://bizpages.org,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 50,free,false,2,nofollow,testing,https://submitbench.com/directories/bizpages-org
 Katalog.pl,katalog.pl,https://katalog.pl,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 50,free,false,2,nofollow,testing,https://submitbench.com/directories/katalog-pl
 VibeKettle,vibekettle.com,https://vibekettle.com,dev_opensource,Dev & Open Source,开发者与开源,DR 50,free,true,4,nofollow,testing,https://submitbench.com/directories/vibekettle-com
@@ -167,40 +505,58 @@ SimilarSiteSearch,similarsitesearch.com,https://similarsitesearch.com,saas_start
 AppRater,apprater.net,https://apprater.net,dev_opensource,Dev & Open Source,开发者与开源,DR 49,free,false,2,nofollow,testing,https://submitbench.com/directories/apprater-net
 TXTLinks,txtlinks.com,https://txtlinks.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 49,free,false,2,nofollow,testing,https://submitbench.com/directories/txtlinks-com
 WebFee,webfee.de,https://webfee.de,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 49,free,false,2,nofollow,testing,https://submitbench.com/directories/webfee-de
+SaaSHammer,saashammer.net,https://saashammer.net/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 49,free,false,2,nofollow,testing,https://submitbench.com/directories/saashammer-net
 Insidr.ai,insidr.ai,https://www.insidr.ai/submit-tools/,ai_tools,AI Directories,AI 工具导航,DR 48,freemium,false,2,nofollow,testing,https://submitbench.com/directories/insidr-ai
 AI神器大全,aishenqi.net,https://aishenqi.net,chinese_dirs,Chinese Directories,中文导航站,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/aishenqi-net
 MarsX AI Startups,marsx.dev,https://marsx.dev,ai_tools,AI Directories,AI 工具导航,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/marsx-dev
 SiteSee,sitesee.co,https://sitesee.co,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/sitesee-co
+Micro Saas Examples,microsaasexamples.com,https://www.microsaasexamples.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/microsaasexamples-com
+ShipThing,shipthing.com,https://shipthing.com/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/shipthing-com
+WebProjectList,webprojectlist.com,https://www.webprojectlist.com/how-to-submit-website,ai_tools,AI Directories,AI 工具导航,DR 48,free,false,2,nofollow,testing,https://submitbench.com/directories/webprojectlist-com
 vibecoding.app,vibecoding.app,https://vibecoding.app,ai_tools,AI Directories,AI 工具导航,DR 47,free,false,2,nofollow,testing,https://submitbench.com/directories/vibecoding-app
 purshoLOGY,purshology.com,https://purshology.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 47,free,false,2,nofollow,testing,https://submitbench.com/directories/purshology-com
+Submit Your Startup,submityourstartup.now,https://submityourstartup.now/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 47,free,false,2,nofollow,testing,https://submitbench.com/directories/submityourstartup-now
 Best-AI.org,best-ai.org,https://best-ai.org/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 47,free,true,3,nofollow,testing,https://submitbench.com/directories/best-ai-org
 Forward Future AI,forwardfuture.com,https://forwardfuture.com/tools/submit,ai_tools,AI Directories,AI 工具导航,DR 47,free,false,3,nofollow,testing,https://submitbench.com/directories/forward-future
 TipSeason,tipseason.com,https://tipseason.com,ai_tools,AI Directories,AI 工具导航,DR 46,free,false,2,nofollow,testing,https://submitbench.com/directories/tipseason-com
 AIStart.ai,aistart.ai,https://aistart.ai,ai_tools,AI Directories,AI 工具导航,DR 46,free,false,2,nofollow,testing,https://submitbench.com/directories/aistart-ai
+ListYourProject,listyourproject.com,https://www.listyourproject.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 46,free,false,2,nofollow,testing,https://submitbench.com/directories/listyourproject-com
 RankMyAI,rankmyai.com,https://www.rankmyai.com/tool-addition,ai_tools,AI Directories,AI 工具导航,DR 46,free,false,3,nofollow,testing,https://submitbench.com/directories/rankmyai
 Awesome Indie,awesomeindie.com,https://awesomeindie.com/my-products,ai_tools,AI Directories,AI 工具导航,DR 46,freemium,true,4,conditional_follow,testing,https://submitbench.com/directories/awesome-indie
 LaunchBoosts,launchboosts.com,https://launchboosts.com,launch_platforms,Launch Platforms,产品首发打榜,DR 46,free,true,4,nofollow,testing,https://submitbench.com/directories/launchboosts-com
 ColonelReyel.fr,colonelreyel.fr,https://colonelreyel.fr,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 46,free,true,4,nofollow,testing,https://submitbench.com/directories/colonelreyel-fr
+PopWebTools,popwebtools.com,https://www.popwebtools.com/submit,ai_tools,AI Directories,AI 工具导航,DR 46,free,false,4,nofollow,testing,https://submitbench.com/directories/popwebtools-com
 AICPB,aicpb.com,https://aicpb.com,chinese_dirs,Chinese Directories,中文导航站,DR 45,free,false,2,nofollow,testing,https://submitbench.com/directories/aicpb-com
 MoreFunz,morefunz.com,https://morefunz.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 45,free,false,2,nofollow,testing,https://submitbench.com/directories/morefunz-com
 Que IA Es?,queia.es,https://queia.es,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 45,free,false,2,nofollow,testing,https://submitbench.com/directories/queia-es
+Forg,forg.to,https://forg.to/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 45,free,false,2,nofollow,testing,https://submitbench.com/directories/forg-to
 Startup Buffer,startupbuffer.com,https://startupbuffer.com/site/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 45,freemium,true,4,nofollow,testing,https://submitbench.com/directories/startup-buffer
 AIToolsRecap,aitoolsrecap.com,https://aitoolsrecap.com,ai_tools,AI Directories,AI 工具导航,DR 45,free,true,4,nofollow,testing,https://submitbench.com/directories/aitoolsrecap-com
 AgentLocker,agentlocker.ai,https://agentlocker.ai,ai_tools,AI Directories,AI 工具导航,DR 45,free,true,4,nofollow,testing,https://submitbench.com/directories/agentlocker-ai
 Coinvote,coinvote.cc,https://coinvote.cc,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 45,free,true,4,nofollow,testing,https://submitbench.com/directories/coinvote-cc
+Founder.best,founder.best,https://www.founder.best/submit,ai_tools,AI Directories,AI 工具导航,DR 45,free,false,4,nofollow,testing,https://submitbench.com/directories/founder-best
+FindGreatSites,findgreatsites.com,https://www.findgreatsites.com/how-to-submit-website,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,free,false,2,nofollow,testing,https://submitbench.com/directories/findgreatsites-com
+Go Publicly,go-publicly.com,https://go-publicly.com/launch/calcmycompound,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,free,false,2,unknown,testing,https://submitbench.com/directories/go-publicly-com
+Startups.fm,startups.fm,https://www.startups.fm/submit,ai_tools,AI Directories,AI 工具导航,DR 44,free,false,2,unknown,testing,https://submitbench.com/directories/startups-fm
 AIAI.Tools,aiai.tools,https://aiai.tools/submit-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 44,freemium,false,3,nofollow,testing,https://submitbench.com/directories/aiai-tools
 Taalk Startup Directory,taalk.com,https://taalk.com/submit-startup/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,freemium,false,3,nofollow,testing,https://submitbench.com/directories/taalk
 Ftify,ftify.com,https://ftify.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 44,free,true,4,nofollow,testing,https://submitbench.com/directories/ftify-com
+AI Dreamhub,aidreamhub.com,https://aidreamhub.com/submit,ai_tools,AI Directories,AI 工具导航,DR 44,free,false,4,nofollow,testing,https://submitbench.com/directories/aidreamhub-com
+FindAlternate,findalternate.com,https://findalternate.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 44,free,false,4,nofollow,testing,https://submitbench.com/directories/findalternate-com
 FreeAd1.net,freead1.net,https://freead1.net,dev_opensource,Dev & Open Source,开发者与开源,DR 43,free,false,2,nofollow,testing,https://submitbench.com/directories/freead1-net
 Buzzmatic,buzzmatic.com,https://buzzmatic.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 43,free,false,2,nofollow,testing,https://submitbench.com/directories/buzzmatic-com
 ProductPerch,productperch.com,https://productperch.com,launch_platforms,Launch Platforms,产品首发打榜,DR 43,free,false,2,nofollow,testing,https://submitbench.com/directories/productperch-com
+AIXList,aixlist.com,https://aixlist.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 43,free,false,4,nofollow,testing,https://submitbench.com/directories/aixlist-com
 BizMenia (BigStartups),bizmenia.com,https://bizmenia.com/list,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 43,free,true,5,nofollow,testing,https://submitbench.com/directories/bizmenia
 Saaspa.ge,saaspa.ge,https://saaspa.ge,launch_platforms,Launch Platforms,产品首发打榜,DR 42,free,false,2,nofollow,testing,https://submitbench.com/directories/saaspa-ge
 Indian Trade Bird,indiantradebird.com,https://indiantradebird.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 42,free,false,2,nofollow,testing,https://submitbench.com/directories/indiantradebird-com
 Not Human Search,nothumansearch.ai,https://nothumansearch.ai,ai_tools,AI Directories,AI 工具导航,DR 42,free,false,2,nofollow,testing,https://submitbench.com/directories/nothumansearch-ai
+Startup Tracker,startuptracker.io,https://startuptracker.io/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 42,free,false,2,unknown,testing,https://submitbench.com/directories/startuptracker-io
 ToolScout,toolscout.ai,https://toolscout.ai/submit,ai_tools,AI Directories,AI 工具导航,DR 42,freemium,true,3,nofollow,testing,https://submitbench.com/directories/toolscout
 BestofAI,bestofai.com,https://bestofai.com,ai_tools,AI Directories,AI 工具导航,DR 42,free,true,4,nofollow,testing,https://submitbench.com/directories/bestofai-com
 Directory.com.au,directory.com.au,https://directory.com.au,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 42,free,true,4,nofollow,testing,https://submitbench.com/directories/directory-com-au
+TheToolsVerse,thetoolsverse.com,https://thetoolsverse.com/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 42,free,false,4,nofollow,testing,https://submitbench.com/directories/thetoolsverse-com
+Vantaige.io,vantaige.io,https://vantaige.io/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 42,free,false,4,nofollow,testing,https://submitbench.com/directories/vantaige-io
 LLM Relevance,llmrelevance.com,https://llmrelevance.com,ai_tools,AI Directories,AI 工具导航,DR 41,free,false,2,nofollow,testing,https://submitbench.com/directories/llmrelevance-com
 NoCodeFinder,nocodefinder.com,https://nocodefinder.com,dev_opensource,Dev & Open Source,开发者与开源,DR 41,free,false,2,nofollow,testing,https://submitbench.com/directories/nocodefinder-com
 Stepthrough,ynteractive.com,https://ynteractive.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 41,free,false,2,nofollow,testing,https://submitbench.com/directories/ynteractive-com
@@ -208,9 +564,11 @@ PostLaunchKit,postlaunchkit.com,https://postlaunchkit.com,saas_startup,SaaS & St
 The Warehouse AI,thewarehouse.ai,https://inside.thewarehouse.ai/submissions,ai_tools,AI Directories,AI 工具导航,DR 41,freemium,false,3,nofollow,testing,https://submitbench.com/directories/ai-warehouse
 Digital.Health,digital.health,https://digital.health,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 41,free,true,4,nofollow,testing,https://submitbench.com/directories/digital-health
 DebutPin,debutpin.com,https://debutpin.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 41,free,true,4,nofollow,testing,https://submitbench.com/directories/debutpin-com
+ToolTrim,tooltrim.com,https://tooltrim.com/en/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 41,free,false,4,nofollow,testing,https://submitbench.com/directories/tooltrim-com
 OnlinesTool,onlinestool.com,https://onlinestool.com/sites/submit,ai_tools,AI Directories,AI 工具导航,DR 40,free,false,2,nofollow,testing,https://submitbench.com/directories/onlinestool
 工具达人,toolsdar.cn,https://toolsdar.cn,chinese_dirs,Chinese Directories,中文导航站,DR 40,free,false,2,nofollow,testing,https://submitbench.com/directories/toolsdar-cn
 SaaStr Community AI Agent Directory,saastr.ai,https://saastr.ai,ai_tools,AI Directories,AI 工具导航,DR 40,free,false,2,nofollow,testing,https://submitbench.com/directories/saastr-ai
+utilo,utilo.io,https://utilo.io/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 40,free,false,2,nofollow,testing,https://submitbench.com/directories/utilo-io
 What Launched Today,whatlaunched.today,https://whatlaunched.today,launch_platforms,Launch Platforms,产品首发打榜,DR 40,free,true,4,nofollow,testing,https://submitbench.com/directories/whatlaunched-today
 攻壳智能体,gongke.net,https://gongke.net,chinese_dirs,Chinese Directories,中文导航站,DR 39,free,false,2,nofollow,testing,https://submitbench.com/directories/gongke-net
 BoringCashCow,boringcashcow.com,https://boringcashcow.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 39,free,false,2,nofollow,testing,https://submitbench.com/directories/boringcashcow-com
@@ -243,7 +601,11 @@ Projektify Startup-Verzeichnis,projektify.de,https://projektify.de,saas_startup,
 Approved Tools,approved.tools,https://approved.tools,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 36,free,false,2,nofollow,testing,https://submitbench.com/directories/approved-tools
 奇点导航,qidiandaohang.com,https://qidiandaohang.com,chinese_dirs,Chinese Directories,中文导航站,DR 36,free,false,2,nofollow,testing,https://submitbench.com/directories/qidiandaohang-com
 Tools Map,toolsmap.com,https://toolsmap.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 36,free,false,2,nofollow,testing,https://submitbench.com/directories/toolsmap-com
+EuroAlternative,euroalternative.eu,https://euroalternative.eu/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 36,free,false,2,unknown,testing,https://submitbench.com/directories/euroalternative-eu
+Resource.fyi,resource.fyi,https://resource.fyi/,ai_tools,AI Directories,AI 工具导航,DR 36,free,false,2,nofollow,testing,https://submitbench.com/directories/resource-fyi
 FastLaunch,fastlaunch.io,https://fastlaunch.io/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 36,freemium,true,4,conditional_follow,testing,https://submitbench.com/directories/fastlaunch
+LaunchVoid,launchvoid.com,https://www.launchvoid.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 36,free,false,4,nofollow,testing,https://submitbench.com/directories/launchvoid-com
+Software on the Web,softwareontheweb.com,https://softwareontheweb.com/,dev_opensource,Dev & Open Source,开发者与开源,DR 36,free,false,4,nofollow,testing,https://submitbench.com/directories/softwareontheweb-com
 AITopHub,aitophub.com,https://aitophub.com/,ai_tools,AI Directories,AI 工具导航,DR 35,freemium,false,2,nofollow,testing,https://submitbench.com/directories/aitophub
 AI分享圈,aisharenet.com,https://aisharenet.com,chinese_dirs,Chinese Directories,中文导航站,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/aisharenet-com
 Fountn,fountn.design,https://fountn.design,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/fountn-design
@@ -253,6 +615,9 @@ DirectoryHunt,directoryhunt.org,https://directoryhunt.org,niche_ecommerce,Niche 
 indieblog.page,indieblog.page,https://indieblog.page,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/indieblog-page
 BizBot,bizbot.com,https://bizbot.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/bizbot-com
 The List,thelist.design,https://thelist.design,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/thelist-design
+Linkos,linkos.bio,https://linkos.bio/launches,ai_tools,AI Directories,AI 工具导航,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/linkos-bio
+MOGE,moge.ai,https://moge.ai/,ai_tools,AI Directories,AI 工具导航,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/moge-ai
+Saatlas,saatlas.com,https://saatlas.com/en/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 35,free,false,2,nofollow,testing,https://submitbench.com/directories/saatlas-com
 Gain Web,gainweb.org,https://gainweb.org,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 35,free,true,4,nofollow,testing,https://submitbench.com/directories/gainweb-org
 SaaS Hive,saashive.com,https://saashive.com,launch_platforms,Launch Platforms,产品首发打榜,DR 35,free,true,4,nofollow,testing,https://submitbench.com/directories/saashive-com
 AgenticSkills,agenticskills.io,https://agenticskills.io,dev_opensource,Dev & Open Source,开发者与开源,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/agenticskills-io
@@ -265,9 +630,12 @@ A2A Registry,a2a-registry.org,https://a2a-registry.org,niche_ecommerce,Niche & B
 VIP导航,vipdaohang.cn,https://vipdaohang.cn,chinese_dirs,Chinese Directories,中文导航站,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/vipdaohang-cn
 Astonishing Awards,astonishingawards.com,https://astonishingawards.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/astonishingawards-com
 Global Software Index,en.globalsoftwareindex.com,https://en.globalsoftwareindex.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/en-globalsoftwareindex-com
+DomainRating.lol,domainrating.lol,https://domainrating.lol/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/domainrating-lol
+Share Your Startup,shareyourstartup.com,https://shareyourstartup.com/submit.html,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,false,2,nofollow,testing,https://submitbench.com/directories/shareyourstartup-com
 DigiMarket,digimarket.co.id,https://digimarket.co.id,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,true,4,nofollow,testing,https://submitbench.com/directories/digimarket-co-id
 Techendo,techendo.com,https://techendo.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,true,4,nofollow,testing,https://submitbench.com/directories/techendo-com
 ibuildinpublic,ibuildinpublic.com,https://ibuildinpublic.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 34,free,true,4,nofollow,testing,https://submitbench.com/directories/ibuildinpublic-com
+TrueLaunch,truelaunch.app,https://truelaunch.app/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 34,free,false,4,nofollow,testing,https://submitbench.com/directories/truelaunch-app
 ReviewAI,reviewai.net,https://reviewai.net/submit/,ai_tools,AI Directories,AI 工具导航,DR 33,freemium,false,2,nofollow,testing,https://submitbench.com/directories/reviewai
 Free Ads Online,freeadsonline.biz,https://freeadsonline.biz,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/freeadsonline-biz
 aWeb List,aweblist.org,https://aweblist.org,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/aweblist-org
@@ -276,16 +644,23 @@ ITSBETTER,itsbetter.com,https://itsbetter.com,niche_ecommerce,Niche & B2B,垂直
 9Sites.net,9sites.net,https://9sites.net,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/9sites-net
 Low-Code Platforms,lowcodeplatforms.org,https://lowcodeplatforms.org,dev_opensource,Dev & Open Source,开发者与开源,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/lowcodeplatforms-org
 One Million Screenshots,onemillionscreenshots.com,https://onemillionscreenshots.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/onemillionscreenshots-com
+FutureStack,usefuturestack.com,https://www.usefuturestack.com/submit,ai_tools,AI Directories,AI 工具导航,DR 33,free,false,2,nofollow,testing,https://submitbench.com/directories/usefuturestack-com
 LaunchitX,launchitx.com,https://launchitx.com/projects/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 33,freemium,true,3,conditional_follow,testing,https://submitbench.com/directories/launchitx
 The AI Navigator,theainavigator.com,https://www.theainavigator.com/submit-an-ai-tool,ai_tools,AI Directories,AI 工具导航,DR 33,free,false,3,nofollow,testing,https://submitbench.com/directories/the-ai-navigator
 MiFar,mifar.net,https://mifar.net,chinese_dirs,Chinese Directories,中文导航站,DR 33,free,true,4,nofollow,testing,https://submitbench.com/directories/mifar-net
+IndieShowcase,indieshowcase.io,https://indieshowcase.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 33,free,false,4,nofollow,testing,https://submitbench.com/directories/indieshowcase-io
 Onei AI,onei.ai,https://onei.ai,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/onei-ai
 HuLu Directory .com,huludirectory.com,https://huludirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/huludirectory-com
 All Business Directory .biz,allbusinessdirectory.biz,https://allbusinessdirectory.biz,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/allbusinessdirectory-biz
 GoStudio Deals,deals.gostudio.ai,https://deals.gostudio.ai,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/deals-gostudio-ai
 Find US Lawyers,finduslawyers.org,https://finduslawyers.org,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/finduslawyers-org
 开心鸟,kaixinniao.com,https://kaixinniao.com,chinese_dirs,Chinese Directories,中文导航站,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/kaixinniao-com
+Domain-Rating.com,domain-rating.com,https://www.domain-rating.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/domain-rating-com
+Lacreme.ai,lacreme.ai,https://www.lacreme.ai/,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,2,nofollow,testing,https://submitbench.com/directories/lacreme-ai
+Startups.fyi,startups.fyi,https://www.startups.fyi/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 32,free,false,2,unknown,testing,https://submitbench.com/directories/startups-fyi
 BetterLaunch,betterlaunch.app,https://betterlaunch.app,launch_platforms,Launch Platforms,产品首发打榜,DR 32,free,true,4,nofollow,testing,https://submitbench.com/directories/betterlaunch-app
+Nav4AI,nav4ai.com,https://nav4ai.com/blog/three-ways-to-submit-your-tool,ai_tools,AI Directories,AI 工具导航,DR 32,free,false,4,nofollow,testing,https://submitbench.com/directories/nav4ai-com
+ToolifyNav,toolifynav.com,https://toolifynav.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 32,free,false,4,nofollow,testing,https://submitbench.com/directories/toolifynav-com
 MyAIExp,myaiexp.com,https://www.myaiexp.com/zh/submit,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/myaiexp
 Infrabase.ai,infrabase.ai,https://infrabase.ai,ai_tools,AI Directories,AI 工具导航,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/infrabase-ai
 霂明导航,n.mumingfang.com,https://n.mumingfang.com,chinese_dirs,Chinese Directories,中文导航站,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/n-mumingfang-com
@@ -296,6 +671,9 @@ ROTSA,rotsa.ro,https://rotsa.ro,niche_ecommerce,Niche & B2B,垂直与外贸电�
 ChurnTools,churntools.com,https://churntools.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/churntools-com
 LinkDino,linkdino.de,https://linkdino.de,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/linkdino-de
 LowCodeNoCode,lowcodenocode.org,https://lowcodenocode.org,dev_opensource,Dev & Open Source,开发者与开源,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/lowcodenocode-org
+Add-page,add-page.com,https://www.add-page.com/siteadd/add_0_0.php,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/add-page-com
+IndieShip,indieship.app,https://indieship.app/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/indieship-app
+Top Best Alternatives,topbestalternatives.com,https://www.topbestalternatives.com/new/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 31,free,false,2,nofollow,testing,https://submitbench.com/directories/topbestalternatives-com
 FiveTaco,fivetaco.com,https://fivetaco.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 31,free,true,4,nofollow,testing,https://submitbench.com/directories/fivetaco-com
 10words,portal.10words.io,https://portal.10words.io,launch_platforms,Launch Platforms,产品首发打榜,DR 31,free,true,4,nofollow,testing,https://submitbench.com/directories/portal-10words-io
 咕咕鱼游戏导航,guguyu.com,https://guguyu.com,chinese_dirs,Chinese Directories,中文导航站,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/guguyu-com
@@ -308,6 +686,8 @@ TechVideoBlog,techvideoblog.com,https://techvideoblog.com,niche_ecommerce,Niche 
 AI工具发现平台,ai.dreamthere.cn,https://ai.dreamthere.cn,ai_tools,AI Directories,AI 工具导航,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/ai-dreamthere-cn
 siteda.kr,siteda.kr,https://siteda.kr,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/siteda-kr
 ToolsBot,toolsbot.com,https://toolsbot.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/toolsbot-com
+DesiFounder,desifounder.com,https://desifounder.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/desifounder-com
+Supaaah,supaaah.com,https://supaaah.com/launch,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,false,2,nofollow,testing,https://submitbench.com/directories/supaaah-com
 UNIKT,unikt.fr,https://unikt.fr,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 30,free,true,4,nofollow,testing,https://submitbench.com/directories/unikt-fr
 Toolaunch,toolaunch.app,https://toolaunch.app,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 30,free,true,4,nofollow,testing,https://submitbench.com/directories/toolaunch-app
 ContentCreators.com,contentcreators.com,https://contentcreators.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/contentcreators-com
@@ -316,9 +696,14 @@ DACHstartups,dachstartups.com,https://dachstartups.com,niche_ecommerce,Niche & B
 TrillionAgent,trillionagent.com,https://trillionagent.com,ai_tools,AI Directories,AI 工具导航,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/trillionagent-com
 AI Image Generator.io,aiimagegenerator.io,https://aiimagegenerator.io,ai_tools,AI Directories,AI 工具导航,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/aiimagegenerator-io
 Dinosuche.de,dinosuche.de,https://dinosuche.de,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/dinosuche-de
+FindASaaS,findasaas.com,https://findasaas.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/findasaas-com
+RiseTo.top,riseto.top,https://riseto.top/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/riseto-top
+SaaS Software,saassoftware.org,https://saassoftware.org/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/saassoftware-org
+ViralGo,viralgo.lol,https://www.viralgo.lol/submit,ai_tools,AI Directories,AI 工具导航,DR 29,free,false,2,nofollow,testing,https://submitbench.com/directories/viralgo-lol
 Biz Listing,bizlisting.cloud,https://bizlisting.cloud,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 29,free,true,4,nofollow,testing,https://submitbench.com/directories/bizlisting-cloud
 AI工具箱,ailookme.com,https://ailookme.com,chinese_dirs,Chinese Directories,中文导航站,DR 29,free,true,4,nofollow,testing,https://submitbench.com/directories/ailookme-com
 FindAIforWork,findaiforwork.com,https://findaiforwork.com,ai_tools,AI Directories,AI 工具导航,DR 29,free,true,4,nofollow,testing,https://submitbench.com/directories/findaiforwork-com
+SaaSRove,saasrove.com,https://saasrove.com/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 29,free,false,4,nofollow,testing,https://submitbench.com/directories/saasrove-com
 ABABTools,ababtools.com,https://ababtools.com/?plugin=emtools&view=submit,ai_tools,AI Directories,AI 工具导航,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/ababtools
 PeplioHUB,peplio.com,https://peplio.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/peplio-com
 多搜搜AI导航,ai.duososo.com,https://ai.duososo.com,chinese_dirs,Chinese Directories,中文导航站,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/ai-duososo-com
@@ -332,11 +717,15 @@ AI Tools Directory,ai-tool.ai,https://ai-tool.ai,ai_tools,AI Directories,AI 工�
 Brag in Public,braginpublic.com,https://braginpublic.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/braginpublic-com
 Directory Critic,directorycritic.info,https://directorycritic.info,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/directorycritic-info
 TT Hub,tt.ax,https://tt.ax,chinese_dirs,Chinese Directories,中文导航站,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/tt-ax
+Nextool.ai,nextool.ai,https://nextool.ai/new/,ai_tools,AI Directories,AI 工具导航,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/nextool-ai
+Parallax Launch,launch.parallax.kr,https://launch.parallax.kr/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 28,free,false,2,nofollow,testing,https://submitbench.com/directories/launch-parallax-kr
 SaaS Boilerplates,saasboilerplates.com,https://saasboilerplates.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 28,free,true,4,nofollow,testing,https://submitbench.com/directories/saasboilerplates-com
 IA Tools,iatools.tools,https://iatools.tools,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 28,free,true,4,nofollow,testing,https://submitbench.com/directories/iatools-tools
 AZN8,azn8.com,https://azn8.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,true,4,nofollow,testing,https://submitbench.com/directories/azn8-com
 Biz Web Directory,bizwebdirectory.com,https://bizwebdirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,true,4,nofollow,testing,https://submitbench.com/directories/bizwebdirectory-com
 Hunt Startup,huntstartup.com,https://huntstartup.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,true,4,nofollow,testing,https://submitbench.com/directories/huntstartup-com
+AI Tool Finder,aitoolfinder.org,https://aitoolfinder.org/submit,ai_tools,AI Directories,AI 工具导航,DR 28,free,false,4,nofollow,testing,https://submitbench.com/directories/aitoolfinder-org
+AppGeoList,appgeolist.com,https://www.appgeolist.com/submit.html,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 28,free,false,4,nofollow,testing,https://submitbench.com/directories/appgeolist-com
 七安导航,qiandh.com,https://qiandh.com,chinese_dirs,Chinese Directories,中文导航站,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/qiandh-com
 Toolhunt,toolhunt.io,https://toolhunt.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/toolhunt-io
 Example Dir,exampledir.com,https://exampledir.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/exampledir-com
@@ -344,11 +733,14 @@ Example Dir,exampledir.com,https://exampledir.com,saas_startup,SaaS & Startups,�
 CG导航,dh.cgsop.com,https://dh.cgsop.com,chinese_dirs,Chinese Directories,中文导航站,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/dh-cgsop-com
 Greek Directory (greekdirectory.eu),greekdirectory.eu,https://greekdirectory.eu,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/greekdirectory-eu
 书签,shuqian.oweidata.com,https://shuqian.oweidata.com,chinese_dirs,Chinese Directories,中文导航站,DR 27,free,false,2,nofollow,testing,https://submitbench.com/directories/shuqian-oweidata-com
+All The AI Tools,alltheaitools.com,https://elarabiadesign.com/ar/,ai_tools,AI Directories,AI 工具导航,DR 27,free,false,2,unknown,testing,https://submitbench.com/directories/alltheaitools-com
 AIProductHub,aiproducthub.cn,https://aiproducthub.cn,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,true,4,nofollow,testing,https://submitbench.com/directories/aiproducthub-cn
 Macapp Supply,macapp.supply,https://macapp.supply,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 27,free,true,4,nofollow,testing,https://submitbench.com/directories/macapp-supply
 Solo 独立开发者社区,solo.xin,https://solo.xin,chinese_dirs,Chinese Directories,中文导航站,DR 27,free,true,4,nofollow,testing,https://submitbench.com/directories/solo-xin
 LaunchAmp,launchamp.eu,https://launchamp.eu,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,true,4,nofollow,testing,https://submitbench.com/directories/launchamp-eu
 RankDirs,rankdirs.com,https://rankdirs.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 27,free,true,4,nofollow,testing,https://submitbench.com/directories/rankdirs-com
+StunList,stunlist.com,https://stunlist.com/submit,ai_tools,AI Directories,AI 工具导航,DR 27,free,false,4,nofollow,testing,https://submitbench.com/directories/stunlist-com
+Vinggle,vinggle.com,https://vinggle.com/submit,ai_tools,AI Directories,AI 工具导航,DR 27,free,false,4,nofollow,testing,https://submitbench.com/directories/vinggle-com
 Content & Marketing,content-and-marketing.com,https://content-and-marketing.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/content-and-marketing-com
 Ignlab Launch,launch.ignlab.net,https://launch.ignlab.net,launch_platforms,Launch Platforms,产品首发打榜,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/launch-ignlab-net
 Storefront.Design,storefront.design,https://storefront.design,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/storefront-design
@@ -358,10 +750,18 @@ AI Agent Census,aiagentcensus.com,https://aiagentcensus.com,ai_tools,AI Director
 导航君,daohangjun.com,https://daohangjun.com,chinese_dirs,Chinese Directories,中文导航站,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/daohangjun-com
 Plinth,ontheplinth.com,https://ontheplinth.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/ontheplinth-com
 Royallinkup,royallinkup.com,https://royallinkup.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/royallinkup-com
+Bro Find AI,brofindai.com,https://brofindai.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/brofindai-com
+runs.space,runs.space,https://runs.space/launch,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/runs-space
+Simplify AI Tools,simplifyaitools.com,https://simplifyaitools.com/submit-tool/,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,2,unknown,testing,https://submitbench.com/directories/simplifyaitools-com
+Toolscase,toolscase.com,https://toolscase.com/submit-tool,dev_opensource,Dev & Open Source,开发者与开源,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/toolscase-com
+WithAI.Top,withai.top,https://withai.top/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 26,free,false,2,nofollow,testing,https://submitbench.com/directories/withai-top
 The Hack Stack,thehackstack.com,https://thehackstack.com,launch_platforms,Launch Platforms,产品首发打榜,DR 26,free,true,4,nofollow,testing,https://submitbench.com/directories/thehackstack-com
 MCP Hunter,mcp-hunter.com,https://mcp-hunter.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 26,free,true,4,nofollow,testing,https://submitbench.com/directories/mcp-hunter-com
 BizIndexer,bizindexer.com,https://bizindexer.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,true,4,nofollow,testing,https://submitbench.com/directories/bizindexer-com
 Machroui,machroui.com,https://machroui.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 26,free,true,4,nofollow,testing,https://submitbench.com/directories/machroui-com
+Hype Star,hypestar.org,https://hypestar.org/submit,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,4,nofollow,testing,https://submitbench.com/directories/hypestar-org
+Navai,navai.tools,https://navai.tools/tools/submit,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,4,nofollow,testing,https://submitbench.com/directories/navai-tools
+Product Tower,hx-std.com,https://hx-std.com/submit,ai_tools,AI Directories,AI 工具导航,DR 26,free,false,4,nofollow,testing,https://submitbench.com/directories/hx-std-com
 Webgora,webgora.com,https://webgora.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/webgora-com
 AI Agency Search,aiagencysearch.com,https://aiagencysearch.com,ai_tools,AI Directories,AI 工具导航,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/aiagencysearch-com
 ALLAGENTS,allagents.app,https://allagents.app,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/allagents-app
@@ -369,16 +769,34 @@ ALLAGENTS,allagents.app,https://allagents.app,niche_ecommerce,Niche & B2B,垂直
 来福利啦,lfll.cn,https://lfll.cn,chinese_dirs,Chinese Directories,中文导航站,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/lfll-cn
 Open Source Startups,opensourcestartups.com,https://opensourcestartups.com,dev_opensource,Dev & Open Source,开发者与开源,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/opensourcestartups-com
 Scrappy Startups,scrappystartups.com,https://scrappystartups.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/scrappystartups-com
+AI Tool For,aitoolfor.org,https://aitoolfor.org/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 25,free,false,2,unknown,testing,https://submitbench.com/directories/aitoolfor-org
+ClawSites,clawsites.com,https://www.clawsites.com/submit,ai_tools,AI Directories,AI 工具导航,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/clawsites-com
+Conversion Gems,conversiongems.com,https://www.conversiongems.com/submit-your-tool,ai_tools,AI Directories,AI 工具导航,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/conversiongems-com
+Endors,endors.me,https://endors.me/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/endors-me
+Founderkit,founderkit.com,https://founderkit.com/launch,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/founderkit-com
+IlirHunt,ilirhunt.com,https://ilirhunt.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 25,free,false,2,nofollow,testing,https://submitbench.com/directories/ilirhunt-com
 BufferApps,bufferapps.com,https://bufferapps.com,launch_platforms,Launch Platforms,产品首发打榜,DR 25,free,true,4,nofollow,testing,https://submitbench.com/directories/bufferapps-com
 Vibe Mart,vibemart.app,https://vibemart.app,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,true,4,nofollow,testing,https://submitbench.com/directories/vibemart-app
 Tablif Town,tablif.com,https://tablif.com,launch_platforms,Launch Platforms,产品首发打榜,DR 25,free,true,4,nofollow,testing,https://submitbench.com/directories/tablif-com
+B2SaaS,b2saas.com,https://b2saas.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 25,free,false,4,nofollow,testing,https://submitbench.com/directories/b2saas-com
 Godly,godly.design,https://godly.design,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,false,2,nofollow,testing,https://submitbench.com/directories/godly-design
 FlowTools,flowtools.co,https://flowtools.co,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,false,2,nofollow,testing,https://submitbench.com/directories/flowtools-co
 Piseries Internet Directory,piseries.com,https://piseries.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,false,2,nofollow,testing,https://submitbench.com/directories/piseries-com
+QikLaunch,qiklaunch.com,https://www.qiklaunch.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 24,free,false,2,nofollow,testing,https://submitbench.com/directories/qiklaunch-com
+ThatsMyAI,thatsmy.ai,https://thatsmy.ai/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 24,free,false,2,nofollow,testing,https://submitbench.com/directories/thatsmy-ai
 PerfectStack.ai,perfectstack.ai,https://perfectstack.ai,ai_tools,AI Directories,AI 工具导航,DR 24,free,true,4,nofollow,testing,https://submitbench.com/directories/perfectstack-ai
 Altimateguide,altimateguide.com,https://altimateguide.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 24,free,true,4,nofollow,testing,https://submitbench.com/directories/altimateguide-com
+Outrank,outrank.co.in,https://www.outrank.co.in/,ai_tools,AI Directories,AI 工具导航,DR 24,free,false,4,nofollow,testing,https://submitbench.com/directories/outrank-co-in
+The Daily Workflow,thedailyworkflow.com,https://thedailyworkflow.com/,dev_opensource,Dev & Open Source,开发者与开源,DR 24,free,false,4,nofollow,testing,https://submitbench.com/directories/thedailyworkflow-com
 tigg,tigg.cc,https://tigg.cc,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/tigg-cc
 KI-Katalog.de,ki-katalog.de,https://ki-katalog.de,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/ki-katalog-de
+EveryAI,every-ai.com,https://every-ai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/every-ai-com
+FalcoScan,falcoscan.com,https://falcoscan.com/submit,ai_tools,AI Directories,AI 工具导航,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/falcoscan-com
+Launcholio,launcholio.com,https://launcholio.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/launcholio-com
+NavTools,navtools.ai,https://navtools.ai/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/navtools-ai
+PaceKit,pacekit.dev,https://pacekit.dev/product/new,ai_tools,AI Directories,AI 工具导航,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/pacekit-dev
+ProductCool,productcool.com,https://www.productcool.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/productcool-com
+PromoteIndex,promoteindex.com,https://promoteindex.com/new,dev_opensource,Dev & Open Source,开发者与开源,DR 23,free,false,2,nofollow,testing,https://submitbench.com/directories/promoteindex-com
 Lachief.io,lachief.io,https://lachief.io,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/lachief-io
 Boring Business Nerd,boringbusinessnerd.com,https://boringbusinessnerd.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/boringbusinessnerd-com
 B3 Directory,b3directory.com,https://b3directory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/b3directory-com
@@ -386,6 +804,9 @@ ejaj.cz,ejaj.cz,https://ejaj.cz,saas_startup,SaaS & Startups,综合 SaaS 与创�
 Sites Plus,sites-plus.com,https://sites-plus.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/sites-plus-com
 HR Software List,allhrsoftware.com,https://allhrsoftware.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/allhrsoftware-com
 AI Agents Info,aiagentsinfo.com,https://aiagentsinfo.com,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/aiagentsinfo-com
+AIToolPier,aitoolpier.com,https://aitoolpier.com/submit,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/aitoolpier-com
+Nukkadly,nukkadly.com,https://nukkadly.com/launch,dev_opensource,Dev & Open Source,开发者与开源,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/nukkadly-com
+Owwly,owwly.com,https://owwly.com/,ai_tools,AI Directories,AI 工具导航,DR 22,free,false,2,nofollow,testing,https://submitbench.com/directories/owwly-com
 NoSignups,nosignups.net,https://nosignups.net,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/nosignups-net
 BuiltInEu,builtineu.eu,https://builtineu.eu,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/builtineu-eu
 Sales-Leads-CRM,sales-leads-crm.com,https://sales-leads-crm.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/sales-leads-crm-com
@@ -393,26 +814,44 @@ The Vibing Library,vibing.inc,https://vibing.inc,niche_ecommerce,Niche & B2B,垂
 NoCodeLib,nocodelib.com,https://nocodelib.com,dev_opensource,Dev & Open Source,开发者与开源,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/nocodelib-com
 OurSoftware.eu,oursoftware.eu,https://oursoftware.eu,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/oursoftware-eu
 SaaS Friday Deals,saasfridaydeals.com,https://saasfridaydeals.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/saasfridaydeals-com
+AgentsKB,agentskb.com,https://agentskb.com/submit/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/agentskb-com
+Curate The Internet,curatetheinternet.com,https://curatetheinternet.com/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/curatetheinternet-com
+Outvote,outvote.lol,https://outvote.lol/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/outvote-lol
+ProductsOrbit,productsorbit.com,https://www.productsorbit.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/productsorbit-com
+Toplistly,toplistly.com,https://toplistly.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 21,free,false,2,nofollow,testing,https://submitbench.com/directories/toplistly-com
 CanDevsDoSomething,candevsdosomething.com,https://candevsdosomething.com,launch_platforms,Launch Platforms,产品首发打榜,DR 21,free,true,4,nofollow,testing,https://submitbench.com/directories/candevsdosomething-com
 All Shadcn,allshadcn.com,https://allshadcn.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/allshadcn-com
 AI-Powered,ai-powered.com,https://ai-powered.com,ai_tools,AI Directories,AI 工具导航,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/ai-powered-com
 Marketer Tools,marketertools.co,https://marketertools.co,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/marketertools-co
 vona AI tools,vonalab.com,https://vonalab.com,ai_tools,AI Directories,AI 工具导航,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/vonalab-com
+Find SEO Tools,findseotools.com,https://findseotools.com/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 20,free,false,2,unknown,testing,https://submitbench.com/directories/findseotools-com
+InstantLaunch,instantlaun.ch,https://instantlaun.ch/,launch_platforms,Launch Platforms,产品首发打榜,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/instantlaun-ch
+The AI Ledger,ailedger.uk,https://ailedger.uk/,ai_tools,AI Directories,AI 工具导航,DR 20,free,false,2,nofollow,testing,https://submitbench.com/directories/ailedger-uk
 AI Tools Magazine,aitoolsmagazine.com,https://aitoolsmagazine.com,ai_tools,AI Directories,AI 工具导航,DR 20,free,true,4,nofollow,testing,https://submitbench.com/directories/aitoolsmagazine-com
 AItools.lol,aitools.lol,https://aitools.lol,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 20,free,true,4,nofollow,testing,https://submitbench.com/directories/aitools-lol
+must.tools,must.tools,https://must.tools/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 20,free,false,4,nofollow,testing,https://submitbench.com/directories/must-tools
 ApisList,apislist.com,https://apislist.com,dev_opensource,Dev & Open Source,开发者与开源,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/apislist-com
 Notion Integrations,notionintegrations.com,https://notionintegrations.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/notionintegrations-com
 AIDIRECTORY,aidirectory.com,https://aidirectory.com,ai_tools,AI Directories,AI 工具导航,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/aidirectory-com
+BetaNeon,betaneon.com,https://betaneon.com/submit,ai_tools,AI Directories,AI 工具导航,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/betaneon-com
+ChipJourney,chipjourney.com,https://chipjourney.com/directory/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/chipjourney-com
+HereIsMySaaS,hereismysaas.com,https://hereismysaas.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 19,free,false,2,nofollow,testing,https://submitbench.com/directories/hereismysaas-com
 dotstore,dotstore.io,https://dotstore.io,launch_platforms,Launch Platforms,产品首发打榜,DR 19,free,true,4,nofollow,testing,https://submitbench.com/directories/dotstore-io
 AI未来百科,aihubpro.cn,https://aihubpro.cn,chinese_dirs,Chinese Directories,中文导航站,DR 19,free,true,4,nofollow,testing,https://submitbench.com/directories/aihubpro-cn
 Squidir,squidir.com,https://squidir.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 19,free,true,4,nofollow,testing,https://submitbench.com/directories/squidir-com
 Dizila Directory,dizila.com,https://dizila.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/dizila-com
 Best AI Agents,bestaiagents.org,https://bestaiagents.org,ai_tools,AI Directories,AI 工具导航,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/bestaiagents-org
 Unboxing Startups,unboxingstartups.com,https://unboxingstartups.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/unboxingstartups-com
+AI Tools Board,aitoolsboard.com,https://www.aitoolsboard.com/submit,ai_tools,AI Directories,AI 工具导航,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/aitoolsboard-com
+Launches,launches.app,https://launches.app/,launch_platforms,Launch Platforms,产品首发打榜,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/launches-app
+StartupsTools,startupstools.com,https://startupstools.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,false,2,nofollow,testing,https://submitbench.com/directories/startupstools-com
 CoolPot,coolpot.com,https://coolpot.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 18,free,true,4,nofollow,testing,https://submitbench.com/directories/coolpot-com
 TheToolBus,thetoolbus.ai,https://thetoolbus.ai,ai_tools,AI Directories,AI 工具导航,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/thetoolbus-ai
 Verysaas,verysaas.io,https://verysaas.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/verysaas-io
 Aittle,aittle.ru,https://aittle.ru,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/aittle-ru
+AI Compare Ninja,aicompare.ninja,https://www.aicompare.ninja/,ai_tools,AI Directories,AI 工具导航,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/aicompare-ninja
+LaunchFill,launchfill.com,https://launchfill.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/launchfill-com
+ReviewRamble,reviewramble.com,https://www.reviewramble.com/submit-tool,dev_opensource,Dev & Open Source,开发者与开源,DR 17,free,false,2,nofollow,testing,https://submitbench.com/directories/reviewramble-com
 FastPedia,fastpedia.io,https://fastpedia.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 17,free,true,4,nofollow,testing,https://submitbench.com/directories/fastpedia-io
 AI标签页,aitags.cn,https://aitags.cn,chinese_dirs,Chinese Directories,中文导航站,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/aitags-cn
 Toolin.ai,toolin.ai,https://toolin.ai,chinese_dirs,Chinese Directories,中文导航站,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/toolin-ai
@@ -424,18 +863,27 @@ launching.best,launching.best,https://launching.best,saas_startup,SaaS & Startup
 YAATD,yaatd.com,https://yaatd.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/yaatd-com
 ToolifyAI 导航,toolifyai.cn,https://toolifyai.cn,chinese_dirs,Chinese Directories,中文导航站,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/toolifyai-cn
 MCPRepository,mcprepository.com,https://mcprepository.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/mcprepository-com
+Vibe Coding Gallery,vibecoding.gallery,https://vibecoding.gallery/submit/,dev_opensource,Dev & Open Source,开发者与开源,DR 16,free,false,2,nofollow,testing,https://submitbench.com/directories/vibecoding-gallery
 Launch AI Jam,launchaijam.com,https://launchaijam.com,ai_tools,AI Directories,AI 工具导航,DR 16,free,true,4,nofollow,testing,https://submitbench.com/directories/launchaijam-com
 Best Agency Sites,bestagencysites.com,https://bestagencysites.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/bestagencysites-com
 wAild world,waildworld.com,https://waildworld.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/waildworld-com
 FindDevTools,finddev.tools,https://finddev.tools,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/finddev-tools
 DigitalCreatorAI,digitalcreatorai.com,https://digitalcreatorai.com,ai_tools,AI Directories,AI 工具导航,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/digitalcreatorai-com
 Agents Index,agentsindex.org,https://agentsindex.org,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/agentsindex-org
+Freeboard,freeboard.lol,https://freeboard.lol/submit,ai_tools,AI Directories,AI 工具导航,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/freeboard-lol
+Nextpedia,nextpedia.io,https://nextpedia.io/,ai_tools,AI Directories,AI 工具导航,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/nextpedia-io
+Project Radar,getprojectradar.com,https://getprojectradar.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/getprojectradar-com
+QuestStack,queststack.io,https://queststack.io/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 15,free,false,2,nofollow,testing,https://submitbench.com/directories/queststack-io
+ZoraHunt,zorahunt.com,https://www.zorahunt.com/submit/,launch_platforms,Launch Platforms,产品首发打榜,DR 15,free,false,4,nofollow,testing,https://submitbench.com/directories/zorahunt-com
 AurionX,aurionx.ai,https://aurionx.ai,ai_tools,AI Directories,AI 工具导航,DR 14,free,false,2,nofollow,testing,https://submitbench.com/directories/aurionx-ai
 NeuronFeed,neuronfeed.com,https://neuronfeed.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 14,free,false,2,nofollow,testing,https://submitbench.com/directories/neuronfeed-com
+NavGood,navgood.com,https://www.navgood.com/en/business/submit-tool-plan,ai_tools,AI Directories,AI 工具导航,DR 14,free,false,2,nofollow,testing,https://submitbench.com/directories/navgood-com
 CitableHub,citablehub.com,https://citablehub.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 14,free,true,4,nofollow,testing,https://submitbench.com/directories/citablehub-com
 AiAgents.Directory,aiagents.directory,https://aiagents.directory,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,nofollow,testing,https://submitbench.com/directories/aiagents-directory
 SaaS Dealer,saasdealer.com,https://saasdealer.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,nofollow,testing,https://submitbench.com/directories/saasdealer-com
 I4U Business,i4u.business,https://i4u.business,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 13,free,false,2,nofollow,testing,https://submitbench.com/directories/i4u-business
+Hawk Startup,hawkstartup.com,https://hawkstartup.com/submit/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 13,free,false,2,nofollow,testing,https://submitbench.com/directories/hawkstartup-com
+SaaSLyra,saaslyra.com,https://saaslyra.com/,ai_tools,AI Directories,AI 工具导航,DR 13,free,false,2,nofollow,testing,https://submitbench.com/directories/saaslyra-com
 LinkStart AI,linkstartai.com,https://linkstartai.com,chinese_dirs,Chinese Directories,中文导航站,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/linkstartai-com
 YZ Merkezi,yz.org.tr,https://yz.org.tr,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/yz-org-tr
 AI Suggests,aisuggests.ai,https://aisuggests.ai,ai_tools,AI Directories,AI 工具导航,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/aisuggests-ai
@@ -443,6 +891,10 @@ AI Suggests,aisuggests.ai,https://aisuggests.ai,ai_tools,AI Directories,AI 工�
 The Startup Videos,thestartupvideos.com,https://thestartupvideos.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/thestartupvideos-com
 OpenInfo,openinfo.no,https://openinfo.no,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/openinfo-no
 Indie Alternatives,indiealternatives.dev,https://indiealternatives.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/indiealternatives-dev
+aifeed.dev,aifeed.dev,https://aifeed.dev/submit,ai_tools,AI Directories,AI 工具导航,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/aifeed-dev
+AppFinder,appfinder.tech,https://appfinder.tech/submit,ai_tools,AI Directories,AI 工具导航,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/appfinder-tech
+BSDirectory,directory.project-bs.com,https://directory.project-bs.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/directory-project-bs-com
+Pulse by Welodge,pulse.welodge.co.zw,https://pulse.welodge.co.zw/app/startups/new,dev_opensource,Dev & Open Source,开发者与开源,DR 12,free,false,2,nofollow,testing,https://submitbench.com/directories/pulse-welodge-co-zw
 AI Finder Guru,aifinderguru.com,https://aifinderguru.com,ai_tools,AI Directories,AI 工具导航,DR 12,free,true,4,nofollow,testing,https://submitbench.com/directories/aifinderguru-com
 Launchbase,launchbase.in,https://launchbase.in,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 12,free,true,4,nofollow,testing,https://submitbench.com/directories/launchbase-in
 Startuplist Türkiye,startuplist.com.tr,https://startuplist.com.tr,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 12,free,true,4,nofollow,testing,https://submitbench.com/directories/startuplist-com-tr
@@ -451,6 +903,7 @@ yapayzeka.ai,yapayzeka.ai,https://yapayzeka.ai,ai_tools,AI Directories,AI 工具
 Builders in Fintech,buildersinfintech.ai,https://buildersinfintech.ai,ai_tools,AI Directories,AI 工具导航,DR 11,free,false,2,nofollow,testing,https://submitbench.com/directories/buildersinfintech-ai
 TopGPTs.ai,topgpts.ai,https://topgpts.ai,ai_tools,AI Directories,AI 工具导航,DR 11,free,false,2,nofollow,testing,https://submitbench.com/directories/topgpts-ai
 The Tool Directory,thetooldirectory.com,https://thetooldirectory.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 11,free,false,2,nofollow,testing,https://submitbench.com/directories/thetooldirectory-com
+BRO Directory,bro.directory,https://bro.directory/products/submit,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 11,free,false,2,unknown,testing,https://submitbench.com/directories/bro-directory
 AI Explorer,ai-explorer.io,https://ai-explorer.io,ai_tools,AI Directories,AI 工具导航,DR 11,free,true,4,nofollow,testing,https://submitbench.com/directories/ai-explorer-io
 Mintor,mintor.dev,https://mintor.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 11,free,true,4,nofollow,testing,https://submitbench.com/directories/mintor-dev
 AI Explorex,aiexplorex.com,https://aiexplorex.com,ai_tools,AI Directories,AI 工具导航,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/aiexplorex-com
@@ -461,15 +914,56 @@ App Advisor,appadvisor.in,https://appadvisor.in,saas_startup,SaaS & Startups,综
 Backlinkforme,backlinkforme.com,https://backlinkforme.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/backlinkforme-com
 OmniTools,omnitools.ai,https://omnitools.ai,chinese_dirs,Chinese Directories,中文导航站,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/omnitools-ai
 The Next AI,thenextai.com,https://thenextai.com,ai_tools,AI Directories,AI 工具导航,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/thenextai-com
+Canopy Stack,canopystack.dev,https://canopystack.dev/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/canopystack-dev
+ComingUp,comingup.io,https://www.comingup.io/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/comingup-io
+The AI Till,theaitill.com,https://theaitill.com/submit,ai_tools,AI Directories,AI 工具导航,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/theaitill-com
+TurboLaunch,turbolaunch.pro,https://www.turbolaunch.pro/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 10,free,false,2,nofollow,testing,https://submitbench.com/directories/turbolaunch-pro
+AI Finder Hub,aifinderhub.site,https://aifinderhub.site/suggest,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/aifinderhub-site
+AIToolMaply,aitoolmaply.com,https://aitoolmaply.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/aitoolmaply-com
+AIUseFlow,aiuseflow.com,https://aiuseflow.com/submit.html,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/aiuseflow-com
+AllAI App,allaiapp.com,https://allaiapp.com/new,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/allaiapp-com
+AllAITools,allaitools.app,https://allaitools.app/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/allaitools-app
+AppsArc,appsarc.com,https://appsarc.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/appsarc-com
+Bid N Rank,bidnrank.com,https://bidnrank.com/list-your-product,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/bidnrank-com
+Buscano,buscano.com,https://buscano.com/launch,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/buscano-com
+Catálogo IA,catalogo-ia.com,https://catalogo-ia.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/catalogo-ia-com
+Club Spite: Built out of spite,clubspite.com,https://clubspite.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/clubspite-com
+DevsTools,devstools.co,https://devstools.co/submit-tool,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/devstools-co
+DigitalHelp,digitalhelp.uno,https://digitalhelp.uno/submit-tool/,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/digitalhelp-uno
+Findoryx,findoryx.com,https://findoryx.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/findoryx-com
+Get an AI For That,getanaiforthat.com,https://getanaiforthat.com/new/,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/getanaiforthat-com
+hotaibuild,hotaibuild.com,https://hotaibuild.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/hotaibuild-com
+Launch AI Tools.io,launchaitools.io,https://launchaitools.io/,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/launchaitools-io
+LaunchLeague,launchleague.store,https://launchleague.store/,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/launchleague-store
+Launchrace,launchrace.io,https://launchrace.io/,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/launchrace-io
+LaunchSquare,launchsquare.co,https://launchsquare.co/,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/launchsquare-co
+MyGemAi,mygemai.com,https://mygemai.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/mygemai-com
+NanoLaunch,nanolaunch.online,https://nanolaunch.online/submit/,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/nanolaunch-online
+Pushtly,pushtly.com,https://pushtly.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/pushtly-com
+RankedLaunch,rankedlaunch.com,https://rankedlaunch.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/rankedlaunch-com
+stckfndr,stckfndr.com,https://stckfndr.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/stckfndr-com
+TechIndex,techindex.net,https://techindex.net/submit,dev_opensource,Dev & Open Source,开发者与开源,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/techindex-net
+The Best AI Tool,thebestaitool.com,https://thebestaitool.com/submit,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/thebestaitool-com
+The SaaS DNA,thesaasdna.com,https://thesaasdna.com/list,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/thesaasdna-com
+ToolBoxesAi,backlinks.toolboxesai.com,https://backlinks.toolboxesai.com/submit.html,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/backlinks-toolboxesai-com
+WhoPushedThis,whopushedthis.com,https://whopushedthis.com/submit.php,ai_tools,AI Directories,AI 工具导航,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/whopushedthis-com
+YEXA.si,yexa.si,https://yexa.si/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR <10,free,false,2,nofollow,testing,https://submitbench.com/directories/yexa-si
 Active Directory US,activedirectoryus.com,https://activedirectoryus.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 10,free,true,4,nofollow,testing,https://submitbench.com/directories/activedirectoryus-com
 RadarMakers,radarmakers.com,https://radarmakers.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 10,free,true,4,nofollow,testing,https://submitbench.com/directories/radarmakers-com
+Launching Directory,launchingdirectory.com,https://www.launchingdirectory.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR <10,free,false,4,nofollow,testing,https://submitbench.com/directories/launchingdirectory-com
 ToolWise,toolwise.ai,https://toolwise.ai,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/toolwise-ai
 OpenSourceProjects.cc,opensourceprojects.cc,https://opensourceprojects.cc,dev_opensource,Dev & Open Source,开发者与开源,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/opensourceprojects-cc
 酷特喵,kutmd.com,https://kutmd.com,chinese_dirs,Chinese Directories,中文导航站,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/kutmd-com
+AITach,aitach.com,https://aitach.com/submit-a-tool,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/aitach-com
+SaaS Radius,saasradius.com,https://www.saasradius.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/saasradius-com
+Tool Directory AI,tooldirectoryai.com,https://tooldirectoryai.com/submit,ai_tools,AI Directories,AI 工具导航,DR 9,free,false,2,nofollow,testing,https://submitbench.com/directories/tooldirectoryai-com
+DirArc,dirarc.com,https://www.dirarc.com/products/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 9,free,false,4,nofollow,testing,https://submitbench.com/directories/dirarc-com
 aire,aire.twtools.cc,https://aire.twtools.cc,chinese_dirs,Chinese Directories,中文导航站,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/aire-twtools-cc
 Vibed Market,vibedmarket.com,https://vibedmarket.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/vibedmarket-com
 DEEKOYA AI,deekoyaai.in,https://deekoyaai.in,ai_tools,AI Directories,AI 工具导航,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/deekoyaai-in
 Listed Startups,listedstartups.com,https://listedstartups.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/listedstartups-com
+Actually Good Tools,actuallygoodtools.com,https://actuallygoodtools.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/actuallygoodtools-com
+BuildMySaaS,buildmysaas.online,https://buildmysaas.online/submit,ai_tools,AI Directories,AI 工具导航,DR 8,free,false,2,nofollow,testing,https://submitbench.com/directories/buildmysaas-online
 Applishow,applishow.com,https://applishow.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 8,free,true,4,nofollow,testing,https://submitbench.com/directories/applishow-com
 AI Made Easy,aimadeeasy.app,https://aimadeeasy.app,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/aimadeeasy-app
 أهلًا AI,ahlanai.com,https://ahlanai.com,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/ahlanai-com
@@ -478,6 +972,9 @@ Credible AI Tools,credibleaitools.com,https://credibleaitools.com,ai_tools,AI Di
 烟海学术导航,yanhainav.cn,https://yanhainav.cn,chinese_dirs,Chinese Directories,中文导航站,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/yanhainav-cn
 You Are My AI,youaremyai.com,https://youaremyai.com,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/youaremyai-com
 Top AI Repos,topairepos.com,https://topairepos.com,ai_tools,AI Directories,AI 工具导航,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/topairepos-com
+IndieFounder,indiefounder.me,https://indiefounder.me/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/indiefounder-me
+LaunchLog,launchlog.ai,https://launchlog.ai/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/launchlog-ai
+Product Launch Directory,launch.globaltoolsbox.online,https://launch.globaltoolsbox.online/,launch_platforms,Launch Platforms,产品首发打榜,DR 7,free,false,2,nofollow,testing,https://submitbench.com/directories/launch-globaltoolsbox-online
 Fresh Builds,freshbuilds.io,https://freshbuilds.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 7,free,true,4,nofollow,testing,https://submitbench.com/directories/freshbuilds-io
 TeaTimes 每日精选,t.hsya.top,https://t.hsya.top,chinese_dirs,Chinese Directories,中文导航站,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/t-hsya-top
 NeedAITool,needaitool.com,https://needaitool.com,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/needaitool-com
@@ -485,6 +982,7 @@ Fewertools,fewertools.com,https://fewertools.com,saas_startup,SaaS & Startups,�
 MCP Atlas,mcpatlas.dev,https://mcpatlas.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/mcpatlas-dev
 AI Superpower,aisuperpower.cc,https://aisuperpower.cc,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/aisuperpower-cc
 MyTools,mytools.directory,https://mytools.directory,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/mytools-directory
+VouchDex,vouchdex.com,https://vouchdex.com/,ai_tools,AI Directories,AI 工具导航,DR 6,free,false,2,nofollow,testing,https://submitbench.com/directories/vouchdex-com
 OnDashboard,ondashboard.com,https://ondashboard.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 6,free,true,4,nofollow,testing,https://submitbench.com/directories/ondashboard-com
 Happy Valley,happyvalley.dev,https://happyvalley.dev,dev_opensource,Dev & Open Source,开发者与开源,DR 6,free,true,4,nofollow,testing,https://submitbench.com/directories/happyvalley-dev
 MCP Pub,mcp.pub,https://mcp.pub,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/mcp-pub
@@ -493,6 +991,11 @@ AI Shortcut Lab,aishortcutlab.com,https://aishortcutlab.com,ai_tools,AI Director
 Directory Link,directory-link.com,https://directory-link.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/directory-link-com
 AgentSkillsDir,agentskillsdir.com,https://agentskillsdir.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/agentskillsdir-com
 Vidirect,vidirect.org,https://vidirect.org,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/vidirect-org
+Evershipped,evershipped.com,https://evershipped.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/evershipped-com
+Intrasti,intrasti.com,https://intrasti.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/intrasti-com
+LetsPublic,letspublic.com,https://www.letspublic.com/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/letspublic-com
+Maker Launch Deals,makerlaunch.deals,https://makerlaunch.deals/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 5,free,false,2,unknown,testing,https://submitbench.com/directories/makerlaunch-deals
+UrAITools,uraitools.com,https://uraitools.com/submit,ai_tools,AI Directories,AI 工具导航,DR 5,free,false,2,nofollow,testing,https://submitbench.com/directories/uraitools-com
 Hatchr,hatchr.in,https://hatchr.in,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,true,4,nofollow,testing,https://submitbench.com/directories/hatchr-in
 shippin.io,shippin.io,https://shippin.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 5,free,true,4,nofollow,testing,https://submitbench.com/directories/shippin-io
 ProductSelectoren,productselectoren.com,https://productselectoren.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/productselectoren-com
@@ -502,12 +1005,29 @@ Drydock,drydock.si,https://drydock.si,niche_ecommerce,Niche & B2B,垂直与外�
 Freeble,freeble.in,https://freeble.in,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/freeble-in
 LaunchSignal,launchsignal.ai,https://launchsignal.ai,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/launchsignal-ai
 Nichestarter,nichestarter.ai,https://nichestarter.ai,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/nichestarter-ai
+Bidora,bidora.lol,https://www.bidora.lol/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/bidora-lol
+Glotier,glotier.com,https://glotier.com/submit,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/glotier-com
+Goze.tools,goze.tools,https://goze.tools/submit,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/goze-tools
+Launch Radar,launchradar.xyz,https://www.launchradar.xyz/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/launchradar-xyz
+LaunchPigeon,launchpigeon.com,https://launchpigeon.com/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/launchpigeon-com
+MakeSuccessOnline,makesuccessonline.com,https://makesuccessonline.com/submit-your-agency/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/makesuccessonline-com
+StarterLaunch,starterlaunch.net,https://starterlaunch.net/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/starterlaunch-net
+Tools & Agents,toolsandagents.com,https://toolsandagents.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 4,free,false,2,nofollow,testing,https://submitbench.com/directories/toolsandagents-com
 ExportBusinessMart,exportbusinessmart.com,https://exportbusinessmart.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 4,free,true,4,nofollow,testing,https://submitbench.com/directories/exportbusinessmart-com
 Technical QA Quality Signals,technicalqa.com,https://technicalqa.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 4,free,true,4,nofollow,testing,https://submitbench.com/directories/technicalqa-com
+SaaSLaunch.ai,saaslaunch.ai,https://saaslaunch.ai/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 4,free,false,4,nofollow,testing,https://submitbench.com/directories/saaslaunch-ai
 AiTools.sh,aitools.sh,https://aitools.sh,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/aitools-sh
 SwitchTools,switchtools.io,https://switchtools.io,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/switchtools-io
 SubmitStartup.io,submitstartup.io,https://submitstartup.io,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/submitstartup-io
 The Startup Starter Kit,thestartupstarterkit.com,https://thestartupstarterkit.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/thestartupstarterkit-com
+AI Study Master,aistudymaster.com,https://aistudymaster.com/,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/aistudymaster-com
+FindAIDir,findaidir.com,https://findaidir.com/submit-tool,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/findaidir-com
+Freemium AI,freemiumai.net,https://freemiumai.net/get_listed/,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/freemiumai-net
+GetLaunched,getlaunched.online,https://www.getlaunched.online/,launch_platforms,Launch Platforms,产品首发打榜,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/getlaunched-online
+Goldseat.lol,goldseat.lol,https://www.goldseat.lol/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/goldseat-lol
+My Own Product,myownproduct.site,https://myownproduct.site/submit,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/myownproduct-site
+MyFreeAISource,myfreeaisource.com,https://myfreeaisource.com/submit-ai-tool/,ai_tools,AI Directories,AI 工具导航,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/myfreeaisource-com
+VaneTools,vanetools.com,https://vanetools.com/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 3,free,false,2,nofollow,testing,https://submitbench.com/directories/vanetools-com
 Ailab.Mobi,ailab.mobi,https://ailab.mobi,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,true,4,nofollow,testing,https://submitbench.com/directories/ailab-mobi
 nopetnoget,nopetnoget.com,https://nopetnoget.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 3,free,true,4,nofollow,testing,https://submitbench.com/directories/nopetnoget-com
 AIPulse,aipulse.is,https://aipulse.is,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/aipulse-is
@@ -519,6 +1039,12 @@ Ryza,ryza.si,https://ryza.si,niche_ecommerce,Niche & B2B,垂直与外贸电商,D
 BotsTest,botstest.com,https://botstest.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/botstest-com
 CreatorToolly,creatortoolly.com,https://creatortoolly.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/creatortoolly-com
 RSSAmp,rssamp.com,https://rssamp.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/rssamp-com
+BestAI.in,bestai.in,https://bestai.in/submit,ai_tools,AI Directories,AI 工具导航,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/bestai-in
+IndieDex,indiedex.xyz,https://indiedex.xyz/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/indiedex-xyz
+Listbia,listbia.com,https://listbia.com/add-company/,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/listbia-com
+Master AI Finder,masteraifinder.com,https://masteraifinder.com/submit.php,ai_tools,AI Directories,AI 工具导航,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/masteraifinder-com
+SaaS Database,saasdatabase.com,https://saasdatabase.com/submit-select/,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/saasdatabase-com
+Vibe Alternatives,vibealternatives.com,https://vibealternatives.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 2,free,false,2,nofollow,testing,https://submitbench.com/directories/vibealternatives-com
 AIproducts.in,aiproducts.in,https://aiproducts.in,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aiproducts-in
 AIMarketly,aimarketly.com,https://aimarketly.com,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aimarketly-com
 Projectpedia,projectpedia.net,https://projectpedia.net,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/projectpedia-net
@@ -526,6 +1052,17 @@ corpus.blog,corpus.blog,https://corpus.blog,niche_ecommerce,Niche & B2B,垂直�
 AI GTM Stack,aigtm.tools,https://aigtm.tools,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aigtm-tools
 aiagents.org,aiagents.org,https://aiagents.org,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aiagents-org
 EcomAppReviews,ecomappreviews.com,https://ecomappreviews.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/ecomappreviews-com
+AI Tool Bee,aitoolbee.com,https://aitoolbee.com/submit/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aitoolbee-com
+aibrew,aibrew.io,https://www.aibrew.io/submit,dev_opensource,Dev & Open Source,开发者与开源,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/aibrew-io
+Free AI Directory,freeaidirectory.com,https://freeaidirectory.com/submit-tool/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/freeaidirectory-com
+FreeAio,freeaio.com,https://freeaio.com/submit-ai-tool/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/freeaio-com
+LargeMI,largemi.com,https://www.largemi.com/,ai_tools,AI Directories,AI 工具导航,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/largemi-com
+ListoolAI,listoolai.com,https://listoolai.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/listoolai-com
+NewLaunch,newlaunch.app,https://newlaunch.app/submit,launch_platforms,Launch Platforms,产品首发打榜,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/newlaunch-app
+SaaSTweaks,saastweaks.com,https://saastweaks.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/saastweaks-com
+SleekNav,sleeknav.com,https://sleeknav.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/sleeknav-com
+Suited for It,suitedforit.com,https://suitedforit.com/submit,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/suitedforit-com
+Woodander,woodander.com,https://woodander.com/market/list-your-channel,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 1,free,false,2,nofollow,testing,https://submitbench.com/directories/woodander-com
 Free Alternatives To,freealternatives.to,https://freealternatives.to,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,true,4,nofollow,testing,https://submitbench.com/directories/freealternatives-to
 Startups UAE,startupsuae.com,https://startupsuae.com,saas_startup,SaaS & Startups,综合 SaaS 与创业,DR 1,free,true,4,nofollow,testing,https://submitbench.com/directories/startupsuae-com
 One9Founders,one9founders.com,https://one9founders.com,niche_ecommerce,Niche & B2B,垂直与外贸电商,DR 0,free,false,2,nofollow,testing,https://submitbench.com/directories/one9founders-com

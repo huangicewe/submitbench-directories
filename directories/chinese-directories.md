@@ -1,12 +1,13 @@
-# Chinese Directories / 中文导航站 (50)
+# Chinese Directories / 中文导航站 (51)
 
-Synced `2026-12-21` from [SubmitBench · Chinese Directories](https://submitbench.com/directories?category=chinese_dirs).
+Synced `2026-12-23` from [SubmitBench · Chinese Directories](https://submitbench.com/directories?category=chinese_dirs).
 
-[← Back to Category Index](./INDEX.md) · [All 541 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
+[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | [Noise Nav](https://www.noisework.cn/home) | DR 29 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/noisework) |
+| [Xinquji](https://xinquji.com/launch) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/xinquji-com) |
 | [Yizhan Indie Directory](https://yizhan.club/submit) | DR 25 | free | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/yizhan) |
 | [AI工具网](https://ai138.com) | DR 64 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/ai138-com) |
 | [外贸百科](https://waimao21.com) | DR 60 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/waimao21-com) |
