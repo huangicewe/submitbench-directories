@@ -2,7 +2,7 @@
 
 [![Featured on SubmitBench](https://submitbench.com/badges/featured-cobalt.svg)](https://submitbench.com)
 
-**SubmitBench** ([submitbench.com](https://submitbench.com)) 是一个独立开发者外链目录库、多站提交工作台与每日 AI 新闻站。本公开仓库同步了经去重、实测测活并剔除 404/失效站与纯付费陷阱后的 **1078 个可用免费/增值外链目录**（总活跃库 1084 个，含 **350 个源码实测 `rel="follow"`** 渠道与 **911 个免注册直投表单**）。
+**SubmitBench** ([submitbench.com](https://submitbench.com)) 是一个独立开发者外链目录库、多站提交工作台与每日 AI 新闻站。本公开仓库同步了经去重、实测测活并剔除 404/失效站与纯付费陷阱后的 **1078 个可用免费/增值外链目录**（总活跃库 1084 个，含 **235 个源码实测 `rel="follow"`** 渠道与 **911 个免注册直投表单**）。
 
 > Open, deduplicated, live HTTP-checked directory snapshot of **1078 usable free & freemium startup/AI backlink directories** across 6 categories, maintained by [SubmitBench](https://submitbench.com).
 
@@ -14,7 +14,7 @@
 | 中文版 Chinese Edition | https://submitbench.com/zh |
 | 全部外链目录 All Directories (1084) | https://submitbench.com/directories |
 | 免注册免费直投 Free No-Signup (911) | https://submitbench.com/directories/free-no-signup |
-| 源码实测真 Follow Verified Follow (350) | https://submitbench.com/directories/verified-dofollow |
+| 源码实测真 Follow Verified Follow (235) | https://submitbench.com/directories/verified-dofollow |
 | Product Hunt 平替与排期 PH Alternatives | https://submitbench.com/directories/product-hunt-alternatives |
 | 热门目录横向对比 Side-by-Side Compare | https://submitbench.com/compare |
 | 每日 AI 新闻 Daily AI News | https://submitbench.com/news |
@@ -28,7 +28,7 @@
 **以官网实时数据为准**（本次快照日期：`2026-12-23`，来源：[submitbench.com/directories](https://submitbench.com/directories)）：
 
 - **1078** 个可用免费/增值（`free` / `freemium`）外链目录（已剔除重复、失效 404 及低价值停放站）
-- **350** 个源码实测 `rel="follow"` 外链目录 → [`directories/verified-follow.md`](./directories/verified-follow.md)
+- **235** 个源码实测 `rel="follow"` 外链目录 → [`directories/verified-follow.md`](./directories/verified-follow.md)
 - **911** 个免注册直接填表目录 → [`directories/free-no-signup.md`](./directories/free-no-signup.md)
 - 扁平全量列表（Markdown）：[`DIRECTORIES.md`](./DIRECTORIES.md)
 - 按分类索引（Markdown）：[`directories/INDEX.md`](./directories/INDEX.md)
@@ -47,7 +47,7 @@
 
 ## Top Source-Verified `rel="follow"` Directories (Highlights)
 
-Showing top 30 of **350** verified `follow` channels — [view full list →](./directories/verified-follow.md)
+Showing top 30 of **235** verified `follow` channels — [view full list →](./directories/verified-follow.md)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -57,30 +57,30 @@ Showing top 30 of **350** verified `follow` channels — [view full list →](./
 | [DevElif](https://develif.com/add) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [AlternativeTo](https://alternativeto.net/) | DR 82 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/alternativeto-net) |
-| [Nick Launches](https://nicklaunches.com/submit/) | DR 78 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/nicklaunches-com) |
-| [ScrollLaunch](https://www.scrolllaunch.com/) | DR 76 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/scrolllaunch-com) |
 | [BetaList](https://betalist.com/submit) | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
-| [Launchstag](https://launchstag.com/) | DR 74 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/launchstag-com) |
 | [Viesearch](https://viesearch.com/submit) | DR 73 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/viesearch-com) |
-| [The SaaS Dir](https://thesaasdir.com/submit/) | DR 73 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/thesaasdir-com) |
-| [ToolDirs](https://tooldirs.com/submit) | DR 73 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/tooldirs-com) |
-| [tools.cafe](https://tools.cafe/new) | DR 72 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/tools-cafe) |
-| [AI Toolz Dir](https://www.aitoolzdir.com/new) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/aitoolzdir-com) |
-| [DailyPings](https://dailypings.com/submit) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/dailypings-com) |
-| [LaunchIt](https://launchit.fast/submit) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/launchit-fast) |
-| [Tool Index](https://toolindex.net/submit) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/toolindex-net) |
-| [Xinquji](https://xinquji.com/launch) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/xinquji-com) |
 | [SideProjectors Showcase](https://www.sideprojectors.com/) | DR 71 | free | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/sideprojectors) |
-| [Similar Labs](https://similarlabs.com/submit) | DR 70 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/similarlabs-com) |
-| [StartupTrusted](https://startuptrusted.com/submit) | DR 70 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/startuptrusted-com) |
-| [SumoDir](https://sumodir.com/submit) | DR 69 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/sumodir-com) |
-| [DodoDirectory](https://dododirectory.com/submit) | DR 68 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/dododirectory-com) |
-| [Postmake](https://postmake.io/submit) | DR 68 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/postmake-io) |
-| [EasyDoFollow](https://www.easydofollow.dev/) | DR 67 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/easydofollow-dev) |
-| [launched.tools](https://launched.tools/submit) | DR 67 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/launched-tools) |
-| [SaaSBison](https://saasbison.com/submit) | DR 67 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/saasbison-com) |
-| [SaaSGrow](https://saasgrow.app/) | DR 67 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/saasgrow-app) |
+| [AI Tool Trek](https://aitooltrek.com/submit) | DR 66 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitooltrek-com) |
+| [SaaSPirate](https://saaspirate.com/) | DR 66 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/saaspirate-com) |
+| [MicroLaunch](https://microlaunch.net/) | DR 65 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/microlaunch-net) |
+| [CurlShip](https://curlship.com/) | DR 63 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/curlship-com) |
+| [SeeWhatNewAI](https://www.seewhatnewai.com/submit) | DR 63 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/seewhatnewai-com) |
+| [Super Launch](https://www.superlaun.ch/) | DR 63 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/superlaun-ch) |
+| [Startup Inspire](https://www.startupinspire.com/) | DR 62 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/startupinspire-com) |
+| [Launch List](https://www.launch-list.org/) | DR 59 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launch-list-org) |
+| [LiftOff](https://lift-off.sh/) | DR 59 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/lift-off-sh) |
+| [TOOOLS.design](https://www.toools.design/submission) | DR 58 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/toools-design) |
+| [Dodo Index](https://index.dodopayments.com/submit) | DR 58 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/dodo-index) |
+| [AlterBase](https://alterbase.co/submit) | DR 54 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/alterbase-co) |
+| [Active Search Results](https://www.activesearchresults.com/addwebsite.php) | DR 52 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/active-search-results) |
+| [BusinessGrape](https://businessgrape.com/) | DR 51 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/businessgrape-com) |
+| [LaunchFree](https://launchfree.io/submit.html) | DR 50 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launchfree-io) |
+| [llms.txt Directory](https://llmstxt.site/submit) | DR 49 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/llmstxt-site) |
+| [A1 Gallery](https://www.a1.gallery/submit) | DR 49 | freemium | Yes | ~2m | `follow` | [Audit](https://submitbench.com/directories/a1-gallery) |
+| [Phygital+ Library](https://library.phygital.plus/) | DR 49 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/library-phygital-plus) |
+| [PromoteProject](https://www.promoteproject.com/) | DR 49 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/promoteproject-com) |
+| [Zoipi](https://zoipi.com/submit) | DR 49 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/zoipi-com) |
 
 ## Fast No-Signup Free Directories (≤ 3 mins · Highlights)
 

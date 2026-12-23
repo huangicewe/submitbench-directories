@@ -32,7 +32,7 @@ Synced `2026-12-23` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [Pointless Sites](https://pointlesssites.com) | DR 62 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/pointlesssites-com) |
 | [Addonbiz](https://addonbiz.com) | DR 61 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/addonbiz-com) |
 | [Playlin](https://playlin.io) | DR 59 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/playlin-io) |
-| [Firsto](https://firsto.co/) | DR 58 | free | No | ~2m | `unknown` | [Audit](https://submitbench.com/directories/firsto-co) |
+| [Firsto](https://firsto.co/) | DR 58 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/firsto-co) |
 | [Maker Jury](https://makerjury.com) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/makerjury-com) |
 | [Medical Health Directory](https://medicalhealthdirectory.net) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/medicalhealthdirectory-net) |
 | [Jayde](https://www.jayde.com/submit.html) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/jayde-com) |
@@ -90,7 +90,7 @@ Synced `2026-12-23` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [Curate The Internet](https://curatetheinternet.com/submit) | DR 21 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/curatetheinternet-com) |
 | [All Shadcn](https://allshadcn.com) | DR 20 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/allshadcn-com) |
 | [Marketer Tools](https://marketertools.co) | DR 20 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/marketertools-co) |
-| [Find SEO Tools](https://findseotools.com/submit) | DR 20 | free | No | ~2m | `unknown` | [Audit](https://submitbench.com/directories/findseotools-com) |
+| [Find SEO Tools](https://findseotools.com/submit) | DR 20 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/findseotools-com) |
 | [Notion Integrations](https://notionintegrations.com) | DR 19 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/notionintegrations-com) |
 | [Squidir](https://squidir.com) | DR 19 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/squidir-com) |
 | [Aittle](https://aittle.ru) | DR 17 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/aittle-ru) |
@@ -105,7 +105,7 @@ Synced `2026-12-23` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [I4U Business](https://i4u.business) | DR 13 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/i4u-business) |
 | [Launchbase](https://launchbase.in) | DR 12 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/launchbase-in) |
 | [Startuplist Türkiye](https://startuplist.com.tr) | DR 12 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/startuplist-com-tr) |
-| [BRO Directory](https://bro.directory/products/submit) | DR 11 | free | No | ~2m | `unknown` | [Audit](https://submitbench.com/directories/bro-directory) |
+| [BRO Directory](https://bro.directory/products/submit) | DR 11 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/bro-directory) |
 | [Distillers Hub](https://distillershub.com) | DR 10 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/distillershub-com) |
 | [SEO Best Tools](https://seobesttools.org) | DR 10 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/seobesttools-org) |
 | [Backlinkforme](https://backlinkforme.com) | DR 10 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/backlinkforme-com) |

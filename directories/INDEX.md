@@ -15,7 +15,7 @@ Synced `2026-12-23` from [https://submitbench.com/directories](https://submitben
 
 ## Smart Collections / 快捷筛选专榜
 
-- [Source-Verified `rel="follow"` Directories (350)](./verified-follow.md) — [Live Hub](https://submitbench.com/directories/verified-dofollow)
+- [Source-Verified `rel="follow"` Directories (235)](./verified-follow.md) — [Live Hub](https://submitbench.com/directories/verified-dofollow)
 - [No-Signup Direct Forms (911)](./free-no-signup.md) — [Live Hub](https://submitbench.com/directories/free-no-signup)
 - [Complete Flat List (1078)](../DIRECTORIES.md)
 - [Download CSV](../data/directories.csv) · [Download JSON](../data/directories.json)

@@ -7,8 +7,8 @@ Synced `2026-12-23` from [SubmitBench · Chinese Directories](https://submitbenc
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | [Noise Nav](https://www.noisework.cn/home) | DR 29 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/noisework) |
-| [Xinquji](https://xinquji.com/launch) | DR 71 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/xinquji-com) |
 | [Yizhan Indie Directory](https://yizhan.club/submit) | DR 25 | free | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/yizhan) |
+| [Xinquji](https://xinquji.com/launch) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/xinquji-com) |
 | [AI工具网](https://ai138.com) | DR 64 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/ai138-com) |
 | [外贸百科](https://waimao21.com) | DR 60 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/waimao21-com) |
 | [老北鼻AI工具箱](https://lbbai.com) | DR 58 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/lbbai-com) |
