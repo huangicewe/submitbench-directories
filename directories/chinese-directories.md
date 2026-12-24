@@ -1,8 +1,8 @@
 # Chinese Directories / 中文导航站 (51)
 
-Synced `2026-12-23` from [SubmitBench · Chinese Directories](https://submitbench.com/directories?category=chinese_dirs).
+Synced `2026-12-24` from [SubmitBench · Chinese Directories](https://submitbench.com/directories?category=chinese_dirs).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |

@@ -2,9 +2,9 @@
 
 [![Featured on SubmitBench](https://submitbench.com/badges/featured-cobalt.svg)](https://submitbench.com)
 
-**SubmitBench** ([submitbench.com](https://submitbench.com)) 是一个独立开发者外链目录库、多站提交工作台与每日 AI 新闻站。本公开仓库同步了经去重、实测测活并剔除 404/失效站与纯付费陷阱后的 **1078 个可用免费/增值外链目录**（总活跃库 1084 个，含 **235 个源码实测 `rel="follow"`** 渠道与 **911 个免注册直投表单**）。
+**SubmitBench** ([submitbench.com](https://submitbench.com)) 是一个独立开发者外链目录库、多站提交工作台与每日 AI 新闻站。本公开仓库同步了经去重、实测测活并剔除 404/失效站与纯付费陷阱后的 **1076 个可用免费/增值外链目录**（总活跃库 1084 个，含 **235 个源码实测 `rel="follow"`** 渠道与 **907 个免注册直投表单**）。
 
-> Open, deduplicated, live HTTP-checked directory snapshot of **1078 usable free & freemium startup/AI backlink directories** across 6 categories, maintained by [SubmitBench](https://submitbench.com).
+> Open, deduplicated, live HTTP-checked directory snapshot of **1076 usable free & freemium startup/AI backlink directories** across 6 categories, maintained by [SubmitBench](https://submitbench.com).
 
 ## Links / 网站入口
 
@@ -13,7 +13,7 @@
 | 官网 Website | https://submitbench.com |
 | 中文版 Chinese Edition | https://submitbench.com/zh |
 | 全部外链目录 All Directories (1084) | https://submitbench.com/directories |
-| 免注册免费直投 Free No-Signup (911) | https://submitbench.com/directories/free-no-signup |
+| 免注册免费直投 Free No-Signup (907) | https://submitbench.com/directories/free-no-signup |
 | 源码实测真 Follow Verified Follow (235) | https://submitbench.com/directories/verified-dofollow |
 | Product Hunt 平替与排期 PH Alternatives | https://submitbench.com/directories/product-hunt-alternatives |
 | 热门目录横向对比 Side-by-Side Compare | https://submitbench.com/compare |
@@ -25,11 +25,11 @@
 
 ## Catalog Size & Files / 目录规模与文件索引
 
-**以官网实时数据为准**（本次快照日期：`2026-12-23`，来源：[submitbench.com/directories](https://submitbench.com/directories)）：
+**以官网实时数据为准**（本次快照日期：`2026-12-24`，来源：[submitbench.com/directories](https://submitbench.com/directories)）：
 
-- **1078** 个可用免费/增值（`free` / `freemium`）外链目录（已剔除重复、失效 404 及低价值停放站）
+- **1076** 个可用免费/增值（`free` / `freemium`）外链目录（已剔除重复、失效 404 及低价值停放站）
 - **235** 个源码实测 `rel="follow"` 外链目录 → [`directories/verified-follow.md`](./directories/verified-follow.md)
-- **911** 个免注册直接填表目录 → [`directories/free-no-signup.md`](./directories/free-no-signup.md)
+- **907** 个免注册直接填表目录 → [`directories/free-no-signup.md`](./directories/free-no-signup.md)
 - 扁平全量列表（Markdown）：[`DIRECTORIES.md`](./DIRECTORIES.md)
 - 按分类索引（Markdown）：[`directories/INDEX.md`](./directories/INDEX.md)
 - 机器可读数据：[`data/directories.csv`](./data/directories.csv)（可直接导入 Excel / Notion / 飞书多维表格） · [`data/directories.json`](./data/directories.json)
@@ -38,7 +38,7 @@
 
 | Category | 中文分类 | Count | Live Filter | Snapshot File |
 | :--- | :--- | :---: | :--- | :--- |
-| AI Directories | AI 工具导航 | **340** | [submitbench.com](https://submitbench.com/directories?category=ai_tools) | [directories/ai-tools.md](./directories/ai-tools.md) |
+| AI Directories | AI 工具导航 | **338** | [submitbench.com](https://submitbench.com/directories?category=ai_tools) | [directories/ai-tools.md](./directories/ai-tools.md) |
 | SaaS & Startups | 综合 SaaS 与创业 | **340** | [submitbench.com](https://submitbench.com/directories?category=saas_startup) | [directories/saas-startups.md](./directories/saas-startups.md) |
 | Launch Platforms | 产品首发打榜 | **130** | [submitbench.com](https://submitbench.com/directories?category=launch_platforms) | [directories/launch-platforms.md](./directories/launch-platforms.md) |
 | Dev & Open Source | 开发者与开源 | **94** | [submitbench.com](https://submitbench.com/directories?category=dev_opensource) | [directories/dev-opensource.md](./directories/dev-opensource.md) |
@@ -54,8 +54,8 @@ Showing top 30 of **235** verified `follow` channels — [view full list →](./
 | [Google Sites Companion Page](https://sites.google.com/) | DR 96 | free | Yes | ~8m | `follow` | [Audit](https://submitbench.com/directories/google-sites) |
 | [GitHub Pages Field Guide](https://pages.github.com/) | DR 95 | free | Yes | ~6m | `follow` | [Audit](https://submitbench.com/directories/github-pages) |
 | [Telegra.ph](https://telegra.ph/) | DR 88 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/telegraph) |
-| [DevElif](https://develif.com/add) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
+| [DevElif](https://develif.com/add) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [AlternativeTo](https://alternativeto.net/) | DR 82 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/alternativeto-net) |
 | [BetaList](https://betalist.com/submit) | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
@@ -84,21 +84,20 @@ Showing top 30 of **235** verified `follow` channels — [view full list →](./
 
 ## Fast No-Signup Free Directories (≤ 3 mins · Highlights)
 
-Showing top 30 fast no-signup forms out of **911** — [view full list →](./directories/free-no-signup.md)
+Showing top 30 fast no-signup forms out of **907** — [view full list →](./directories/free-no-signup.md)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | [Telegra.ph](https://telegra.ph/) | DR 88 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/telegraph) |
+| [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [DevElif](https://develif.com/add) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [StatShow](https://www.statshow.com/) | DR 71 | free | No | ~1m | `nofollow` | [Audit](https://submitbench.com/directories/statshow) |
 | [TechTools Launchpad](https://techtools.cz/tools/launchpad/) | DR 38 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/techtools-launchpad) |
 | [NAVS](https://navs.site/submit) | DR 36 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/navs-site) |
 | [AISO Tools](https://aisotools.com/submit) | DR 35 | free | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/aiso-tools) |
-| [ToolsNoCode](https://toolsnocode.com/tools/new) | DR 33 | free | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsnocode) |
 | [MeWebLink](https://meweblink.com/submit/) | DR 30 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/meweblink) |
 | [Noise Nav](https://www.noisework.cn/home) | DR 29 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/noisework) |
 | [Zearches](https://zearches.com/submit-website-free.php) | DR 28 | free | No | ~3m | `ugc` | [Audit](https://submitbench.com/directories/zearches) |
-| [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [DeepLaunch](https://deeplaunch.io/submit) | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
 | [Viesearch](https://viesearch.com/submit) | DR 73 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/viesearch-com) |
 | [AI Tool Trek](https://aitooltrek.com/submit) | DR 66 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitooltrek-com) |
@@ -118,6 +117,29 @@ Showing top 30 fast no-signup forms out of **911** — [view full list →](./di
 | [LaunchFree](https://launchfree.io/submit.html) | DR 50 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launchfree-io) |
 | [llms.txt Directory](https://llmstxt.site/submit) | DR 49 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/llmstxt-site) |
 | [Phygital+ Library](https://library.phygital.plus/) | DR 49 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/library-phygital-plus) |
+| [PromoteProject](https://www.promoteproject.com/) | DR 49 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/promoteproject-com) |
+
+## Recent Live Audit Findings / 近期实测核验与避坑记录
+
+### Live-Verified Listings (Source-Inspected HTML)
+
+- **Twelve Tools** (DR 83 · `follow` · [Audit](https://submitbench.com/directories/twelve-tools)): verified live at https://twelve.tools/submitbench — 2026-12-23 audited live: Free Forever tier uses verify.php to inspect raw SSR HTML for the reciprocal SVG badge and publishes immediately with 4 direct rel="noopener" follow links (live proof: twelve.tools/submitbench). Optional $36 ($25.20 with FROGDR) one-time Pro skips the badge.
+- **DevHunt** (DR 59 · `nofollow` · [Audit](https://submitbench.com/directories/devhunt)): verified live at https://devhunt.org/tool/submitbench — 2026-12-23 audited live: free developer-tool launch queue (DR 72). Published HTTP 200 indexable page at devhunt.org/tool/submitbench with rel="nofollow noopener" outbound link.
+
+### Low-Organic-Traffic / Inflated-DR Warnings (Caution on Footer Badges)
+
+- **DailyPings** (`dailypings.com` · DR 71 · traffic `<1K/mo` · [Audit](https://submitbench.com/directories/dailypings-com)): 2026-12-23 first-hand audit warning: publishes immediately with a site-wide footer badge (rel="noopener noreferrer"), but Semrush audit showed Authority Score 6, zero organic search traffic (~112 visits/mo), and 88% reciprocal badge backlinks (inflated DR 71). Not recommended for site-wide footer link exchange.
+
+### Paid-Only Directories Excluded from Free Tables (8)
+
+- **Awesome AI Tools** (`awesomeaitools.com` · DR 48 · [Audit](https://submitbench.com/directories/awesome-ai-tools)): PAID WALL WARNING (Caught on TextRetouch & ImageCreator): Bundles 5-directory submission for mandatory $69 one-time checkout ($99 crossed); zero free queue.
+- **StartupHub.ai** (`startuphub.ai` · DR 44 · [Audit](https://submitbench.com/directories/startuphub-ai)): PAID WALL WARNING (Caught on TextRetouch & ImageCreator): Step 3 requires $5/month or $44.99/year subscription to publish organization profile.
+- **Best of AI (bestofai.io)** (`bestofai.io` · DR 43 · [Audit](https://submitbench.com/directories/best-of-ai-io)): PAID WALL WARNING (Verified Dec 11): After Google login, Step 03 charges minimum $29/$99 PayPal for direct listing ("Free" card redirects off-site to semilaunch.com).
+- **AIToolly** (`aitoolly.com` · DR 39 · [Audit](https://submitbench.com/directories/aitoolly)): PAID WALL WARNING (Verified Dec 14): Forces Stripe Checkout ($29.99 Listing / $49.99 Listing + Video one-time) with zero $0 free tier.
+- **Toolsfine** (`toolsfine.com` · DR 36 · [Audit](https://submitbench.com/directories/toolsfine)): PAID WALL WARNING (Caught on TextRetouch & ImageCreator): Submit CTA is hardcoded to "Pay $16 and submit" with no free submission route.
+- **That AI Collection** (`thataicollection.com` · DR 35 · [Audit](https://submitbench.com/directories/that-ai-collection)): PAID WALL WARNING (Caught on both ImageCreator & PricePerUse): Lets you fill full product form, then forces $25 one-time payment at final preview step with no free path.
+- **Startup Stash** (`startupstash.com` · DR 75 · [Audit](https://submitbench.com/directories/startup-stash)): 2026-12-23 audited: free listing tier retired per official FAQ—paid editorial review or paid plans only.
+- **AI Tools Inc** (`aitools.inc` · DR 66 · [Audit](https://submitbench.com/directories/aitools-inc)): 2026-12-23 audited: free listing tier retired—submission now requires mandatory paid Stripe checkout. Skip if you only want $0 directories.
 
 ## Popular Comparisons / 热门平台横评
 
@@ -136,4 +158,4 @@ Showing top 30 fast no-signup forms out of **911** — [view full list →](./di
 
 ---
 
-Maintained by [SubmitBench](https://submitbench.com) · MIT License · Last synced `2026-12-23`.
+Maintained by [SubmitBench](https://submitbench.com) · MIT License · Last synced `2026-12-24`.

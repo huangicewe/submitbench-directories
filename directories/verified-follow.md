@@ -1,14 +1,14 @@
 # Source-Verified `rel="follow"` Backlink Directories (235)
 
-Synced `2026-12-23` from [SubmitBench Verified Follow Hub](https://submitbench.com/directories/verified-dofollow).
+Synced `2026-12-24` from [SubmitBench Verified Follow Hub](https://submitbench.com/directories/verified-dofollow).
 
 | Directory | Category | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | [Google Sites Companion Page](https://sites.google.com/) | AI Directories | DR 96 | free | Yes | ~8m | `follow` | [Audit](https://submitbench.com/directories/google-sites) |
 | [GitHub Pages Field Guide](https://pages.github.com/) | Dev & Open Source | DR 95 | free | Yes | ~6m | `follow` | [Audit](https://submitbench.com/directories/github-pages) |
 | [Telegra.ph](https://telegra.ph/) | AI Directories | DR 88 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/telegraph) |
-| [DevElif](https://develif.com/add) | Dev & Open Source | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [Twelve Tools](https://twelve.tools/submit) | Launch Platforms | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
+| [DevElif](https://develif.com/add) | Dev & Open Source | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [AlternativeTo](https://alternativeto.net/) | SaaS & Startups | DR 82 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/alternativeto-net) |
 | [BetaList](https://betalist.com/submit) | Launch Platforms | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | Launch Platforms | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |

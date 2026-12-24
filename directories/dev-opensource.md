@@ -1,15 +1,15 @@
 # Dev & Open Source / 开发者与开源 (94)
 
-Synced `2026-12-23` from [SubmitBench · Dev & Open Source](https://submitbench.com/directories?category=dev_opensource).
+Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.com/directories?category=dev_opensource).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | [GitHub Pages Field Guide](https://pages.github.com/) | DR 95 | free | Yes | ~6m | `follow` | [Audit](https://submitbench.com/directories/github-pages) |
 | [DevElif](https://develif.com/add) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [StackShare](https://stackshare.io/) | DR 81 | free | Yes | ~5m | `ugc` | [Audit](https://submitbench.com/directories/stackshare) |
-| [ToolsNoCode](https://toolsnocode.com/tools/new) | DR 33 | free | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsnocode) |
+| [ToolsNoCode](https://toolsnocode.com/tools/new) | DR 33 | free | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsnocode) |
 | [Offo](https://offo.dev/submit) | DR 32 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/offo) |
 | [llms.txt Directory](https://llmstxt.site/submit) | DR 49 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/llmstxt-site) |
 | [Indie Dev Tools](https://indiedev.tools/add-tool) | DR 30 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/indiedev-tools) |

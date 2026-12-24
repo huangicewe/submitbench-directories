@@ -1,8 +1,8 @@
 # SaaS & Startups / 综合 SaaS 与创业 (340)
 
-Synced `2026-12-23` from [SubmitBench · SaaS & Startups](https://submitbench.com/directories?category=saas_startup).
+Synced `2026-12-24` from [SubmitBench · SaaS & Startups](https://submitbench.com/directories?category=saas_startup).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=saas_startup)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=saas_startup)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -102,7 +102,7 @@ Synced `2026-12-23` from [SubmitBench · SaaS & Startups](https://submitbench.co
 | [Sidebar](https://sidebar.io) | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/sidebar-io) |
 | [LinkCentre](https://secure.linkcentre.com) | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/secure-linkcentre-com) |
 | [VerifiedDR](https://verifieddr.com) | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/verifieddr-com) |
-| [DailyPings](https://dailypings.com/submit) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/dailypings-com) |
+| [DailyPings](https://dailypings.com/submit) | DR 71 | free | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/dailypings-com) |
 | [BetterBuys](https://www.betterbuys.com/) | DR 70 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/betterbuys-com) |
 | [StartupTrusted](https://startuptrusted.com/submit) | DR 70 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/startuptrusted-com) |
 | [Partnero List](https://list.partnero.com/list-your-program) | DR 69 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/list-partnero-com) |

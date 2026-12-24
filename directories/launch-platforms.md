@@ -1,17 +1,17 @@
 # Launch Platforms / 产品首发打榜 (130)
 
-Synced `2026-12-23` from [SubmitBench · Launch Platforms](https://submitbench.com/directories?category=launch_platforms).
+Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.com/directories?category=launch_platforms).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [Indie Hackers Products](https://www.indiehackers.com/products/new) | DR 82 | free | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/indie-hackers) |
 | [DevHunt](https://devhunt.org/) | DR 59 | freemium | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/devhunt) |
 | [TinyLaunch](https://www.tinylaunch.com/) | DR 48 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/tinylaunch) |
 | [TechTools Launchpad](https://techtools.cz/tools/launchpad/) | DR 38 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/techtools-launchpad) |
 | [Launchef](https://launchef.com/submit) | DR 31 | freemium | Yes | ~3m | `ugc` | [Audit](https://submitbench.com/directories/launchef) |
-| [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [BetaList](https://betalist.com/submit) | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
 | [MicroLaunch](https://microlaunch.net/) | DR 65 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/microlaunch-net) |

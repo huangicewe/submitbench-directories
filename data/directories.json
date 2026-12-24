@@ -1,8 +1,8 @@
 {
   "source": "https://submitbench.com/directories",
   "repository": "https://github.com/huangicewe/submitbench-directories",
-  "updatedAt": "2026-12-23",
-  "totalCount": 1078,
+  "updatedAt": "2026-12-24",
+  "totalCount": 1076,
   "directories": [
     {
       "slug": "google-sites",
@@ -51,6 +51,22 @@
       "observedRel": "follow",
       "verificationStatus": "verified",
       "auditUrl": "https://submitbench.com/directories/telegraph"
+    },
+    {
+      "slug": "twelve-tools",
+      "name": "Twelve Tools",
+      "domain": "twelve.tools",
+      "submitUrl": "https://twelve.tools/submit",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 83",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 3,
+      "observedRel": "follow",
+      "verificationStatus": "verified",
+      "auditUrl": "https://submitbench.com/directories/twelve-tools"
     },
     {
       "slug": "develif",
@@ -286,7 +302,7 @@
       "categoryZh": "开发者与开源",
       "drBucket": "DR 33",
       "pricingModel": "free",
-      "signupRequired": false,
+      "signupRequired": true,
       "submissionMinutes": 3,
       "observedRel": "nofollow",
       "verificationStatus": "verified",
@@ -371,22 +387,6 @@
       "observedRel": "ugc",
       "verificationStatus": "verified",
       "auditUrl": "https://submitbench.com/directories/zearches"
-    },
-    {
-      "slug": "twelve-tools",
-      "name": "Twelve Tools",
-      "domain": "twelve.tools",
-      "submitUrl": "https://twelve.tools/submit",
-      "categoryId": "launch_platforms",
-      "categoryEn": "Launch Platforms",
-      "categoryZh": "产品首发打榜",
-      "drBucket": "DR 83",
-      "pricingModel": "freemium",
-      "signupRequired": false,
-      "submissionMinutes": 3,
-      "observedRel": "follow",
-      "verificationStatus": "testing",
-      "auditUrl": "https://submitbench.com/directories/twelve-tools"
     },
     {
       "slug": "alternativeto-net",
@@ -4485,22 +4485,6 @@
       "auditUrl": "https://submitbench.com/directories/find-us-here-com"
     },
     {
-      "slug": "startup-stash",
-      "name": "Startup Stash",
-      "domain": "startupstash.com",
-      "submitUrl": "https://startupstash.com/get-listed/",
-      "categoryId": "ai_tools",
-      "categoryEn": "AI Directories",
-      "categoryZh": "AI 工具导航",
-      "drBucket": "DR 75",
-      "pricingModel": "freemium",
-      "signupRequired": false,
-      "submissionMinutes": 4,
-      "observedRel": "nofollow",
-      "verificationStatus": "testing",
-      "auditUrl": "https://submitbench.com/directories/startup-stash"
-    },
-    {
       "slug": "openhunts-com",
       "name": "OpenHunts",
       "domain": "openhunts.com",
@@ -5006,7 +4990,7 @@
       "categoryZh": "综合 SaaS 与创业",
       "drBucket": "DR 71",
       "pricingModel": "free",
-      "signupRequired": false,
+      "signupRequired": true,
       "submissionMinutes": 4,
       "observedRel": "conditional_follow",
       "verificationStatus": "testing",
@@ -5411,22 +5395,6 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/chemindustry-com"
-    },
-    {
-      "slug": "aitools-inc",
-      "name": "AI Tools Inc",
-      "domain": "aitools.inc",
-      "submitUrl": "https://aitools.inc/submit",
-      "categoryId": "ai_tools",
-      "categoryEn": "AI Directories",
-      "categoryZh": "AI 工具导航",
-      "drBucket": "DR 66",
-      "pricingModel": "freemium",
-      "signupRequired": false,
-      "submissionMinutes": 3,
-      "observedRel": "nofollow",
-      "verificationStatus": "testing",
-      "auditUrl": "https://submitbench.com/directories/aitools-inc"
     },
     {
       "slug": "easylaunch-dev",

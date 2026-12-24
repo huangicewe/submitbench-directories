@@ -1,8 +1,8 @@
 # Niche & B2B / 垂直与外贸电商 (123)
 
-Synced `2026-12-23` from [SubmitBench · Niche & B2B](https://submitbench.com/directories?category=niche_ecommerce).
+Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/directories?category=niche_ecommerce).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |

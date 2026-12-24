@@ -1,8 +1,8 @@
-# AI Directories / AI 工具导航 (340)
+# AI Directories / AI 工具导航 (338)
 
-Synced `2026-12-23` from [SubmitBench · AI Directories](https://submitbench.com/directories?category=ai_tools).
+Synced `2026-12-24` from [SubmitBench · AI Directories](https://submitbench.com/directories?category=ai_tools).
 
-[← Back to Category Index](./INDEX.md) · [All 1078 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=ai_tools)
+[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=ai_tools)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -126,7 +126,6 @@ Synced `2026-12-23` from [SubmitBench · AI Directories](https://submitbench.com
 | [SaaSHub](https://www.saashub.com/services/submit) | DR 78 | freemium | No | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/saashub) |
 | [Findstack](https://findstack.com) | DR 77 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/findstack-com) |
 | [Starter Story](https://starterstory.com) | DR 76 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/starterstory-com) |
-| [Startup Stash](https://startupstash.com/get-listed/) | DR 75 | freemium | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/startup-stash) |
 | [Alternative.me](https://alternative.me/how-to/submit-software/) | DR 74 | free | Yes | ~6m | `nofollow` | [Audit](https://submitbench.com/directories/alternative-me) |
 | [Crozdesk / Revleads Vendor](https://vendor.revleads.com/) | DR 74 | free | Yes | ~10m | `nofollow` | [Audit](https://submitbench.com/directories/crozdesk) |
 | [Future Tools](https://futuretools.io/submit-a-tool) | DR 73 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/future-tools) |
@@ -141,7 +140,6 @@ Synced `2026-12-23` from [SubmitBench · AI Directories](https://submitbench.com
 | [DodoDirectory](https://dododirectory.com/submit) | DR 68 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/dododirectory-com) |
 | [AITop10](https://aitop10.tools/submit) | DR 68 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/aitop10-tools) |
 | [SaaSBison](https://saasbison.com/submit) | DR 67 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saasbison-com) |
-| [AI Tools Inc](https://aitools.inc/submit) | DR 66 | freemium | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/aitools-inc) |
 | [All in AI Tools](https://allinai.tools/ai-tool-submit) | DR 66 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/allinai-tools) |
 | [Recent](https://recent.design) | DR 65 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/recent-design) |
 | [The AI Tools Dir](https://theaitoolsdir.com/submit/) | DR 65 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/theaitoolsdir-com) |
