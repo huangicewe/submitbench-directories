@@ -1,8 +1,8 @@
-# Niche & B2B / 垂直与外贸电商 (123)
+# Niche & B2B / 垂直与外贸电商 (127)
 
 Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/directories?category=niche_ecommerce).
 
-[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
+[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -20,6 +20,7 @@ Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [Daum 검색등록](https://register.search.daum.net) | DR 89 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/register-search-daum-net) |
 | [Maharashtra Industries Directory](https://maharashtradirectory.com) | DR 80 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/maharashtradirectory-com) |
 | [Integrately](https://integrately.com) | DR 79 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/integrately-com) |
+| [Digital Agency Network](https://digitalagencynetwork.com/join-free-listing-tools/) | DR 76 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/digitalagencynetwork-com) |
 | [Find-Us-Here](https://find-us-here.com) | DR 75 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/find-us-here-com) |
 | [Landbook](https://land-book.com) | DR 73 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/land-book-com) |
 | [AgroPages](https://agropages.com) | DR 72 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/agropages-com) |
@@ -33,12 +34,15 @@ Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [Addonbiz](https://addonbiz.com) | DR 61 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/addonbiz-com) |
 | [Playlin](https://playlin.io) | DR 59 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/playlin-io) |
 | [Firsto](https://firsto.co/) | DR 58 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/firsto-co) |
+| [Marketing Internet Directory](https://www.marketinginternetdirectory.com/submit.php) | DR 57 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/marketinginternetdirectory-com) |
+| [Business Software](https://www.business-software.com/add-your-product/) | DR 52 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/business-software-com) |
 | [Maker Jury](https://makerjury.com) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/makerjury-com) |
 | [Medical Health Directory](https://medicalhealthdirectory.net) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/medicalhealthdirectory-net) |
 | [Jayde](https://www.jayde.com/submit.html) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/jayde-com) |
 | [MAQTOOB](https://maqtoob.com) | DR 51 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/maqtoob-com) |
 | [Bizpages](https://bizpages.org) | DR 50 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/bizpages-org) |
 | [WebFee](https://webfee.de) | DR 49 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/webfee-de) |
+| [EZWeb Directory](https://ezwebdirectory.com/item/new) | DR 47 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/ezwebdirectory-com) |
 | [Coinvote](https://coinvote.cc) | DR 45 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/coinvote-cc) |
 | [Ftify](https://ftify.com) | DR 44 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/ftify-com) |
 | [Buzzmatic](https://buzzmatic.com) | DR 43 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/buzzmatic-com) |

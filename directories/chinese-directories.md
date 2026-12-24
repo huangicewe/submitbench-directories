@@ -2,7 +2,7 @@
 
 Synced `2026-12-24` from [SubmitBench · Chinese Directories](https://submitbench.com/directories?category=chinese_dirs).
 
-[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
+[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=chinese_dirs)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |

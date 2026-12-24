@@ -1,8 +1,8 @@
-# Dev & Open Source / 开发者与开源 (94)
+# Dev & Open Source / 开发者与开源 (97)
 
 Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.com/directories?category=dev_opensource).
 
-[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
+[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -11,7 +11,9 @@ Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.
 | [StackShare](https://stackshare.io/) | DR 81 | free | Yes | ~5m | `ugc` | [Audit](https://submitbench.com/directories/stackshare) |
 | [ToolsNoCode](https://toolsnocode.com/tools/new) | DR 33 | free | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsnocode) |
 | [Offo](https://offo.dev/submit) | DR 32 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/offo) |
+| [KitPloit](https://kitploit.com/en/submit) | DR 58 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/kitploit-com) |
 | [llms.txt Directory](https://llmstxt.site/submit) | DR 49 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/llmstxt-site) |
+| [DEV Resources](https://github.com/marcelscruz/dev-resources) | DR 41 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/devresourc-es) |
 | [Indie Dev Tools](https://indiedev.tools/add-tool) | DR 30 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/indiedev-tools) |
 | [AI Agent Tools](https://agenttool.sh/submit) | DR 29 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/agenttool-sh) |
 | [101 AI Tools](https://101aitools.com/submit) | DR 27 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/101aitools-com) |
@@ -54,6 +56,7 @@ Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.
 | [utilo](https://utilo.io/submit) | DR 40 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/utilo-io) |
 | [CodeHabitude](https://codehabitude.com) | DR 37 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/codehabitude-com) |
 | [TopAITools4U](https://www.topaitools4u.site/submit) | DR 37 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/topaitools4u-site) |
+| [Dev Pages](https://devpages.io/submit-a-tool) | DR 37 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/devpages-io) |
 | [Software on the Web](https://softwareontheweb.com/) | DR 36 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/softwareontheweb-com) |
 | [AgenticSkills](https://agenticskills.io) | DR 34 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/agenticskills-io) |
 | [API Tracker](https://apitracker.io) | DR 34 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/apitracker-io) |

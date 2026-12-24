@@ -1,8 +1,8 @@
-# Launch Platforms / 产品首发打榜 (130)
+# Launch Platforms / 产品首发打榜 (134)
 
 Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.com/directories?category=launch_platforms).
 
-[← Back to Category Index](./INDEX.md) · [All 1076 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
+[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -25,6 +25,7 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [Startup Fame](https://startupfa.me/submit) | DR 35+ | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/startup-fame) |
 | [OpenLaunch AI](https://openlaunch.ai/projects/submit) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/openlaunch-ai) |
 | [WebsiteHunt](https://www.websitehunt.co/) | DR 33 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/websitehunt-co) |
+| [Tablif Town](https://tablif.com) | DR 29 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/tablif-com) |
 | [ToolVault](https://toolvault.launchyard.app/submit) | DR 28 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/toolvault-launchyard-app) |
 | [ToolHunter](https://www.toolhunter.io/submit?plan=instant) | DR 17 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/toolhunter-io) |
 | [LaunchMori](https://launchmori.com/account/new) | DR 16 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launchmori-com) |
@@ -39,11 +40,13 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [AppSumo](https://sell.appsumo.com/) | DR 83 | free | Yes | ~10m | `nofollow` | [Audit](https://submitbench.com/directories/appsumo) |
 | [Nick Launches](https://nicklaunches.com/submit/) | DR 78 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/nicklaunches-com) |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | DR 78 | free | Yes | ~8m | `nofollow` | [Audit](https://submitbench.com/directories/peerlist) |
+| [Startup Base](https://startupbase.io/submissions/start) | DR 77 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/startupbase-io) |
 | [Uneed](https://www.uneed.best/) | DR 77 | freemium | Yes | ~5m | `conditional_follow` | [Audit](https://submitbench.com/directories/uneed) |
 | [ScrollLaunch](https://www.scrolllaunch.com/) | DR 76 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/scrolllaunch-com) |
 | [OpenHunts](https://openhunts.com/projects/submit) | DR 75 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/openhunts-com) |
 | [Launchstag](https://launchstag.com/) | DR 74 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchstag-com) |
 | [Launchpadly](https://launchpadly.co/submit) | DR 73 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/launchpadly-co) |
+| [SaaSCity](https://saascity.io/saascity?submit=1) | DR 72 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saascity-io) |
 | [Maker Roundup](https://makerroundup.com) | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/makerroundup-com) |
 | [LaunchIt](https://launchit.fast/submit) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchit-fast) |
 | [NxGn Tools](https://nxgntools.com) | DR 70 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/nxgntools-com) |
@@ -98,16 +101,17 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [LaunchitX](https://launchitx.com/projects/submit) | DR 33 | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchitx) |
 | [Shipdirs](https://shipdirs.com/submit) | DR 33 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/shipdirs-com) |
 | [BetterLaunch](https://betterlaunch.app) | DR 32 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/betterlaunch-app) |
+| [Easy Save AI](https://easysaveai.com/submit) | DR 32 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/easysaveai-com) |
 | [IndieShip](https://indieship.app/submit) | DR 31 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/indieship-app) |
 | [10words](https://portal.10words.io) | DR 31 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/portal-10words-io) |
 | [Parallax Launch](https://launch.parallax.kr/submit) | DR 28 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/launch-parallax-kr) |
 | [LaunchBear](https://launchbear.co/submit) | DR 28 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchbear-co) |
+| [Early Tools](https://www.early.tools/submit) | DR 27 | freemium | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/early-tools) |
 | [GetLaunchPod](https://getlaunchpod.com/submit) | DR 27 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/getlaunchpod-com) |
 | [Ignlab Launch](https://launch.ignlab.net) | DR 26 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/launch-ignlab-net) |
 | [The Hack Stack](https://thehackstack.com) | DR 26 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/thehackstack-com) |
 | [IlirHunt](https://ilirhunt.com/submit) | DR 25 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/ilirhunt-com) |
 | [BufferApps](https://bufferapps.com) | DR 25 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/bufferapps-com) |
-| [Tablif Town](https://tablif.com) | DR 25 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/tablif-com) |
 | [QikLaunch](https://www.qiklaunch.com/submit) | DR 24 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/qiklaunch-com) |
 | [SuperLaunch AI](https://superlaunchai.com/submit) | DR 24 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/superlaunchai-com) |
 | [Launcholio](https://launcholio.com/submit) | DR 23 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/launcholio-com) |

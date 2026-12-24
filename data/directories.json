@@ -2,7 +2,7 @@
   "source": "https://submitbench.com/directories",
   "repository": "https://github.com/huangicewe/submitbench-directories",
   "updatedAt": "2026-12-24",
-  "totalCount": 1076,
+  "totalCount": 1126,
   "directories": [
     {
       "slug": "google-sites",
@@ -453,6 +453,22 @@
       "auditUrl": "https://submitbench.com/directories/viesearch-com"
     },
     {
+      "slug": "therundown-ai",
+      "name": "Super Tools (The Rundown AI)",
+      "domain": "therundown.ai",
+      "submitUrl": "https://www.therundown.ai/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 72",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/therundown-ai"
+    },
+    {
       "slug": "sideprojectors",
       "name": "SideProjectors Showcase",
       "domain": "sideprojectors.com",
@@ -613,6 +629,22 @@
       "auditUrl": "https://submitbench.com/directories/lift-off-sh"
     },
     {
+      "slug": "somuch-com",
+      "name": "SoMuch",
+      "domain": "somuch.com",
+      "submitUrl": "https://somuch.com/submit-links/",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 59",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/somuch-com"
+    },
+    {
       "slug": "toools-design",
       "name": "TOOOLS.design",
       "domain": "toools.design",
@@ -629,6 +661,22 @@
       "auditUrl": "https://submitbench.com/directories/toools-design"
     },
     {
+      "slug": "kitploit-com",
+      "name": "KitPloit",
+      "domain": "kitploit.com",
+      "submitUrl": "https://kitploit.com/en/submit",
+      "categoryId": "dev_opensource",
+      "categoryEn": "Dev & Open Source",
+      "categoryZh": "开发者与开源",
+      "drBucket": "DR 58",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/kitploit-com"
+    },
+    {
       "slug": "dodo-index",
       "name": "Dodo Index",
       "domain": "index.dodopayments.com",
@@ -643,6 +691,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/dodo-index"
+    },
+    {
+      "slug": "aitoptools-com",
+      "name": "AITopTools",
+      "domain": "aitoptools.com",
+      "submitUrl": "https://aitoptools.com/claim-your-tool/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 57",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aitoptools-com"
     },
     {
       "slug": "alterbase-co",
@@ -691,6 +755,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/businessgrape-com"
+    },
+    {
+      "slug": "tooldirectory-ai",
+      "name": "ToolDirectory.AI",
+      "domain": "tooldirectory.ai",
+      "submitUrl": "https://tooldirectory.ai/submit-tool",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 51",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/tooldirectory-ai"
     },
     {
       "slug": "launchfree-io",
@@ -819,6 +899,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/stremit-io"
+    },
+    {
+      "slug": "basedtools-ai",
+      "name": "BasedTools",
+      "domain": "basedtools.ai",
+      "submitUrl": "https://www.basedtools.ai/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 45",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/basedtools-ai"
     },
     {
       "slug": "agentic-ai",
@@ -979,6 +1075,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/madewithreactjs-com"
+    },
+    {
+      "slug": "devresourc-es",
+      "name": "DEV Resources",
+      "domain": "devresourc.es",
+      "submitUrl": "https://github.com/marcelscruz/dev-resources",
+      "categoryId": "dev_opensource",
+      "categoryEn": "Dev & Open Source",
+      "categoryZh": "开发者与开源",
+      "drBucket": "DR 41",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/devresourc-es"
     },
     {
       "slug": "make-rs",
@@ -1813,6 +1925,22 @@
       "auditUrl": "https://submitbench.com/directories/turbo0"
     },
     {
+      "slug": "theailibrary-co",
+      "name": "The AI Library",
+      "domain": "theailibrary.co",
+      "submitUrl": "https://www.theailibrary.co/login",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 30",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/theailibrary-co"
+    },
+    {
       "slug": "submityouraitool",
       "name": "SubmitYourAITool",
       "domain": "submityouraitool.com",
@@ -1859,6 +1987,38 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/onemilliondirectory-com"
+    },
+    {
+      "slug": "aidepot-co",
+      "name": "AI Depot",
+      "domain": "aidepot.co",
+      "submitUrl": "https://aidepot.co/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 29",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aidepot-co"
+    },
+    {
+      "slug": "tablif-com",
+      "name": "Tablif Town",
+      "domain": "tablif.com",
+      "submitUrl": "https://tablif.com",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 29",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/tablif-com"
     },
     {
       "slug": "zivra-index",
@@ -2037,6 +2197,38 @@
       "auditUrl": "https://submitbench.com/directories/tools-ai-online"
     },
     {
+      "slug": "brouseai-com",
+      "name": "BroUseAI",
+      "domain": "brouseai.com",
+      "submitUrl": "https://www.brouseai.com/submission/ai",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 26",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/brouseai-com"
+    },
+    {
+      "slug": "nextaitool-com",
+      "name": "Next AI Tool",
+      "domain": "nextaitool.com",
+      "submitUrl": "https://nextaitool.com/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 26",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/nextaitool-com"
+    },
+    {
       "slug": "allstatesusadirectory-com",
       "name": "All States USA Directory",
       "domain": "allstatesusadirectory.com",
@@ -2131,6 +2323,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/listicle-fulinlabs-com"
+    },
+    {
+      "slug": "paggu-com",
+      "name": "Paggu",
+      "domain": "paggu.com",
+      "submitUrl": "https://www.paggu.com/submit-your-startup/",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 24",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/paggu-com"
     },
     {
       "slug": "sideprojects-net",
@@ -2245,6 +2453,38 @@
       "auditUrl": "https://submitbench.com/directories/goodlistai"
     },
     {
+      "slug": "payonceapps-com",
+      "name": "PayOnceApps",
+      "domain": "payonceapps.com",
+      "submitUrl": "https://payonceapps.com/submit",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 20",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/payonceapps-com"
+    },
+    {
+      "slug": "appsthunder-com",
+      "name": "AppsThunder",
+      "domain": "appsthunder.com",
+      "submitUrl": "https://appsthunder.com/submit-your-app/",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 19",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/appsthunder-com"
+    },
+    {
       "slug": "startupalternatives-com",
       "name": "Startup Alternatives",
       "domain": "startupalternatives.com",
@@ -2291,6 +2531,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/youmightnotneed-co"
+    },
+    {
+      "slug": "joinly-xyz",
+      "name": "Joinly",
+      "domain": "joinly.xyz",
+      "submitUrl": "https://www.joinly.xyz/submit-startup",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 18",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/joinly-xyz"
     },
     {
       "slug": "ithub-directory",
@@ -2547,6 +2803,22 @@
       "observedRel": "follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/openmakers-io"
+    },
+    {
+      "slug": "aidirectory-org",
+      "name": "AI Directory",
+      "domain": "aidirectory.org",
+      "submitUrl": "https://www.aidirectory.org/user-submit/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 13",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aidirectory-org"
     },
     {
       "slug": "agents-net",
@@ -4309,6 +4581,22 @@
       "auditUrl": "https://submitbench.com/directories/maharashtradirectory-com"
     },
     {
+      "slug": "toolpilot-ai",
+      "name": "Tool Pilot",
+      "domain": "toolpilot.ai",
+      "submitUrl": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 80",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/toolpilot-ai"
+    },
+    {
       "slug": "pitchwall-co",
       "name": "PitchWall",
       "domain": "pitchwall.co",
@@ -4339,6 +4627,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/integrately-com"
+    },
+    {
+      "slug": "eu-startups-com",
+      "name": "EU Startups",
+      "domain": "eu-startups.com",
+      "submitUrl": "https://www.eu-startups.com/directory/?wpbdp_view=submit_listing",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 79",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/eu-startups-com"
     },
     {
       "slug": "solutions-technologyadvice-com",
@@ -4421,6 +4725,22 @@
       "auditUrl": "https://submitbench.com/directories/findstack-com"
     },
     {
+      "slug": "startupbase-io",
+      "name": "Startup Base",
+      "domain": "startupbase.io",
+      "submitUrl": "https://startupbase.io/submissions/start",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 77",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/startupbase-io"
+    },
+    {
       "slug": "uneed",
       "name": "Uneed",
       "domain": "uneed.best",
@@ -4469,6 +4789,22 @@
       "auditUrl": "https://submitbench.com/directories/scrolllaunch-com"
     },
     {
+      "slug": "digitalagencynetwork-com",
+      "name": "Digital Agency Network",
+      "domain": "digitalagencynetwork.com",
+      "submitUrl": "https://digitalagencynetwork.com/join-free-listing-tools/",
+      "categoryId": "niche_ecommerce",
+      "categoryEn": "Niche & B2B",
+      "categoryZh": "垂直与外贸电商",
+      "drBucket": "DR 76",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/digitalagencynetwork-com"
+    },
+    {
       "slug": "find-us-here-com",
       "name": "Find-Us-Here",
       "domain": "find-us-here.com",
@@ -4483,6 +4819,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/find-us-here-com"
+    },
+    {
+      "slug": "whatsthebigdata-com",
+      "name": "Whatsthebigdata",
+      "domain": "whatsthebigdata.com",
+      "submitUrl": "https://whatsthebigdata.com/submit-new-ai-tool/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 75",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/whatsthebigdata-com"
     },
     {
       "slug": "openhunts-com",
@@ -4611,6 +4963,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/meilleurduweb-com"
+    },
+    {
+      "slug": "getlatka-com",
+      "name": "GetLatka",
+      "domain": "getlatka.com",
+      "submitUrl": "https://getlatka.com/add",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 73",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/getlatka-com"
     },
     {
       "slug": "land-book-com",
@@ -4851,6 +5219,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/yo-directory"
+    },
+    {
+      "slug": "saascity-io",
+      "name": "SaaSCity",
+      "domain": "saascity.io",
+      "submitUrl": "https://saascity.io/saascity?submit=1",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 72",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "conditional_follow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/saascity-io"
     },
     {
       "slug": "fintechweekly-com",
@@ -5253,6 +5637,22 @@
       "auditUrl": "https://submitbench.com/directories/sumodir-com"
     },
     {
+      "slug": "altern-ai",
+      "name": "Altern AI",
+      "domain": "altern.ai",
+      "submitUrl": "https://altern.ai/maker/submit/start",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 69",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/altern-ai"
+    },
+    {
       "slug": "dododirectory-com",
       "name": "DodoDirectory",
       "domain": "dododirectory.com",
@@ -5299,6 +5699,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/aitop10-tools"
+    },
+    {
+      "slug": "openfuture-ai",
+      "name": "Open Future",
+      "domain": "openfuture.ai",
+      "submitUrl": "https://openfuture.ai/submit-tool",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 68",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/openfuture-ai"
     },
     {
       "slug": "trendshift-io",
@@ -5797,6 +6213,22 @@
       "auditUrl": "https://submitbench.com/directories/sprout24-com"
     },
     {
+      "slug": "dokeyai-com",
+      "name": "DokeyAI",
+      "domain": "dokeyai.com",
+      "submitUrl": "https://dokeyai.com/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 61",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/dokeyai-com"
+    },
+    {
       "slug": "addonbiz-com",
       "name": "Addonbiz",
       "domain": "addonbiz.com",
@@ -6117,6 +6549,22 @@
       "auditUrl": "https://submitbench.com/directories/tinyhunt-dev"
     },
     {
+      "slug": "marketinginternetdirectory-com",
+      "name": "Marketing Internet Directory",
+      "domain": "marketinginternetdirectory.com",
+      "submitUrl": "https://www.marketinginternetdirectory.com/submit.php",
+      "categoryId": "niche_ecommerce",
+      "categoryEn": "Niche & B2B",
+      "categoryZh": "垂直与外贸电商",
+      "drBucket": "DR 57",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/marketinginternetdirectory-com"
+    },
+    {
       "slug": "techpluto",
       "name": "TechPluto Startup Directory",
       "domain": "techpluto.com",
@@ -6371,6 +6819,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/doforai-tools"
+    },
+    {
+      "slug": "saasaitools-com",
+      "name": "SaaS AI Tools",
+      "domain": "saasaitools.com",
+      "submitUrl": "https://saasaitools.com/join/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 56",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/saasaitools-com"
     },
     {
       "slug": "ainav-cn",
@@ -6789,6 +7253,22 @@
       "auditUrl": "https://submitbench.com/directories/productfame-com"
     },
     {
+      "slug": "business-software-com",
+      "name": "Business Software",
+      "domain": "business-software.com",
+      "submitUrl": "https://www.business-software.com/add-your-product/",
+      "categoryId": "niche_ecommerce",
+      "categoryEn": "Niche & B2B",
+      "categoryZh": "垂直与外贸电商",
+      "drBucket": "DR 52",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/business-software-com"
+    },
+    {
       "slug": "wdawards-com",
       "name": "WD Awards",
       "domain": "wdawards.com",
@@ -6883,6 +7363,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/jayde-com"
+    },
+    {
+      "slug": "landing-mycloudmedia-co-uk",
+      "name": "Apps and Websites",
+      "domain": "landing.mycloudmedia.co.uk",
+      "submitUrl": "https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 51",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/landing-mycloudmedia-co-uk"
     },
     {
       "slug": "saaslocator-net",
@@ -7477,6 +7973,22 @@
       "auditUrl": "https://submitbench.com/directories/submityourstartup-now"
     },
     {
+      "slug": "aimojo-io",
+      "name": "AI Mojo",
+      "domain": "aimojo.io",
+      "submitUrl": "https://aimojo.io/submit/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 47",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aimojo-io"
+    },
+    {
       "slug": "best-ai-org",
       "name": "Best-AI.org",
       "domain": "best-ai.org",
@@ -7523,6 +8035,22 @@
       "observedRel": "conditional_follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/web-review-com"
+    },
+    {
+      "slug": "ezwebdirectory-com",
+      "name": "EZWeb Directory",
+      "domain": "ezwebdirectory.com",
+      "submitUrl": "https://ezwebdirectory.com/item/new",
+      "categoryId": "niche_ecommerce",
+      "categoryEn": "Niche & B2B",
+      "categoryZh": "垂直与外贸电商",
+      "drBucket": "DR 47",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/ezwebdirectory-com"
     },
     {
       "slug": "tipseason-com",
@@ -8597,6 +9125,22 @@
       "auditUrl": "https://submitbench.com/directories/nav-newkit-site"
     },
     {
+      "slug": "victrays-com",
+      "name": "Victrays",
+      "domain": "victrays.com",
+      "submitUrl": "https://victrays.com/submit-ai-tool/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 39",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/victrays-com"
+    },
+    {
       "slug": "aigclist-com",
       "name": "AIGCLIST",
       "domain": "aigclist.com",
@@ -8691,6 +9235,22 @@
       "observedRel": "conditional_follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/startupog-com"
+    },
+    {
+      "slug": "lookaitools-com",
+      "name": "Look AI Tools",
+      "domain": "lookaitools.com",
+      "submitUrl": "https://lookaitools.com/submit-listing",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 39",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/lookaitools-com"
     },
     {
       "slug": "briefia-fr",
@@ -8803,6 +9363,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/aboutideasnow-com"
+    },
+    {
+      "slug": "aivalley-ai",
+      "name": "AI Valley",
+      "domain": "aivalley.ai",
+      "submitUrl": "https://aivalley.ai/submit-tool/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 38",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aivalley-ai"
     },
     {
       "slug": "bai-tools",
@@ -8979,6 +9555,22 @@
       "observedRel": "conditional_follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/topaitools4u-site"
+    },
+    {
+      "slug": "devpages-io",
+      "name": "Dev Pages",
+      "domain": "devpages.io",
+      "submitUrl": "https://devpages.io/submit-a-tool",
+      "categoryId": "dev_opensource",
+      "categoryEn": "Dev & Open Source",
+      "categoryZh": "开发者与开源",
+      "drBucket": "DR 37",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/devpages-io"
     },
     {
       "slug": "huntscreens",
@@ -9171,6 +9763,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/resource-fyi"
+    },
+    {
+      "slug": "toolio-ai",
+      "name": "Toolio AI",
+      "domain": "toolio.ai",
+      "submitUrl": "https://toolio.ai/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 36",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/toolio-ai"
     },
     {
       "slug": "fastlaunch",
@@ -9411,6 +10019,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/saatlas-com"
+    },
+    {
+      "slug": "aitrendz-xyz",
+      "name": "AI Trendz",
+      "domain": "aitrendz.xyz",
+      "submitUrl": "https://aitrendz.xyz/submit-ai-link/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 35",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aitrendz-xyz"
     },
     {
       "slug": "gainweb-org",
@@ -9893,6 +10517,22 @@
       "auditUrl": "https://submitbench.com/directories/usefuturestack-com"
     },
     {
+      "slug": "aicenter-ai",
+      "name": "AI Center",
+      "domain": "aicenter.ai",
+      "submitUrl": "https://aicenter.ai/submit-tools",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 33",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aicenter-ai"
+    },
+    {
       "slug": "launchitx",
       "name": "LaunchitX",
       "domain": "launchitx.com",
@@ -10165,6 +10805,22 @@
       "auditUrl": "https://submitbench.com/directories/startups-fyi"
     },
     {
+      "slug": "ailib-ru",
+      "name": "AI Lib",
+      "domain": "ailib.ru",
+      "submitUrl": "https://ailib.ru/add-ai/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 32",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/ailib-ru"
+    },
+    {
       "slug": "betterlaunch-app",
       "name": "BetterLaunch",
       "domain": "betterlaunch.app",
@@ -10211,6 +10867,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/toolifynav-com"
+    },
+    {
+      "slug": "easysaveai-com",
+      "name": "Easy Save AI",
+      "domain": "easysaveai.com",
+      "submitUrl": "https://easysaveai.com/submit",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 32",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/easysaveai-com"
     },
     {
       "slug": "myaiexp",
@@ -10725,6 +11397,22 @@
       "auditUrl": "https://submitbench.com/directories/alphashot-com"
     },
     {
+      "slug": "toolai-io",
+      "name": "Tool AI",
+      "domain": "toolai.io",
+      "submitUrl": "https://www.toolai.io/SignIn?ReturnUrl=%2Fen%2Fsubmit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 30",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/toolai-io"
+    },
+    {
       "slug": "contentcreators-com",
       "name": "ContentCreators.com",
       "domain": "contentcreators.com",
@@ -11205,6 +11893,22 @@
       "auditUrl": "https://submitbench.com/directories/launch-parallax-kr"
     },
     {
+      "slug": "promptzone-com",
+      "name": "Promptzone",
+      "domain": "promptzone.com",
+      "submitUrl": "https://www.promptzone.com/new",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 28",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/promptzone-com"
+    },
+    {
       "slug": "saasboilerplates-com",
       "name": "SaaS Boilerplates",
       "domain": "saasboilerplates.com",
@@ -11477,6 +12181,22 @@
       "auditUrl": "https://submitbench.com/directories/alltheaitools-com"
     },
     {
+      "slug": "early-tools",
+      "name": "Early Tools",
+      "domain": "early.tools",
+      "submitUrl": "https://www.early.tools/submit",
+      "categoryId": "launch_platforms",
+      "categoryEn": "Launch Platforms",
+      "categoryZh": "产品首发打榜",
+      "drBucket": "DR 27",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/early-tools"
+    },
+    {
       "slug": "aiproducthub-cn",
       "name": "AIProductHub",
       "domain": "aiproducthub.cn",
@@ -11603,6 +12323,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/vinggle-com"
+    },
+    {
+      "slug": "aidude-info",
+      "name": "AI Dude Info",
+      "domain": "aidude.info",
+      "submitUrl": "https://aidude.info/submit-your-tool",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 27",
+      "pricingModel": "freemium",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/aidude-info"
     },
     {
       "slug": "content-and-marketing-com",
@@ -12181,22 +12917,6 @@
       "auditUrl": "https://submitbench.com/directories/vibemart-app"
     },
     {
-      "slug": "tablif-com",
-      "name": "Tablif Town",
-      "domain": "tablif.com",
-      "submitUrl": "https://tablif.com",
-      "categoryId": "launch_platforms",
-      "categoryEn": "Launch Platforms",
-      "categoryZh": "产品首发打榜",
-      "drBucket": "DR 25",
-      "pricingModel": "free",
-      "signupRequired": true,
-      "submissionMinutes": 4,
-      "observedRel": "nofollow",
-      "verificationStatus": "testing",
-      "auditUrl": "https://submitbench.com/directories/tablif-com"
-    },
-    {
       "slug": "b2saas-com",
       "name": "B2SaaS",
       "domain": "b2saas.com",
@@ -12291,6 +13011,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/thatsmy-ai"
+    },
+    {
+      "slug": "saassurf-com",
+      "name": "SaaS Surf",
+      "domain": "saassurf.com",
+      "submitUrl": "https://saassurf.com/submit-a-product",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 24",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/saassurf-com"
     },
     {
       "slug": "perfectstack-ai",
@@ -13381,6 +14117,38 @@
       "auditUrl": "https://submitbench.com/directories/startupstools-com"
     },
     {
+      "slug": "dropyourai-com",
+      "name": "Drop Your AI",
+      "domain": "dropyourai.com",
+      "submitUrl": "https://www.dropyourai.com/pricing",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 18",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/dropyourai-com"
+    },
+    {
+      "slug": "gptacademy-co",
+      "name": "GPT Academy",
+      "domain": "gptacademy.co",
+      "submitUrl": "https://www.gptacademy.co/submit",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 18",
+      "pricingModel": "free",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/gptacademy-co"
+    },
+    {
       "slug": "coolpot-com",
       "name": "CoolPot",
       "domain": "coolpot.com",
@@ -13939,6 +14707,22 @@
       "observedRel": "conditional_follow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/checked-tools"
+    },
+    {
+      "slug": "bestwebsites-info",
+      "name": "Bestwebsites",
+      "domain": "bestwebsites.info",
+      "submitUrl": "https://bestwebsites.info/en/submit",
+      "categoryId": "saas_startup",
+      "categoryEn": "SaaS & Startups",
+      "categoryZh": "综合 SaaS 与创业",
+      "drBucket": "DR 14",
+      "pricingModel": "free",
+      "signupRequired": true,
+      "submissionMinutes": 4,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/bestwebsites-info"
     },
     {
       "slug": "aiagents-directory",
@@ -15091,6 +15875,22 @@
       "observedRel": "nofollow",
       "verificationStatus": "testing",
       "auditUrl": "https://submitbench.com/directories/yexa-si"
+    },
+    {
+      "slug": "ismailblogger-com",
+      "name": "Ismailblogger",
+      "domain": "ismailblogger.com",
+      "submitUrl": "https://ismailblogger.com/submit-tools/",
+      "categoryId": "ai_tools",
+      "categoryEn": "AI Directories",
+      "categoryZh": "AI 工具导航",
+      "drBucket": "DR 10",
+      "pricingModel": "freemium",
+      "signupRequired": false,
+      "submissionMinutes": 2,
+      "observedRel": "nofollow",
+      "verificationStatus": "testing",
+      "auditUrl": "https://submitbench.com/directories/ismailblogger-com"
     },
     {
       "slug": "activedirectoryus-com",
