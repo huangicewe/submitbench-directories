@@ -1,8 +1,8 @@
-# Niche & B2B / 垂直与外贸电商 (127)
+# Niche & B2B / 垂直与外贸电商 (126)
 
-Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/directories?category=niche_ecommerce).
+Synced `2026-12-25` from [SubmitBench · Niche & B2B](https://submitbench.com/directories?category=niche_ecommerce).
 
-[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
+[← Back to Category Index](./INDEX.md) · [All 1138 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=niche_ecommerce)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -37,7 +37,6 @@ Synced `2026-12-24` from [SubmitBench · Niche & B2B](https://submitbench.com/di
 | [Marketing Internet Directory](https://www.marketinginternetdirectory.com/submit.php) | DR 57 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/marketinginternetdirectory-com) |
 | [Business Software](https://www.business-software.com/add-your-product/) | DR 52 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/business-software-com) |
 | [Maker Jury](https://makerjury.com) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/makerjury-com) |
-| [Medical Health Directory](https://medicalhealthdirectory.net) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/medicalhealthdirectory-net) |
 | [Jayde](https://www.jayde.com/submit.html) | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/jayde-com) |
 | [MAQTOOB](https://maqtoob.com) | DR 51 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/maqtoob-com) |
 | [Bizpages](https://bizpages.org) | DR 50 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/bizpages-org) |

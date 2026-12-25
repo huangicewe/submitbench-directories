@@ -1,17 +1,18 @@
-# Launch Platforms / 产品首发打榜 (134)
+# Launch Platforms / 产品首发打榜 (137)
 
-Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.com/directories?category=launch_platforms).
+Synced `2026-12-25` from [SubmitBench · Launch Platforms](https://submitbench.com/directories?category=launch_platforms).
 
-[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
+[← Back to Category Index](./INDEX.md) · [All 1138 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=launch_platforms)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| [Twelve Tools](https://twelve.tools/submit) | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
+| [Twelve Tools](https://twelve.tools/submit) | DR 86 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [Indie Hackers Products](https://www.indiehackers.com/products/new) | DR 82 | free | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/indie-hackers) |
 | [DevHunt](https://devhunt.org/) | DR 59 | freemium | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/devhunt) |
 | [TinyLaunch](https://www.tinylaunch.com/) | DR 48 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/tinylaunch) |
 | [TechTools Launchpad](https://techtools.cz/tools/launchpad/) | DR 38 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/techtools-launchpad) |
 | [Launchef](https://launchef.com/submit) | DR 31 | freemium | Yes | ~3m | `ugc` | [Audit](https://submitbench.com/directories/launchef) |
+| [Fazier](https://fazier.com/submit) | DR 86 | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/fazier) |
 | [BetaList](https://betalist.com/submit) | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
 | [MicroLaunch](https://microlaunch.net/) | DR 65 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/microlaunch-net) |
@@ -19,10 +20,8 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [Super Launch](https://www.superlaun.ch/) | DR 63 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/superlaun-ch) |
 | [Launch List](https://www.launch-list.org/) | DR 59 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launch-list-org) |
 | [LaunchFree](https://launchfree.io/submit.html) | DR 50 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launchfree-io) |
-| [Fazier](https://fazier.com/submit) | DR 40+ | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/fazier) |
 | [HUNT0](https://hunt0.com/submit) | DR 37 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/hunt0-com) |
 | [shippibility](https://shippibility.com/submit) | DR 37 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/shippibility-com) |
-| [Startup Fame](https://startupfa.me/submit) | DR 35+ | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/startup-fame) |
 | [OpenLaunch AI](https://openlaunch.ai/projects/submit) | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/openlaunch-ai) |
 | [WebsiteHunt](https://www.websitehunt.co/) | DR 33 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/websitehunt-co) |
 | [Tablif Town](https://tablif.com) | DR 29 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/tablif-com) |
@@ -37,6 +36,7 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [Tool Hunting](https://www.toolhunting.com/submit) | DR 1 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/toolhunting-com) |
 | [Hacker News (Show HN)](https://news.ycombinator.com/submit) | DR 91 | free | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/hacker-news-show-hn) |
 | [Product Hunt](https://www.producthunt.com/posts/new) | DR 91 | free | Yes | ~15m | `nofollow` | [Audit](https://submitbench.com/directories/product-hunt) |
+| [Startup Fame](https://startupfa.me/submit) | DR 85 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/startup-fame) |
 | [AppSumo](https://sell.appsumo.com/) | DR 83 | free | Yes | ~10m | `nofollow` | [Audit](https://submitbench.com/directories/appsumo) |
 | [Nick Launches](https://nicklaunches.com/submit/) | DR 78 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/nicklaunches-com) |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | DR 78 | free | Yes | ~8m | `nofollow` | [Audit](https://submitbench.com/directories/peerlist) |
@@ -44,9 +44,11 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [Uneed](https://www.uneed.best/) | DR 77 | freemium | Yes | ~5m | `conditional_follow` | [Audit](https://submitbench.com/directories/uneed) |
 | [ScrollLaunch](https://www.scrolllaunch.com/) | DR 76 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/scrolllaunch-com) |
 | [OpenHunts](https://openhunts.com/projects/submit) | DR 75 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/openhunts-com) |
+| [StartupFa.st](https://www.startupfa.st/submit) | DR 74 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/startupfa-st) |
 | [Launchstag](https://launchstag.com/) | DR 74 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchstag-com) |
 | [Launchpadly](https://launchpadly.co/submit) | DR 73 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/launchpadly-co) |
 | [SaaSCity](https://saascity.io/saascity?submit=1) | DR 72 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saascity-io) |
+| [Ufind.best](https://ufind.best/submit-a-product) | DR 71 | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/ufind-best) |
 | [Maker Roundup](https://makerroundup.com) | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/makerroundup-com) |
 | [LaunchIt](https://launchit.fast/submit) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchit-fast) |
 | [NxGn Tools](https://nxgntools.com) | DR 70 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/nxgntools-com) |
@@ -63,6 +65,7 @@ Synced `2026-12-24` from [SubmitBench · Launch Platforms](https://submitbench.c
 | [TinyHunt](https://tinyhunt.dev/projects/submit) | DR 57 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/tinyhunt-dev) |
 | [IndieLaunch](https://indielaunch.dev/submit) | DR 57 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/indielaunch-dev) |
 | [Launching Next](https://www.launchingnext.com/) | DR 56 | freemium | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/launching-next) |
+| [Million Dot Homepage](https://milliondothomepage.com/submit) | DR 56 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/milliondothomepage-com) |
 | [TryLaunch](https://trylaunch.ai) | DR 56 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/trylaunch-ai) |
 | [Brick Launch](https://bricklaun.ch/) | DR 55 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/bricklaun-ch) |
 | [LaunchPact](https://www.launchpact.io/) | DR 55 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchpact-io) |

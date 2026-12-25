@@ -1,6 +1,6 @@
-# All 1126 Live-Checked Startup & AI Backlink Directories
+# All 1138 Live-Checked Startup & AI Backlink Directories
 
-Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directories) on `2026-12-24`.
+Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directories) on `2026-12-25`.
 
 - Only live-checked `free` & `freemium` directories are included here (dead/parked domains and paid-only traps are excluded).
 - Prefer interactive filtering, DR rings, favicon previews & multi-site queue tracking? Use [submitbench.com/directories](https://submitbench.com/directories).
@@ -10,17 +10,18 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Google Sites Companion Page](https://sites.google.com/) | AI Directories | DR 96 | free | Yes | ~8m | `follow` | [Audit](https://submitbench.com/directories/google-sites) |
 | [GitHub Pages Field Guide](https://pages.github.com/) | Dev & Open Source | DR 95 | free | Yes | ~6m | `follow` | [Audit](https://submitbench.com/directories/github-pages) |
 | [Telegra.ph](https://telegra.ph/) | AI Directories | DR 88 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/telegraph) |
-| [Twelve Tools](https://twelve.tools/submit) | Launch Platforms | DR 83 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
+| [Twelve Tools](https://twelve.tools/submit) | Launch Platforms | DR 86 | freemium | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/twelve-tools) |
 | [DevElif](https://develif.com/add) | Dev & Open Source | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/develif) |
 | [Gravatar Brand Profile](https://gravatar.com/) | SaaS & Startups | DR 94 | free | Yes | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/gravatar) |
 | [Indie Hackers Products](https://www.indiehackers.com/products/new) | Launch Platforms | DR 82 | free | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/indie-hackers) |
 | [StackShare](https://stackshare.io/) | Dev & Open Source | DR 81 | free | Yes | ~5m | `ugc` | [Audit](https://submitbench.com/directories/stackshare) |
 | [Brandfetch](https://brandfetch.com/) | AI Directories | DR 79 | free | Yes | ~6m | `ugc` | [Audit](https://submitbench.com/directories/brandfetch) |
+| [ShowMySites](https://www.showmysites.com/) | AI Directories | DR 73 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/showmysites) |
 | [StatShow](https://www.statshow.com/) | SaaS & Startups | DR 71 | free | No | ~1m | `nofollow` | [Audit](https://submitbench.com/directories/statshow) |
+| [SideProjectors Showcase](https://www.sideprojectors.com/) | AI Directories | DR 71 | free | Yes | ~5m | `ugc` | [Audit](https://submitbench.com/directories/sideprojectors) |
 | [DevHunt](https://devhunt.org/) | Launch Platforms | DR 59 | freemium | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/devhunt) |
 | [TinyLaunch](https://www.tinylaunch.com/) | Launch Platforms | DR 48 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/tinylaunch) |
 | [TechTools Launchpad](https://techtools.cz/tools/launchpad/) | Launch Platforms | DR 38 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/techtools-launchpad) |
-| [ShowMySites](https://www.showmysites.com/) | AI Directories | DR 38 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/showmysites) |
 | [AINave](https://ainave.com/submit/products) | AI Directories | DR 37 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/ainave) |
 | [NAVS](https://navs.site/submit) | AI Directories | DR 36 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/navs-site) |
 | [AiComing](https://aicoming.net/) | AI Directories | DR 35 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/aicoming) |
@@ -31,13 +32,16 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [MeWebLink](https://meweblink.com/submit/) | SaaS & Startups | DR 30 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/meweblink) |
 | [Noise Nav](https://www.noisework.cn/home) | Chinese Directories | DR 29 | free | No | ~2m | `ugc` | [Audit](https://submitbench.com/directories/noisework) |
 | [Zearches](https://zearches.com/submit-website-free.php) | SaaS & Startups | DR 28 | free | No | ~3m | `ugc` | [Audit](https://submitbench.com/directories/zearches) |
-| [AlternativeTo](https://alternativeto.net/) | SaaS & Startups | DR 82 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/alternativeto-net) |
+| [Fazier](https://fazier.com/submit) | Launch Platforms | DR 86 | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/fazier) |
+| [Findly.tools](https://findly.tools/submit) | AI Directories | DR 83 | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/findly-tools) |
+| [Smithery](https://smithery.ai/) | Dev & Open Source | DR 79 | free | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/smithery-ai) |
+| [Neeed Directory](https://neeed.directory/submit) | SaaS & Startups | DR 77 | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/neeed-directory) |
+| [ToolFame](https://toolfame.com/submit) | AI Directories | DR 76 | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/toolfame-com) |
 | [BetaList](https://betalist.com/submit) | Launch Platforms | DR 76 | freemium | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/betalist) |
 | [DeepLaunch](https://deeplaunch.io/submit) | Launch Platforms | DR 74 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/deeplaunch-io) |
 | [Viesearch](https://viesearch.com/submit) | AI Directories | DR 73 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/viesearch-com) |
+| [ToolDirs](https://tooldirs.com/submit) | SaaS & Startups | DR 73 | freemium | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/tooldirs-com) |
 | [Super Tools (The Rundown AI)](https://www.therundown.ai/submit) | AI Directories | DR 72 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/therundown-ai) |
-| [SideProjectors Showcase](https://www.sideprojectors.com/) | AI Directories | DR 71 | free | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/sideprojectors) |
-| [AI Tool Trek](https://aitooltrek.com/submit) | AI Directories | DR 66 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitooltrek-com) |
 | [SaaSPirate](https://saaspirate.com/) | SaaS & Startups | DR 66 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/saaspirate-com) |
 | [MicroLaunch](https://microlaunch.net/) | Launch Platforms | DR 65 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/microlaunch-net) |
 | [CurlShip](https://curlship.com/) | Launch Platforms | DR 63 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/curlship-com) |
@@ -76,11 +80,10 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Made with React.js](https://madewithreactjs.com/submit) | Niche & B2B | DR 41 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/madewithreactjs-com) |
 | [DEV Resources](https://github.com/marcelscruz/dev-resources) | Dev & Open Source | DR 41 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/devresourc-es) |
 | [Make.rs](https://make.rs/) | SaaS & Startups | DR 40 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/make-rs) |
-| [Fazier](https://fazier.com/submit) | Launch Platforms | DR 40+ | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/fazier) |
 | [Human or Not AI Directory](https://www.humanornot.co/submit-tool) | AI Directories | DR 39 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/human-or-not) |
 | [Once Tools](https://once.tools/submit) | AI Directories | DR 39 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/once-tools) |
 | [Tactic Links](https://tacticlinks.com/en/submit/) | SaaS & Startups | DR 39 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/tacticlinks-com) |
-| [ListedAI](https://www.listedai.co/submit) | AI Directories | DR 38 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/listedai) |
+| [ListedAI](https://listedai.co/submit) | AI Directories | DR 38 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/listedai) |
 | [CtrlAlt.CC](https://ctrlalt.cc/) | SaaS & Startups | DR 38 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/ctrlalt-cc) |
 | [Startup Listing](https://startuplist.ing/) | SaaS & Startups | DR 38 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/startuplist-ing) |
 | [nologin.tools](https://nologin.tools/submit) | AI Directories | DR 37 | freemium | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/nologin-tools) |
@@ -94,8 +97,6 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [FeedMyStartup](https://feedmystartup.com/submit-your-startup/) | AI Directories | DR 36 | free | No | ~4m | `follow` | [Audit](https://submitbench.com/directories/feedmystartup) |
 | [AIToolsUp](https://aitoolsup.com/submit-tool/) | AI Directories | DR 35 | freemium | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitoolsup) |
 | [Unlimited AI Tools](https://unlimitedai.tools/submit-ai-tool/) | AI Directories | DR 35 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/unlimited-ai-tools) |
-| [Findly.tools](https://findly.tools/submit) | AI Directories | DR 35+ | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/findly-tools) |
-| [Startup Fame](https://startupfa.me/submit) | Launch Platforms | DR 35+ | freemium | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/startup-fame) |
 | [Epirus VC AI Directory](https://www.epirus.vc/ai-tools-directory/submit-ai-tool) | AI Directories | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/epirus-vc-ai) |
 | [Inouts](https://www.inouts.com/add-service) | AI Directories | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/inouts) |
 | [KI-Suche (DACH AI Directory)](https://www.ki-suche.io/einreichen) | AI Directories | DR 34 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/ki-suche) |
@@ -149,7 +150,6 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [All States USA Directory](https://www.allstatesusadirectory.com/) | Niche & B2B | DR 25 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/allstatesusadirectory-com) |
 | [Yizhan Indie Directory](https://yizhan.club/submit) | Chinese Directories | DR 25 | free | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/yizhan) |
 | [NewTool.site](https://newtool.site/submit) | AI Directories | DR 25+ | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/newtool-site) |
-| [Neeed Directory](https://neeed.directory/submit) | SaaS & Startups | DR 25+ | freemium | Yes | ~3m | `follow` | [Audit](https://submitbench.com/directories/neeed-directory) |
 | [Awiser](https://awiser.co/) | SaaS & Startups | DR 24 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/awiser-co) |
 | [Listicle](https://listicle.fulinlabs.com/submit) | AI Directories | DR 24 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/listicle-fulinlabs-com) |
 | [Paggu](https://www.paggu.com/submit-your-startup/) | SaaS & Startups | DR 24 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/paggu-com) |
@@ -171,6 +171,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [ToolSift](https://toolsift.ai/new/) | Dev & Open Source | DR 17 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/toolsift-ai) |
 | [AI Tools List](https://aitoolslist.io/) | AI Directories | DR 16 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitoolslist-io) |
 | [LaunchMori](https://launchmori.com/account/new) | Launch Platforms | DR 16 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/launchmori-com) |
+| [AICatalog](https://aicatalog.com.ua/submit) | AI Directories | DR 15 | free | No | ~3m | `follow` | [Audit](https://submitbench.com/directories/aicatalog-ua) |
 | [TechLogHub](https://techloghub.com) | Niche & B2B | DR 15 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/techloghub-com) |
 | [AI To Grow](https://aitogrow.com/) | AI Directories | DR 14 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/aitogrow-com) |
 | [Awesome Directories](https://awesome-directories.com/submit) | SaaS & Startups | DR 14 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/awesome-directories-com) |
@@ -287,8 +288,10 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Product Hunt](https://www.producthunt.com/posts/new) | Launch Platforms | DR 91 | free | Yes | ~15m | `nofollow` | [Audit](https://submitbench.com/directories/product-hunt) |
 | [Daum 검색등록](https://register.search.daum.net) | Niche & B2B | DR 89 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/register-search-daum-net) |
 | [FinancesOnline](https://financesonline.com/add-product/) | SaaS & Startups | DR 87 | free | No | ~6m | `nofollow` | [Audit](https://submitbench.com/directories/financesonline) |
+| [Startup Fame](https://startupfa.me/submit) | Launch Platforms | DR 85 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/startup-fame) |
 | [TrustRadius](https://www.trustradius.com/vendor-portal) | SaaS & Startups | DR 84 | free | Yes | ~8m | `nofollow` | [Audit](https://submitbench.com/directories/trustradius) |
-| [DangAI](https://dang.ai/) | AI Directories | DR 83 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/dang-ai) |
+| [DangAI](https://dang.ai/) | AI Directories | DR 83 | freemium | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/dang-ai) |
+| [AlternativeTo](https://alternativeto.net/manage-item/) | SaaS & Startups | DR 83 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/alternativeto-net) |
 | [F6S](https://www.f6s.com/company-deals) | SaaS & Startups | DR 83 | free | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/f6s) |
 | [AppSumo](https://sell.appsumo.com/) | Launch Platforms | DR 83 | free | Yes | ~10m | `nofollow` | [Audit](https://submitbench.com/directories/appsumo) |
 | [GoodFirms](https://www.goodfirms.co/get-listed) | AI Directories | DR 82 | freemium | Yes | ~12m | `nofollow` | [Audit](https://submitbench.com/directories/goodfirms) |
@@ -301,6 +304,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Nick Launches](https://nicklaunches.com/submit/) | Launch Platforms | DR 78 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/nicklaunches-com) |
 | [SaaSHub](https://www.saashub.com/services/submit) | AI Directories | DR 78 | freemium | No | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/saashub) |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | Launch Platforms | DR 78 | free | Yes | ~8m | `nofollow` | [Audit](https://submitbench.com/directories/peerlist) |
+| [ShowMeBest.ai](https://showmebest.ai/submit) | AI Directories | DR 77 | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/showmebest-ai) |
 | [Findstack](https://findstack.com) | AI Directories | DR 77 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/findstack-com) |
 | [Startup Base](https://startupbase.io/submissions/start) | Launch Platforms | DR 77 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/startupbase-io) |
 | [Uneed](https://www.uneed.best/) | Launch Platforms | DR 77 | freemium | Yes | ~5m | `conditional_follow` | [Audit](https://submitbench.com/directories/uneed) |
@@ -311,7 +315,9 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Whatsthebigdata](https://whatsthebigdata.com/submit-new-ai-tool/) | AI Directories | DR 75 | freemium | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/whatsthebigdata-com) |
 | [OpenHunts](https://openhunts.com/projects/submit) | Launch Platforms | DR 75 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/openhunts-com) |
 | [Free Web Submission](https://freewebsubmission.com) | SaaS & Startups | DR 74 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/freewebsubmission-com) |
-| [Aura++](https://auraplusplus.com/) | Dev & Open Source | DR 74 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/auraplusplus-com) |
+| [Aura++](https://auraplusplus.com/) | Dev & Open Source | DR 74 | freemium | No | ~2m | `conditional_follow` | [Audit](https://submitbench.com/directories/auraplusplus-com) |
+| [FoundrList](https://foundrlist.com/submit) | SaaS & Startups | DR 74 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/foundrlist-com) |
+| [StartupFa.st](https://www.startupfa.st/submit) | Launch Platforms | DR 74 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/startupfa-st) |
 | [Launchstag](https://launchstag.com/) | Launch Platforms | DR 74 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchstag-com) |
 | [Alternative.me](https://alternative.me/how-to/submit-software/) | AI Directories | DR 74 | free | Yes | ~6m | `nofollow` | [Audit](https://submitbench.com/directories/alternative-me) |
 | [Crozdesk / Revleads Vendor](https://vendor.revleads.com/) | AI Directories | DR 74 | free | Yes | ~10m | `nofollow` | [Audit](https://submitbench.com/directories/crozdesk) |
@@ -320,7 +326,6 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [GetLatka](https://getlatka.com/add) | SaaS & Startups | DR 73 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/getlatka-com) |
 | [Landbook](https://land-book.com) | Niche & B2B | DR 73 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/land-book-com) |
 | [The SaaS Dir](https://thesaasdir.com/submit/) | AI Directories | DR 73 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/thesaasdir-com) |
-| [ToolDirs](https://tooldirs.com/submit) | SaaS & Startups | DR 73 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/tooldirs-com) |
 | [Huzzler](https://huzzler.so/submit-product) | SaaS & Startups | DR 73 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/huzzler-so) |
 | [Launchpadly](https://launchpadly.co/submit) | Launch Platforms | DR 73 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/launchpadly-co) |
 | [SoftwareWorld](https://www.softwareworld.co/register/) | SaaS & Startups | DR 73 | free | Yes | ~5m | `nofollow` | [Audit](https://submitbench.com/directories/softwareworld) |
@@ -332,11 +337,12 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [European Alternatives](https://european-alternatives.eu) | Dev & Open Source | DR 72 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/european-alternatives-eu) |
 | [Startup Info](https://startup.info) | AI Directories | DR 72 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/startup-info) |
 | [tools.cafe](https://tools.cafe/new) | SaaS & Startups | DR 72 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/tools-cafe) |
-| [Yo.directory](https://yo.directory/new) | SaaS & Startups | DR 72 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/yo-directory) |
+| [Yo.directory](https://yo.directory/new) | SaaS & Startups | DR 72 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/yo-directory) |
 | [SaaSCity](https://saascity.io/saascity?submit=1) | Launch Platforms | DR 72 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saascity-io) |
 | [FinTech Weekly](https://fintechweekly.com) | Niche & B2B | DR 71 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/fintechweekly-com) |
 | [Post Your Startup](https://postyourstartup.com/) | SaaS & Startups | DR 71 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/postyourstartup-co) |
 | [Tiny Startups](https://www.tinystartups.com/submit) | SaaS & Startups | DR 71 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/tinystartups-com) |
+| [Ufind.best](https://ufind.best/submit-a-product) | Launch Platforms | DR 71 | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/ufind-best) |
 | [Sidebar](https://sidebar.io) | SaaS & Startups | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/sidebar-io) |
 | [LinkCentre](https://secure.linkcentre.com) | SaaS & Startups | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/secure-linkcentre-com) |
 | [VerifiedDR](https://verifieddr.com) | SaaS & Startups | DR 71 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/verifieddr-com) |
@@ -346,6 +352,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [LaunchIt](https://launchit.fast/submit) | Launch Platforms | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchit-fast) |
 | [Tool Index](https://toolindex.net/submit) | Dev & Open Source | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/toolindex-net) |
 | [Xinquji](https://xinquji.com/launch) | Chinese Directories | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/xinquji-com) |
+| [Code.market](https://code.market/) | Dev & Open Source | DR 71 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/code-market) |
 | [WebCatalog App Directory](https://webcatalog.io/en/developers/app-listing) | AI Directories | DR 71 | free | Yes | ~7m | `nofollow` | [Audit](https://submitbench.com/directories/webcatalog) |
 | [NxGn Tools](https://nxgntools.com) | Launch Platforms | DR 70 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/nxgntools-com) |
 | [ExportBureau](https://exportbureau.com) | Niche & B2B | DR 70 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/exportbureau-com) |
@@ -357,6 +364,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [ClassifiedAds.com](https://classifiedads.com) | Niche & B2B | DR 69 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/classifiedads-com) |
 | [llms.txt Directory](https://directory.llmstxt.cloud/submit) | AI Directories | DR 69 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/directory-llmstxt-cloud) |
 | [Partnero List](https://list.partnero.com/list-your-program) | SaaS & Startups | DR 69 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/list-partnero-com) |
+| [AIDirs.org](https://aidirs.org/) | AI Directories | DR 69 | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/aidirs-org) |
 | [Entireweb](https://entireweb.com) | SaaS & Startups | DR 69 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/entireweb-com) |
 | [SumoDir](https://sumodir.com/submit) | SaaS & Startups | DR 69 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/sumodir-com) |
 | [Altern AI](https://altern.ai/maker/submit/start) | AI Directories | DR 69 | freemium | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/altern-ai) |
@@ -370,11 +378,13 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [SaaSBison](https://saasbison.com/submit) | AI Directories | DR 67 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saasbison-com) |
 | [SaaSGrow](https://saasgrow.app/) | SaaS & Startups | DR 67 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/saasgrow-app) |
 | [ChemIndustry](https://chemindustry.com) | Niche & B2B | DR 66 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/chemindustry-com) |
+| [AI Tool Trek](https://aitooltrek.com/submit) | AI Directories | DR 66 | freemium | No | ~2m | `conditional_follow` | [Audit](https://submitbench.com/directories/aitooltrek-com) |
 | [EasyLaunch](https://www.easylaunch.dev/) | Launch Platforms | DR 66 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/easylaunch-dev) |
 | [Indie Lineup](https://indielineup.com/submit/) | SaaS & Startups | DR 66 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/indielineup-com) |
 | [Launch Vault](https://www.launchvault.dev/projects/submit) | Launch Platforms | DR 66 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchvault-dev) |
 | [All in AI Tools](https://allinai.tools/ai-tool-submit) | AI Directories | DR 66 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/allinai-tools) |
 | [Recent](https://recent.design) | AI Directories | DR 65 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/recent-design) |
+| [AIDirs.best](https://aidirs.best/submit) | AI Directories | DR 65 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/aidirs-best) |
 | [LaunchKiwi](https://launchkiwi.com/launch) | Launch Platforms | DR 65 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchkiwi-com) |
 | [The AI Tools Dir](https://theaitoolsdir.com/submit/) | AI Directories | DR 65 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/theaitoolsdir-com) |
 | [TradeWheel](https://tradewheel.com) | Niche & B2B | DR 64 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/tradewheel-com) |
@@ -426,6 +436,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [Anoox](https://anoox.com) | SaaS & Startups | DR 56 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/anoox-com) |
 | [HiCyou](https://hicyou.com/submit) | SaaS & Startups | DR 56 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/hicyou-com) |
 | [AI Tools Directory](https://aitool.paperform.co/) | AI Directories | DR 56 | freemium | No | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/aitoolsdirectory) |
+| [Million Dot Homepage](https://milliondothomepage.com/submit) | Launch Platforms | DR 56 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/milliondothomepage-com) |
 | [Saaspo](https://saaspo.com) | SaaS & Startups | DR 56 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/saaspo-com) |
 | [Welcome.AI](https://welcome.ai) | AI Directories | DR 56 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/welcome-ai) |
 | [TryLaunch](https://trylaunch.ai) | Launch Platforms | DR 56 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/trylaunch-ai) |
@@ -435,7 +446,7 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [DoForAI](https://doforai.tools/submit) | AI Directories | DR 56 | free | No | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/doforai-tools) |
 | [SaaS AI Tools](https://saasaitools.com/join/) | AI Directories | DR 56 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/saasaitools-com) |
 | [AI导航网](https://ainav.cn) | Chinese Directories | DR 55 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/ainav-cn) |
-| [Startups Lab](https://startupslab.site/) | SaaS & Startups | DR 55 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/startupslab-site) |
+| [Startups Lab](https://startupslab.site/) | SaaS & Startups | DR 55 | freemium | No | ~2m | `conditional_follow` | [Audit](https://submitbench.com/directories/startupslab-site) |
 | [Brick Launch](https://bricklaun.ch/) | Launch Platforms | DR 55 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/bricklaun-ch) |
 | [LaunchPact](https://www.launchpact.io/) | Launch Platforms | DR 55 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/launchpact-io) |
 | [Best AI Tools](https://www.bestaitools.com/tool-suggestion-form/) | AI Directories | DR 54 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/best-ai-tools) |
@@ -464,7 +475,6 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [WD Awards](https://wdawards.com) | SaaS & Startups | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/wdawards-com) |
 | [Annuaire LudiKreation](https://annuaire.ludikreation.com) | SaaS & Startups | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/annuaire-ludikreation-com) |
 | [Maker Jury](https://makerjury.com) | Niche & B2B | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/makerjury-com) |
-| [Medical Health Directory](https://medicalhealthdirectory.net) | Niche & B2B | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/medicalhealthdirectory-net) |
 | [aat.ee](https://www.aat.ee/projects/submit) | AI Directories | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/aat-ee) |
 | [Jayde](https://www.jayde.com/submit.html) | Niche & B2B | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/jayde-com) |
 | [Apps and Websites](https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html) | SaaS & Startups | DR 51 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/landing-mycloudmedia-co-uk) |
@@ -634,6 +644,8 @@ Complete flat snapshot synced from [SubmitBench](https://submitbench.com/directo
 | [MOGE](https://moge.ai/) | AI Directories | DR 35 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/moge-ai) |
 | [Saatlas](https://saatlas.com/en/) | SaaS & Startups | DR 35 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/saatlas-com) |
 | [AI Trendz](https://aitrendz.xyz/submit-ai-link/) | AI Directories | DR 35 | freemium | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/aitrendz-xyz) |
+| [Seailife](https://seailife.com/projects/submit) | AI Directories | DR 35+ | freemium | Yes | ~3m | `conditional_follow` | [Audit](https://submitbench.com/directories/seailife) |
+| [ToolsClaw](https://toolsclaw.com/submit) | AI Directories | DR 35 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsclaw-com) |
 | [Gain Web](https://gainweb.org) | SaaS & Startups | DR 35 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/gainweb-org) |
 | [SaaS Hive](https://saashive.com) | Launch Platforms | DR 35 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/saashive-com) |
 | [AIToolex](https://aitoolex.com/submit-ai-tool) | AI Directories | DR 35 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/aitoolex-com) |

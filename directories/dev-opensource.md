@@ -1,8 +1,8 @@
-# Dev & Open Source / 开发者与开源 (97)
+# Dev & Open Source / 开发者与开源 (99)
 
-Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.com/directories?category=dev_opensource).
+Synced `2026-12-25` from [SubmitBench · Dev & Open Source](https://submitbench.com/directories?category=dev_opensource).
 
-[← Back to Category Index](./INDEX.md) · [All 1126 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
+[← Back to Category Index](./INDEX.md) · [All 1138 Directories](../DIRECTORIES.md) · [Live Interactive Filter on submitbench.com](https://submitbench.com/directories?category=dev_opensource)
 
 | Directory | DR | Pricing | Signup | Time | Observed `rel` | Audit |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -11,6 +11,7 @@ Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.
 | [StackShare](https://stackshare.io/) | DR 81 | free | Yes | ~5m | `ugc` | [Audit](https://submitbench.com/directories/stackshare) |
 | [ToolsNoCode](https://toolsnocode.com/tools/new) | DR 33 | free | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/toolsnocode) |
 | [Offo](https://offo.dev/submit) | DR 32 | freemium | Yes | ~3m | `nofollow` | [Audit](https://submitbench.com/directories/offo) |
+| [Smithery](https://smithery.ai/) | DR 79 | free | Yes | ~5m | `follow` | [Audit](https://submitbench.com/directories/smithery-ai) |
 | [KitPloit](https://kitploit.com/en/submit) | DR 58 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/kitploit-com) |
 | [llms.txt Directory](https://llmstxt.site/submit) | DR 49 | free | No | ~1m | `follow` | [Audit](https://submitbench.com/directories/llmstxt-site) |
 | [DEV Resources](https://github.com/marcelscruz/dev-resources) | DR 41 | free | Yes | ~4m | `follow` | [Audit](https://submitbench.com/directories/devresourc-es) |
@@ -34,10 +35,11 @@ Synced `2026-12-24` from [SubmitBench · Dev & Open Source](https://submitbench.
 | [ThisTool](https://thistool.com/submit) | DR 2 | free | No | ~2m | `follow` | [Audit](https://submitbench.com/directories/thistool-com) |
 | [SourceForge Software Directory](https://sourceforge.net/software/vendors/new) | DR 92 | freemium | No | ~7m | `nofollow` | [Audit](https://submitbench.com/directories/sourceforge) |
 | [TechnologyAdvice](https://solutions.technologyadvice.com) | DR 78 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/solutions-technologyadvice-com) |
-| [Aura++](https://auraplusplus.com/) | DR 74 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/auraplusplus-com) |
+| [Aura++](https://auraplusplus.com/) | DR 74 | freemium | No | ~2m | `conditional_follow` | [Audit](https://submitbench.com/directories/auraplusplus-com) |
 | [European Alternatives](https://european-alternatives.eu) | DR 72 | free | Yes | ~4m | `nofollow` | [Audit](https://submitbench.com/directories/european-alternatives-eu) |
 | [AI Toolz Dir](https://www.aitoolzdir.com/new) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/aitoolzdir-com) |
 | [Tool Index](https://toolindex.net/submit) | DR 71 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/toolindex-net) |
+| [Code.market](https://code.market/) | DR 71 | freemium | Yes | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/code-market) |
 | [Trendshift](https://trendshift.io) | DR 67 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/trendshift-io) |
 | [JustSimple Tools](https://www.justsimple.tools/submit) | DR 62 | free | No | ~4m | `conditional_follow` | [Audit](https://submitbench.com/directories/justsimple-tools) |
 | [Rakazo](https://rakazo.com) | DR 60 | free | No | ~2m | `nofollow` | [Audit](https://submitbench.com/directories/rakazo-com) |
